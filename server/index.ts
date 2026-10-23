@@ -16,11 +16,14 @@ async function startServer() {
       ? path.resolve(__dirname, "public")
       : path.resolve(__dirname, "..", "dist", "public");
 
+  app.get(["/404", "/404/", "/404.html"], (_req, res) => {
+    res.status(404).set("X-Robots-Tag", "noindex").set("Cache-Control", "no-store").sendFile(path.join(staticPath, "404.html"));
+  });
   app.use(express.static(staticPath));
 
-  // Handle client-side routing - serve index.html for all routes
+  // Build emits each known route; unmatched requests use the real error document.
   app.get("*", (_req, res) => {
-    res.sendFile(path.join(staticPath, "index.html"));
+    res.status(404).set("X-Robots-Tag", "noindex").set("Cache-Control", "no-store").sendFile(path.join(staticPath, "404.html"));
   });
 
   const port = process.env.PORT || 3000;

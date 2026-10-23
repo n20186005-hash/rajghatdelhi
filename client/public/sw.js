@@ -1,15 +1,18 @@
 /* Raj Ghat Field Guide — service worker (offline cache, stale-while-revalidate) */
-const CACHE = "raj-ghat-field-guide-v1";
+const CACHE = "raj-ghat-field-guide-v2";
 const CORE = [
   "/",
-  "/index.html",
+  "/en/",
+  "/privacy/",
+  "/terms/",
+  "/cookies/",
   "/manifest.webmanifest",
-  "/assets/raj-ghat-garden.jpg",
-  "/assets/raj-ghat-flame.webp",
-  "/assets/raj-ghat-path.jpg",
-  "/assets/raj-ghat-mark.png",
-  "/assets/raj-ghat-paper-texture.png",
-  "/assets/raj-ghat-ochre-pattern.png",
+  "/assets/raj-ghat-garden.svg",
+  "/assets/raj-ghat-flame.svg",
+  "/assets/raj-ghat-path.svg",
+  "/assets/raj-ghat-mark.svg",
+  "/assets/raj-ghat-paper-texture.svg",
+  "/assets/raj-ghat-ochre-pattern.svg",
 ];
 
 self.addEventListener("install", (event) => {

@@ -1,7 +1,7 @@
 {
   "name": "Raj Ghat Memorial New Delhi - Visitor Guide",
   "short_name": "Raj Ghat Guide",
-  "description": "An independent bilingual visitor guide to Raj Ghat Memorial New Delhi, India.",
+  "description": "Independent Hindi and English Raj Ghat visitor guide; conceptual illustrations.",
   "lang": "hi",
   "start_url": "/",
   "scope": "/",
@@ -9,10 +9,16 @@
   "background_color": "#f4efe6",
   "theme_color": "#182f3b",
   "orientation": "portrait-primary",
-  "categories": ["travel", "education"],
+  "categories": [
+    "travel",
+    "education"
+  ],
   "icons": [
-    { "src": "/assets/raj-ghat-mark.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
-    { "src": "/assets/raj-ghat-mark.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
-    { "src": "/assets/raj-ghat-mark.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+    {
+      "src": "/assets/raj-ghat-mark.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
   ]
 }
