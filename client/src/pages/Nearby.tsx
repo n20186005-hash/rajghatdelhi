@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useState, type ReactNode } from "react";
 import { ArrowUpRight, Menu, X } from "lucide-react";
 import { copy, Logo } from "./Home";
 import dataset from "./nearby-attractions.json";
@@ -14,7 +14,7 @@ const labels = {
   en: {
     directory: "Places to visit around Raj Ghat", directoryIntro: "Pair the memorial with Gandhi’s museums, the lanes of Old Delhi or a separate outing to New Delhi’s gardens and monuments.",
     home: "Raj Ghat", nearby: "Nearby attractions", map: "Open Google Maps", details: "Visitor information", manager: "Site management", aboutTitle: (name: string) => `About ${name}`, highlights: "What to look for", managementSource: "Management source", location: "Location and map",
-    address: "Address", hours: "Opening hours", tickets: "Tickets and entry", travel: "Getting there",
+    address: "Address", type: "Type of attraction", duration: "Suggested time", minutes: "minutes", explore: "Explore the site", visitTips: "Plan your visit", culture: "History, architecture and things to do", etiquette: "On-site advice", timingQuestion: "How much time should I set aside?", entryQuestion: "How does entry work?", hours: "Opening hours", tickets: "Tickets and entry", travel: "Getting there",
     route: "Suggested route", photo: "Photography", photoSource: "Photo source", sources: "Visitor information source",
     reviews: "Visitor reviews", reviewLink: "Read recent Google Maps reviews", stay: "Where to stay",
     faq: "Frequently asked questions", related: "Continue exploring", field: "Delhi field guide",
@@ -28,7 +28,7 @@ const labels = {
   hi: {
     directory: "राजघाट के आसपास घूमने की जगहें", directoryIntro: "राजघाट के साथ गांधी के संग्रहालय और पुरानी दिल्ली की गलियाँ देखें या नई दिल्ली के उद्यानों और स्मारकों के लिए अलग समय रखें।",
     home: "राजघाट", nearby: "आसपास के दर्शनीय स्थल", map: "गूगल मैप्स खोलें", details: "आगंतुक जानकारी", manager: "स्थल प्रबंधन", aboutTitle: (name: string) => `${name} के बारे में`, highlights: "क्या देखें", managementSource: "प्रबंधन का स्रोत", location: "स्थान और मानचित्र",
-    address: "पता", hours: "खुलने का समय", tickets: "टिकट और प्रवेश", travel: "कैसे पहुँचें",
+    address: "पता", type: "स्थल का प्रकार", duration: "सुझाई गई अवधि", minutes: "मिनट", explore: "स्थल का परिचय", visitTips: "यात्रा की तैयारी", culture: "इतिहास, स्थापत्य और अनुभव", etiquette: "स्थल पर ध्यान रखने की बातें", timingQuestion: "यात्रा के लिए कितना समय रखें?", entryQuestion: "प्रवेश की व्यवस्था क्या है?", hours: "खुलने का समय", tickets: "टिकट और प्रवेश", travel: "कैसे पहुँचें",
     route: "सुझाया गया मार्ग", photo: "फ़ोटोग्राफ़ी", photoSource: "तस्वीर का स्रोत", sources: "आगंतुक जानकारी का स्रोत",
     reviews: "आगंतुक समीक्षाएँ", reviewLink: "गूगल मैप्स पर हाल की समीक्षाएँ पढ़ें", stay: "कहाँ ठहरें",
     faq: "अक्सर पूछे जाने वाले सवाल", related: "आसपास और देखें", field: "दिल्ली यात्रा गाइड",
@@ -72,6 +72,13 @@ const groups: Record<string, { name: LocalText; stay: LocalText; advice: LocalTe
 export const mapsLink = (place: (typeof attractions)[number]) =>
   "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(`${place.mapQuery}, Delhi, India`);
 
+function GuideSection({ id, title, children }: { id: string; title: string; children: ReactNode }) {
+  return <section className="section nearby-section" aria-labelledby={id}>
+    <div className="section-intro"><h2 id={id}>{title}</h2></div>
+    <div>{children}</div>
+  </section>;
+}
+
 export default function Nearby({ lang, slug }: { lang: Language; slug?: string }) {
   const [menu, setMenu] = useState(false);
   const t = labels[lang];
@@ -81,7 +88,10 @@ export default function Nearby({ lang, slug }: { lang: Language; slug?: string }
   const related = place ? attractions.filter((item) => item.group === place.group && item.slug !== slug).slice(0, 3) : [];
   const source = place?.source;
   const map = place ? mapsLink(place) : "";
-  const address = place ? `${place.address}, ${lang === "hi" ? "दिल्ली" : "Delhi"}` : "";
+  const address = place ? `${place.displayAddress[lang]}, ${lang === "hi" ? "दिल्ली" : "Delhi"}` : "";
+  const hours = place?.hours?.[lang];
+  const tickets = place?.tickets?.[lang];
+  const duration = place ? `${place.duration} ${t.minutes}` : "";
 
   return <div className="site-shell">
     <header className="topbar">
@@ -101,10 +111,10 @@ export default function Nearby({ lang, slug }: { lang: Language; slug?: string }
             {place && <a href={nearbyPath(lang)}>{t.nearby}</a>}
           </nav>
           <h1>{place ? place.name[lang] : t.directory}</h1>
-          <p className="hero-intro">{place ? place.about[lang] : t.directoryIntro}</p>
+          <p className="hero-intro">{place ? `${place.kind[lang]} · ${place.displayAddress[lang]}` : t.directoryIntro}</p>
           {place && <div className="hero-actions"><a className="button-primary" href={map} aria-label={`${place.name[lang]} · ${t.map}`}>{t.map}<ArrowUpRight size={16} /></a>
             {place.rating ? <a className="text-link" href={place.rating.source}>Google Maps · {place.rating.value} ({place.rating.count.toLocaleString(lang)}) · Wanderlog · {place.rating.date}</a> : <a className="text-link" href={map}>{t.reviewLink} ↗</a>}
-            {place.hours && <a className="text-link" href="#details">{place.hours[lang]}</a>}
+            <a className="text-link" href="#opening-hours">{hours ?? t.officialHours}</a>
           </div>}
         </div>
         {place && <figure className="hero-visual">
@@ -113,35 +123,46 @@ export default function Nearby({ lang, slug }: { lang: Language; slug?: string }
         </figure>}
       </section>
       {place ? <>
+        <GuideSection id="explore" title={t.explore}><p>{place.about[lang]}</p></GuideSection>
+        <GuideSection id="visit-tips" title={t.visitTips}><p>{place.visitTip[lang]}</p></GuideSection>
+        <GuideSection id="highlights" title={t.highlights}><p>{place.lookFor[lang]}</p></GuideSection>
         <section className="section nearby-section guide-about" aria-labelledby="place-about">
           <div className="section-intro"><h2 id="place-about">{t.aboutTitle(place.name[lang])}</h2></div>
           <div>
             <h3>{t.manager}</h3>
             <p>{place.stewardship[lang]} <a className="text-link" href={place.stewardshipSource}>{t.managementSource} ↗</a></p>
-            <p>{place.history[lang]}</p>
           </div>
-        </section>
-        <section className="section nearby-section">
-          <div className="section-intro"><h2>{t.highlights}</h2></div>
-          <div><p>{place.lookFor[lang]}</p><p>{groups[place.group].advice[lang]}</p></div>
         </section>
         <section className="section nearby-section" id="details">
-          <div className="section-intro"><h2>{t.details}</h2></div>
-          <dl className="guide-facts">
-            <dt>{t.address}</dt><dd><a className="text-link" href={map}>{address}</a></dd>
-            {place.manager && <><dt>{t.manager}</dt><dd>{place.manager[lang]}</dd></>}
-            <dt>{t.hours}</dt><dd>{place.hours?.[lang] ?? <a href={source ?? place.reference}>{t.officialHours} ↗</a>}</dd>
-            <dt>{t.tickets}</dt><dd>{place.tickets?.[lang] ?? <a href={source ?? place.reference}>{t.officialTickets} ↗</a>}</dd>
-          </dl>
+          <div className="section-intro"><h2 id="visitor-information">{t.details}</h2></div>
+          <table className="guide-facts-table" aria-labelledby="visitor-information"><tbody>
+            <tr><th scope="row">{t.type}</th><td>{place.kind[lang]}</td></tr>
+            <tr><th scope="row">{t.address}</th><td><a className="text-link" href={map}>{address}</a></td></tr>
+            <tr><th scope="row">{t.duration}</th><td>{duration}</td></tr>
+            {place.manager && <><tr><th scope="row">{t.manager}</th><td>{place.manager[lang]}</td></tr></>}
+            <tr><th scope="row">{t.hours}</th><td><a href="#opening-hours">{hours ?? t.officialHours}</a></td></tr>
+            <tr><th scope="row">{t.tickets}</th><td><a href="#entry">{tickets ?? t.officialTickets}</a></td></tr>
+          </tbody></table>
         </section>
-        <section className="section nearby-section">
-          <div className="section-intro"><h2>{t.travel}</h2></div>
-          <div><p>{place.transit?.[lang] ?? t.travelIntro}</p><p><a className="text-link" href="https://www.delhitourism.gov.in/itinerary/metro_itinerary.html">{t.transitGuide}</a></p>
-            <h3>{t.route}</h3><ol><li>{place.transit?.[lang] ?? t.travelIntro}</li>{place.route[lang].map((step) => <li key={step}>{step}</li>)}</ol>
-            <h3>{t.photo}</h3><p>{place.photoTip[lang]}</p><p>{place.photoExtra[lang]}</p>
-            <h3>{t.stay}</h3><p>{groups[place.group].stay[lang]}</p>
-          </div>
-        </section>
+        <GuideSection id="opening-hours" title={t.hours}>
+          {hours && <p>{hours}</p>}
+          <a className="text-link" href={place.hoursSource ?? source ?? place.reference}>{t.officialHours} ↗</a>
+        </GuideSection>
+        <GuideSection id="entry" title={t.tickets}>
+          {tickets && <p>{tickets}</p>}
+          <a className="text-link" href={place.entrySource ?? source ?? place.reference}>{t.officialTickets} ↗</a>
+        </GuideSection>
+        <GuideSection id="travel" title={t.travel}>
+          <p>{place.transit?.[lang] ?? t.travelIntro}</p>
+          <a className="text-link" href="https://www.delhitourism.gov.in/itinerary/metro_itinerary.html">{t.transitGuide} ↗</a>
+        </GuideSection>
+        <GuideSection id="discover" title={t.culture}><p>{place.history[lang]}</p></GuideSection>
+        <GuideSection id="walking-route" title={t.route}>
+          <ol><li>{place.transit?.[lang] ?? t.travelIntro}</li>{place.route[lang].map((step) => <li key={step}>{step}</li>)}</ol>
+        </GuideSection>
+        <GuideSection id="etiquette" title={t.etiquette}><p>{groups[place.group].advice[lang]}</p></GuideSection>
+        <GuideSection id="photo-spots" title={t.photo}><p>{place.photoTip[lang]}</p><p>{place.photoExtra[lang]}</p></GuideSection>
+        <GuideSection id="stay" title={t.stay}><p>{groups[place.group].stay[lang]}</p></GuideSection>
         <section className="section nearby-section">
           <div className="section-intro"><h2>{t.reviews}</h2></div>
           <div>
@@ -154,9 +175,11 @@ export default function Nearby({ lang, slug }: { lang: Language; slug?: string }
           <div className="faq-list">
             <details><summary>{place.visitorQuestion.question[lang]}</summary><p>{place.visitorQuestion.answer[lang]}</p></details>
             <details><summary>{t.mapQuestion}</summary><p><a href={map}>{place.name[lang]} · {address} ↗</a></p></details>
-            <details><summary>{t.accessQuestion}</summary><p>{place.hours?.[lang]} {place.tickets?.[lang]} {groups[place.group].advice[lang]}</p></details>
+            <details><summary>{t.accessQuestion}</summary><p>{place.visitTip[lang]} <a href="#opening-hours">{t.hours} ↗</a></p></details>
             <details><summary>{t.routeQuestion}</summary><p>{place.route[lang][0]}</p></details>
-            <details><summary>{t.photoQuestion}</summary><p>{place.photoTip[lang]}</p></details>
+            <details><summary>{t.photoQuestion}</summary><p>{place.photoTip[lang]} {place.photoExtra[lang]}</p></details>
+            <details><summary>{t.timingQuestion}</summary><p>{duration}. {place.route[lang][place.route[lang].length - 1]}</p></details>
+            <details><summary>{t.entryQuestion}</summary><p>{tickets} <a href="#entry">{t.officialTickets} ↗</a></p></details>
             <details><summary>{t.nextQuestion}</summary><p>{related.map(item => <a key={item.slug} className="text-link" href={nearbyPath(lang, item.slug)}>{item.name[lang]} ↗</a>)}</p></details>
           </div>
         </section>

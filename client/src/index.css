@@ -20,9 +20,9 @@
 .guide-page .hero-visual{margin:0}
 .guide-page .section p,.guide-page .section li,.guide-page dd{line-height:1.75}
 .guide-page .section li{padding:4px 0}
-.guide-page .guide-facts{display:grid;grid-template-columns:minmax(7rem,.8fr) 2fr;gap:0 16px;margin:0}
-.guide-page .guide-facts dt,.guide-page .guide-facts dd{margin:0;padding:12px 0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
-.guide-page .guide-facts dt{font-weight:700}
+.guide-page .guide-facts-table{width:100%;border-collapse:collapse;align-self:start}
+.guide-page .guide-facts-table th,.guide-page .guide-facts-table td{padding:12px 0;border-bottom:1px solid var(--line);overflow-wrap:anywhere;vertical-align:top;text-align:start;line-height:1.6}
+.guide-page .guide-facts-table th{width:30%;padding-inline-end:16px;font-weight:700}
 .guide-page details{padding:14px 0;border-bottom:1px solid var(--line)}
 .guide-page summary{cursor:pointer;font-weight:700}
 .guide-page details p .text-link{margin:0 12px 6px 0}

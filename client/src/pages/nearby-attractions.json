@@ -80,7 +80,22 @@
     "photoExtra": {
       "en": "From the garden approach, include the walkway and doorway together. Ask staff before photographing objects in cases.",
       "hi": "बाग़ वाले रास्ते से पथ और द्वार को साथ फ़्रेम करें। अलमारियों में रखी वस्तुओं की तस्वीर से पहले कर्मचारियों से पूछें।"
-    }
+    },
+    "displayAddress": {
+      "en": "Mahatma Gandhi Road, opposite Raj Ghat",
+      "hi": "महात्मा गांधी मार्ग, राजघाट के सामने"
+    },
+    "kind": {
+      "en": "Museum and archive",
+      "hi": "संग्रहालय और अभिलेखागार"
+    },
+    "duration": "45–75",
+    "visitTip": {
+      "en": "Visit the memorial first and give the museum its own block of time. Keep bags compact and ask at the gallery door before taking pictures.",
+      "hi": "पहले समाधि देखें और संग्रहालय के लिए अलग समय रखें। छोटा थैला रखें और तस्वीर लेने से पहले दीर्घा के द्वार पर पूछें।"
+    },
+    "hoursSource": null,
+    "entrySource": null
   },
   {
     "slug": "gandhi-smriti",
@@ -161,7 +176,22 @@
     "photoExtra": {
       "en": "From the side of the lawn, include the marked path in the foreground and the memorial pavilion beyond it, where photography is allowed.",
       "hi": "अनुमति हो तो लॉन के किनारे से आगे चिह्नित पथ और पीछे स्मारक मंडप को साथ फ़्रेम करें।"
-    }
+    },
+    "displayAddress": {
+      "en": "5 Tees January Marg",
+      "hi": "5 तीस जनवरी मार्ग"
+    },
+    "kind": {
+      "en": "House museum and memorial",
+      "hi": "आवास संग्रहालय और स्मारक"
+    },
+    "duration": "45–75",
+    "visitTip": {
+      "en": "Give the preserved room and the outdoor path separate time. Leave the marked footsteps clear for people following the sequence.",
+      "hi": "संरक्षित कमरे और बाहर की पगडंडी के लिए अलग समय रखें। पदचिह्नों का क्रम देख रहे लोगों के लिए मार्ग खुला रखें।"
+    },
+    "hoursSource": null,
+    "entrySource": null
   },
   {
     "slug": "red-fort",
@@ -237,7 +267,22 @@
     "photoExtra": {
       "en": "Inside the visitor route, try an oblique angle on the Diwan-i-Aam arches to show their repetition. Stay clear of the central passage.",
       "hi": "आगंतुक मार्ग के भीतर दीवान-ए-आम की मेहराबों को तिरछे कोण से लें ताकि उनका क्रम दिखे। बीच का रास्ता खाली रखें।"
-    }
+    },
+    "displayAddress": {
+      "en": "Lahori Gate approach, Netaji Subhash Marg",
+      "hi": "लाहौरी द्वार का रास्ता, नेताजी सुभाष मार्ग"
+    },
+    "kind": {
+      "en": "Mughal palace-fort",
+      "hi": "मुग़ल महल-किला"
+    },
+    "duration": "90–150",
+    "visitTip": {
+      "en": "Keep half a morning for the fort. Budget time for the entry queue and choose your museums before crossing the palace grounds.",
+      "hi": "किले के लिए आधी सुबह रखें। प्रवेश की कतार के लिए समय बचाएँ और महल के मैदान पार करने से पहले संग्रहालय चुनें।"
+    },
+    "hoursSource": null,
+    "entrySource": null
   },
   {
     "slug": "jama-masjid",
@@ -310,7 +355,22 @@
     "photoExtra": {
       "en": "From a permitted courtyard edge, frame one minaret with the line of domes. Leave worshippers out of the shot unless they consent.",
       "hi": "आँगन के अनुमत किनारे से गुंबदों की कतार के साथ एक मीनार लें। अनुमति के बिना नमाज़ियों को तस्वीर में न लें।"
-    }
+    },
+    "displayAddress": {
+      "en": "Off Netaji Subhash Marg, Old Delhi",
+      "hi": "नेताजी सुभाष मार्ग के पास, पुरानी दिल्ली"
+    },
+    "kind": {
+      "en": "Active congregational mosque",
+      "hi": "सक्रिय जामा मस्जिद"
+    },
+    "duration": "30–45",
+    "visitTip": {
+      "en": "Approach when the visitor entrance is open. The steps are a substantial part of the approach, so keep the market walk short if needed.",
+      "hi": "आगंतुक द्वार खुला हो तभी आएँ। प्रवेश में काफ़ी सीढ़ियाँ हैं, इसलिए ज़रूरत हो तो बाज़ार की सैर छोटी रखें।"
+    },
+    "hoursSource": null,
+    "entrySource": null
   },
   {
     "slug": "feroz-shah-kotla",
@@ -348,7 +408,10 @@
       "en": "Archaeological Survey of India",
       "hi": "भारतीय पुरातत्व सर्वेक्षण"
     },
-    "hours": null,
+    "hours": {
+      "en": "Plan a daylight visit and use the Archaeological Survey of India’s ticketing page for the day’s entry window.",
+      "hi": "दिन के उजाले में जाएँ और उस दिन के प्रवेश का समय भारतीय पुरातत्व सर्वेक्षण की टिकट साइट पर देखें।"
+    },
     "tickets": {
       "en": "Ticketed monument. Use the ASI visitor portal for rates.",
       "hi": "स्मारक के लिए टिकट लगता है। दरें भारतीय पुरातत्व सर्वेक्षण के आगंतुक पोर्टल पर देखें।"
@@ -385,7 +448,22 @@
     "photoExtra": {
       "en": "Use a wider frame from the open ground to show the column, its platform and the ruins together.",
       "hi": "खुले मैदान से चौड़ा फ़्रेम लेकर स्तंभ, उसका चबूतरा और खंडहर साथ दिखाएँ।"
-    }
+    },
+    "displayAddress": {
+      "en": "Bahadur Shah Zafar Marg, fort entrance",
+      "hi": "बहादुर शाह ज़फ़र मार्ग, किले का प्रवेश"
+    },
+    "kind": {
+      "en": "Sultanate-era citadel and Ashokan pillar",
+      "hi": "सल्तनत काल का दुर्ग और अशोक स्तंभ"
+    },
+    "duration": "45–75",
+    "visitTip": {
+      "en": "Wear shoes with grip for the masonry paths and see the pillar from the ground. Set your return pickup away from the stadium entrance.",
+      "hi": "पत्थर वाले पथों के लिए पकड़ वाले जूते पहनें और स्तंभ नीचे से देखें। वापसी की सवारी स्टेडियम के प्रवेश से अलग तय करें।"
+    },
+    "hoursSource": "https://asi.paygov.org.in/",
+    "entrySource": null
   },
   {
     "slug": "shankar-dolls-museum",
@@ -423,8 +501,14 @@
       "en": "Children’s Book Trust",
       "hi": "चिल्ड्रन्स बुक ट्रस्ट"
     },
-    "hours": null,
-    "tickets": null,
+    "hours": {
+      "en": "The Ministry of Culture’s museum directory lists 10:00–17:30. Check the Children’s Book Trust for holiday closures.",
+      "hi": "संस्कृति मंत्रालय की संग्रहालय निर्देशिका में 10:00–17:30 का समय है। छुट्टियों में बंद रहने की जानकारी चिल्ड्रन्स बुक ट्रस्ट से लें।"
+    },
+    "tickets": {
+      "en": "Ticketed. Ask for the adult or child rate at the museum counter before joining the queue.",
+      "hi": "टिकट लगता है। कतार में लगने से पहले संग्रहालय के काउंटर पर वयस्क या बाल दर पूछें।"
+    },
     "transit": {
       "en": "Use ITO metro for Nehru House.",
       "hi": "नेहरू हाउस के लिए आईटीओ मेट्रो लें।"
@@ -457,7 +541,22 @@
     "photoExtra": {
       "en": "From the public approach, use the Nehru House entrance and its museum sign to establish the location.",
       "hi": "सार्वजनिक रास्ते से नेहरू हाउस के प्रवेश और संग्रहालय का बोर्ड साथ लेकर जगह की पहचान दिखाएँ।"
-    }
+    },
+    "displayAddress": {
+      "en": "Nehru House, Bahadur Shah Zafar Marg",
+      "hi": "नेहरू हाउस, बहादुर शाह ज़फ़र मार्ग"
+    },
+    "kind": {
+      "en": "Costume and dolls museum",
+      "hi": "वेशभूषा और गुड़िया संग्रहालय"
+    },
+    "duration": "45–75",
+    "visitTip": {
+      "en": "Pick one theme for children to follow across the cases, such as wedding clothing or headwear. Pause before switching galleries.",
+      "hi": "बच्चों के लिए एक विषय चुनें, जैसे शादी की पोशाक या सिर की सजावट, और उसे अलग-अलग अलमारियों में देखें। दीर्घा बदलने से पहले थोड़ा रुकें।"
+    },
+    "hoursSource": "https://culture.gov.in/files/inline-documents/Directory_of_Indian_Museums_080620231.pdf#page=770",
+    "entrySource": "https://www.childrensbooktrust.com/shankars-international-dolls-museum.html"
   },
   {
     "slug": "khooni-darwaza",
@@ -492,7 +591,10 @@
     "reference": "https://en.wikipedia.org/wiki/Khooni_Darwaza",
     "source": "https://en.wikipedia.org/wiki/Khooni_Darwaza",
     "manager": null,
-    "hours": null,
+    "hours": {
+      "en": "Daylight is best for seeing the exterior from the pavement.",
+      "hi": "फुटपाथ से बाहरी भाग दिन के उजाले में सबसे साफ़ दिखता है।"
+    },
     "tickets": {
       "en": "View the gateway from public space.",
       "hi": "सार्वजनिक स्थान से दरवाज़ा देखें।"
@@ -529,7 +631,22 @@
     "photoExtra": {
       "en": "From a safe pavement position slightly off centre, include the arch and the side masonry for a sense of depth.",
       "hi": "फुटपाथ पर बीच से थोड़ा हटकर सुरक्षित जगह से मेहराब और बगल की चिनाई साथ लें ताकि गहराई दिखे।"
-    }
+    },
+    "displayAddress": {
+      "en": "Bahadur Shah Zafar Marg, opposite Maulana Azad Medical College",
+      "hi": "बहादुर शाह ज़फ़र मार्ग, मौलाना आज़ाद मेडिकल कॉलेज के सामने"
+    },
+    "kind": {
+      "en": "Historic gateway viewed from the street",
+      "hi": "सड़क से दिखने वाला ऐतिहासिक द्वार"
+    },
+    "duration": "10–20",
+    "visitTip": {
+      "en": "Make this a short exterior stop in daylight. Stay on the pavement and use the marked crossing for the onward walk.",
+      "hi": "दिन के उजाले में बाहर से देखने का छोटा पड़ाव रखें। फुटपाथ पर रहें और आगे जाने के लिए चिह्नित पारपथ लें।"
+    },
+    "hoursSource": "https://asi.nic.in/admin/whatsnew/download/391",
+    "entrySource": null
   },
   {
     "slug": "chandni-chowk",
@@ -602,7 +719,22 @@
     "photoExtra": {
       "en": "At a lane mouth, shoot outward toward the broad avenue to show the difference in scale. Step clear immediately after the frame.",
       "hi": "गली के मुहाने से चौड़ी मुख्य सड़क की ओर फ़ोटो लें ताकि दोनों का पैमाना दिखे। फ़ोटो के बाद तुरंत रास्ते से हटें।"
-    }
+    },
+    "displayAddress": {
+      "en": "Chandni Chowk main road, Old Delhi",
+      "hi": "चाँदनी चौक मुख्य मार्ग, पुरानी दिल्ली"
+    },
+    "kind": {
+      "en": "Historic market avenue",
+      "hi": "ऐतिहासिक बाज़ार मार्ग"
+    },
+    "duration": "60–120",
+    "visitTip": {
+      "en": "Choose a one-way walk from Lal Quila toward Fatehpuri. Mark a metro or main-road pickup before turning into a side lane.",
+      "hi": "लाल किला से फ़तेहपुरी तक एक दिशा में चलें। गलियों में मुड़ने से पहले मेट्रो या मुख्य सड़क का वापसी बिंदु तय करें।"
+    },
+    "hoursSource": null,
+    "entrySource": null
   },
   {
     "slug": "gurudwara-sis-ganj",
@@ -638,7 +770,10 @@
       "en": "Delhi Sikh Gurdwara Management Committee",
       "hi": "दिल्ली सिख गुरुद्वारा प्रबंधक कमेटी"
     },
-    "hours": null,
+    "hours": {
+      "en": "Plan around worship and follow the attendants’ directions at the entrance.",
+      "hi": "उपासना के समय के अनुसार जाएँ और प्रवेश पर सेवकों के निर्देश मानें।"
+    },
     "tickets": {
       "en": "Free entry to the prayer hall.",
       "hi": "दरबार में प्रवेश निःशुल्क है।"
@@ -675,7 +810,22 @@
     "photoExtra": {
       "en": "Photograph the entrance sign with the exterior from a clear place on the avenue. Avoid the shoe-counter queue.",
       "hi": "मुख्य सड़क की खाली जगह से प्रवेश के बोर्ड और बाहरी भाग की तस्वीर लें। जूता घर की कतार से दूर रहें।"
-    }
+    },
+    "displayAddress": {
+      "en": "Chandni Chowk main road",
+      "hi": "चाँदनी चौक मुख्य मार्ग"
+    },
+    "kind": {
+      "en": "Active Sikh shrine",
+      "hi": "सक्रिय सिख गुरुद्वारा"
+    },
+    "duration": "20–40",
+    "visitTip": {
+      "en": "Allow time for the shoe counter and bring a clean head covering. Keep market purchases secure before joining the congregation.",
+      "hi": "जूता घर के लिए समय रखें और सिर ढकने को साफ़ कपड़ा लाएँ। संगत में जाने से पहले बाज़ार का सामान सँभाल लें।"
+    },
+    "hoursSource": "https://www.dsgmc.in/",
+    "entrySource": null
   },
   {
     "slug": "gali-paranthe-wali",
@@ -750,7 +900,22 @@
     "photoExtra": {
       "en": "Ask the cook before taking a side-on picture of a paratha on the griddle. Stay on the customer side of the counter.",
       "hi": "तवे पर पराठे की किनारे से फ़ोटो लेने से पहले रसोइये से पूछें। काउंटर के ग्राहक वाले हिस्से में रहें।"
-    }
+    },
+    "displayAddress": {
+      "en": "Paranthe Wali Gali, Chandni Chowk",
+      "hi": "परांठे वाली गली, चाँदनी चौक"
+    },
+    "kind": {
+      "en": "Food lane",
+      "hi": "खाने की गली"
+    },
+    "duration": "25–45",
+    "visitTip": {
+      "en": "Go with a small group and ask about seating, fillings and allergens at the counter before ordering. Leave the passage free while deciding.",
+      "hi": "छोटे समूह में जाएँ और ऑर्डर से पहले काउंटर पर बैठने, भराई और एलर्जी वाली सामग्री के बारे में पूछें। फैसला करते समय रास्ता खुला रखें।"
+    },
+    "hoursSource": null,
+    "entrySource": null
   },
   {
     "slug": "khari-baoli",
@@ -823,7 +988,22 @@
     "photoExtra": {
       "en": "From a shop threshold with the merchant’s permission, frame rows of baskets without stepping into the loading lane.",
       "hi": "व्यापारी की अनुमति से दुकान की दहलीज़ से टोकरियों की कतार लें। माल ढुलाई की गली में न उतरें।"
-    }
+    },
+    "displayAddress": {
+      "en": "Khari Baoli Road near Fatehpuri",
+      "hi": "फ़तेहपुरी के पास खारी बावली रोड"
+    },
+    "kind": {
+      "en": "Wholesale spice market street",
+      "hi": "मसालों की थोक बाज़ार सड़क"
+    },
+    "duration": "30–60",
+    "visitTip": {
+      "en": "Start at Fatehpuri and choose a few shops instead of stopping in every lane. Ask the price and pack size before a vendor weighs anything.",
+      "hi": "फ़तेहपुरी से शुरू करें और हर गली में रुकने की जगह कुछ दुकानें चुनें। सामान तौलने से पहले दाम और पैकेट का आकार पूछें।"
+    },
+    "hoursSource": null,
+    "entrySource": null
   },
   {
     "slug": "fatehpuri-masjid",
@@ -896,7 +1076,22 @@
     "photoExtra": {
       "en": "Use the Chandni Chowk approach for a view of the entrance set into the old market street. Keep clear of the gate at prayer time.",
       "hi": "पुरानी बाज़ार सड़क के बीच प्रवेश दिखाने के लिए चाँदनी चौक की ओर से तस्वीर लें। नमाज़ के समय द्वार खुला रखें।"
-    }
+    },
+    "displayAddress": {
+      "en": "West end of Chandni Chowk",
+      "hi": "चाँदनी चौक का पश्चिमी छोर"
+    },
+    "kind": {
+      "en": "Active historic mosque",
+      "hi": "सक्रिय ऐतिहासिक मस्जिद"
+    },
+    "duration": "15–30",
+    "visitTip": {
+      "en": "Look back down the avenue before entering. If prayers are underway, leave the approach free and visit the spice market first.",
+      "hi": "अंदर जाने से पहले मुख्य सड़क की ओर पीछे देखें। नमाज़ चल रही हो तो प्रवेश खुला छोड़ें और पहले मसाला बाज़ार जाएँ।"
+    },
+    "hoursSource": null,
+    "entrySource": null
   },
   {
     "slug": "haveli-mirza-ghalib",
@@ -929,8 +1124,14 @@
     "reference": "https://www.indiacinehub.gov.in/location/ghalib-ki-haveli",
     "source": "https://en.wikipedia.org/wiki/Ghalib_ki_Haveli",
     "manager": null,
-    "hours": null,
-    "tickets": null,
+    "hours": {
+      "en": "11:00–18:00. Closed Mondays and gazetted holidays.",
+      "hi": "11:00–18:00। सोमवार और राजपत्रित छुट्टियों पर बंद।"
+    },
+    "tickets": {
+      "en": "Use the memorial door on Gali Qasim Jan and check any group-entry arrangements with the archaeology department.",
+      "hi": "गली क़ासिम जान में स्मारक के द्वार से जाएँ और समूह प्रवेश की व्यवस्था पुरातत्व विभाग से पूछें।"
+    },
     "transit": {
       "en": "Continue on foot to Gali Qasim Jan in Ballimaran.",
       "hi": "बल्लीमारान में गली क़ासिम जान तक पैदल जाएँ।"
@@ -963,7 +1164,22 @@
     "photoExtra": {
       "en": "If staff allow it, take a second frame from inside the threshold back toward the brick arch. Keep the narrow doorway free.",
       "hi": "कर्मचारी अनुमति दें तो दहलीज़ के भीतर से ईंट की मेहराब की ओर दूसरी तस्वीर लें। संकरा द्वार खाली रखें।"
-    }
+    },
+    "displayAddress": {
+      "en": "Gali Qasim Jan, Ballimaran",
+      "hi": "गली क़ासिम जान, बल्लीमारान"
+    },
+    "kind": {
+      "en": "Historic house and literary memorial",
+      "hi": "ऐतिहासिक हवेली और साहित्यिक स्मारक"
+    },
+    "duration": "20–40",
+    "visitTip": {
+      "en": "Save an offline map of Ballimaran and use the doorway sign as your final landmark. Give the displays time without blocking the narrow entrance.",
+      "hi": "बल्लीमारान का ऑफ़लाइन नक्शा रखें और आख़िरी निशानी के लिए द्वार का बोर्ड देखें। संकरा प्रवेश रोके बिना प्रदर्शनी को समय दें।"
+    },
+    "hoursSource": "https://archaeology.delhi.gov.in/archaeology/mirza-ghalib-memorial-chandni-chowk",
+    "entrySource": "https://archaeology.delhi.gov.in/archaeology/mirza-ghalib-memorial-chandni-chowk"
   },
   {
     "slug": "kashmiri-gate",
@@ -996,7 +1212,10 @@
     "reference": "https://en.wikipedia.org/wiki/Kashmiri_Gate,_Delhi",
     "source": "https://en.wikipedia.org/wiki/Kashmiri_Gate,_Delhi",
     "manager": null,
-    "hours": null,
+    "hours": {
+      "en": "Visit in daylight for a clear view of the historic gate and wall from the public approach.",
+      "hi": "ऐतिहासिक द्वार और दीवार को सार्वजनिक रास्ते से साफ़ देखने के लिए दिन में जाएँ।"
+    },
     "tickets": {
       "en": "View from the public approach on Lothian Road.",
       "hi": "लोथियन रोड के सार्वजनिक रास्ते से देखें।"
@@ -1033,7 +1252,22 @@
     "photoExtra": {
       "en": "Use a slightly oblique angle from a public space to show how the double opening fits into the surviving wall.",
       "hi": "सार्वजनिक जगह से थोड़ा तिरछा कोण लें ताकि बची हुई दीवार के भीतर दोहरा द्वार दिखे।"
-    }
+    },
+    "displayAddress": {
+      "en": "Historic city gate opposite the bus terminal, Kashmere Gate",
+      "hi": "कश्मीरी गेट बस अड्डे के सामने ऐतिहासिक शहर द्वार"
+    },
+    "kind": {
+      "en": "Protected city gate and wall",
+      "hi": "संरक्षित शहर द्वार और दीवार"
+    },
+    "duration": "15–30",
+    "visitTip": {
+      "en": "Use the old city gate pin and orient yourself before leaving the metro interchange. Read the double arches from the public approach.",
+      "hi": "पुराने शहर द्वार का पिन चुनें और मेट्रो इंटरचेंज से निकलने से पहले दिशा देखें। सार्वजनिक रास्ते से दोहरी मेहराबें देखें।"
+    },
+    "hoursSource": "https://ignca.gov.in/Asi_data/87960.pdf#page=79",
+    "entrySource": null
   },
   {
     "slug": "st-james-church",
@@ -1106,7 +1340,22 @@
     "photoExtra": {
       "en": "From an authorised point along the approach, shift sideways so the portico and dome no longer overlap in the frame.",
       "hi": "प्रवेश मार्ग की अनुमत जगह पर किनारे जाएँ ताकि बरामदा और गुंबद तस्वीर में एक-दूसरे को न ढकें।"
-    }
+    },
+    "displayAddress": {
+      "en": "Lothian Road, Kashmere Gate",
+      "hi": "लोथियन रोड, कश्मीरी गेट"
+    },
+    "kind": {
+      "en": "Historic parish church",
+      "hi": "ऐतिहासिक पैरिश चर्च"
+    },
+    "duration": "15–35",
+    "visitTip": {
+      "en": "Pair the church with the old city gate. Follow the parish timetable if you want to enter and keep exterior photography away from worshippers.",
+      "hi": "चर्च और पुराने शहर द्वार को साथ देखें। अंदर जाने के लिए पैरिश का समय देखें और बाहर तस्वीर लेते समय उपासकों से दूरी रखें।"
+    },
+    "hoursSource": null,
+    "entrySource": null
   },
   {
     "slug": "purana-qila",
@@ -1182,7 +1431,22 @@
     "photoExtra": {
       "en": "From a permitted path, turn toward Sher Mandal and frame two of its faces to show the octagonal plan.",
       "hi": "अनुमत पथ से शेर मंडल की ओर मुड़कर उसके दो मुख फ़्रेम करें ताकि अष्टकोणीय योजना दिखे।"
-    }
+    },
+    "displayAddress": {
+      "en": "Mathura Road, separate fort entrance",
+      "hi": "मथुरा रोड, किले का अलग प्रवेश"
+    },
+    "kind": {
+      "en": "Historic fort complex",
+      "hi": "ऐतिहासिक किला परिसर"
+    },
+    "duration": "60–100",
+    "visitTip": {
+      "en": "Start with the mosque and Sher Mandal as your main stops. Plan a separate entry for the zoo on Mathura Road.",
+      "hi": "मस्जिद और शेर मंडल को मुख्य पड़ाव रखें। मथुरा रोड पर चिड़ियाघर के लिए अलग प्रवेश की योजना बनाएँ।"
+    },
+    "hoursSource": null,
+    "entrySource": null
   },
   {
     "slug": "national-zoological-park",
@@ -1258,7 +1522,22 @@
     "photoExtra": {
       "en": "Use a quiet viewing spot without leaning over rails. A wider shot of the enclosure shows the setting even when the animal stays hidden.",
       "hi": "रेलिंग पर झुके बिना शांत देखने की जगह चुनें। जानवर छिपा हो तो भी बाड़े का चौड़ा दृश्य उसका परिवेश दिखाता है।"
-    }
+    },
+    "displayAddress": {
+      "en": "Mathura Road, beside Purana Qila",
+      "hi": "मथुरा रोड, पुराने किले के पास"
+    },
+    "kind": {
+      "en": "Zoological park",
+      "hi": "प्राणी उद्यान"
+    },
+    "duration": "120–180",
+    "visitTip": {
+      "en": "Check the enclosure map at entry and choose a short loop if travelling with children. Leave time to return to the main gate before closing.",
+      "hi": "प्रवेश पर बाड़ों का नक्शा देखें और बच्चों के साथ छोटा चक्कर चुनें। बंद होने से पहले मुख्य द्वार लौटने का समय रखें।"
+    },
+    "hoursSource": null,
+    "entrySource": null
   },
   {
     "slug": "national-crafts-museum",
@@ -1294,8 +1573,14 @@
       "en": "National Crafts Museum & Hastkala Academy",
       "hi": "राष्ट्रीय शिल्प संग्रहालय और हस्तकला अकादमी"
     },
-    "hours": null,
-    "tickets": null,
+    "hours": {
+      "en": "Galleries open Tuesday to Sunday, 10:00–18:00.",
+      "hi": "दीर्घाएँ मंगलवार से रविवार, 10:00–18:00 खुलती हैं।"
+    },
+    "tickets": {
+      "en": "The museum lists free entry for children under 12, visitors with disabilities and students with ID. See its entry page for other categories.",
+      "hi": "संग्रहालय 12 वर्ष से कम उम्र के बच्चों, दिव्यांग आगंतुकों और पहचानपत्र वाले विद्यार्थियों के लिए निःशुल्क प्रवेश देता है। बाकी श्रेणियाँ प्रवेश पृष्ठ पर देखें।"
+    },
     "transit": {
       "en": "From Supreme Court metro, continue toward the museum’s own entrance on Bhairon Marg.",
       "hi": "सुप्रीम कोर्ट मेट्रो से भैरों मार्ग पर संग्रहालय के अपने प्रवेश तक जाएँ।"
@@ -1328,7 +1613,22 @@
     "photoExtra": {
       "en": "Where cameras are permitted, use side light in a veranda to bring out relief and texture on craft surfaces.",
       "hi": "कैमरे की अनुमति हो तो बरामदे की बगल की रोशनी से शिल्प की उभरी बनावट दिखाएँ।"
-    }
+    },
+    "displayAddress": {
+      "en": "Bhairon Marg, Pragati Maidan",
+      "hi": "भैरों मार्ग, प्रगति मैदान"
+    },
+    "kind": {
+      "en": "Craft museum with indoor and outdoor displays",
+      "hi": "भीतर और बाहर प्रदर्शन वाला शिल्प संग्रहालय"
+    },
+    "duration": "60–100",
+    "visitTip": {
+      "en": "Allow time for both a gallery and a courtyard. Choose textiles, wood, metal or clay as a thread through the displays.",
+      "hi": "एक दीर्घा और एक आँगन के लिए समय रखें। प्रदर्शन देखते हुए कपड़े, लकड़ी, धातु या मिट्टी में से एक विषय चुनें।"
+    },
+    "hoursSource": "https://nationalcraftsmuseum.nic.in/faqs",
+    "entrySource": "https://nationalcraftsmuseum.nic.in/contact-us"
   },
   {
     "slug": "national-science-centre",
@@ -1404,7 +1704,22 @@
     "photoExtra": {
       "en": "For a second exterior shot, include the signage and the entrance approach. Ask before photographing demonstrations or other visitors.",
       "hi": "दूसरी बाहरी तस्वीर में संकेत और प्रवेश का रास्ता लें। प्रयोग प्रदर्शन या दूसरे आगंतुकों की तस्वीर से पहले पूछें।"
-    }
+    },
+    "displayAddress": {
+      "en": "Bhairon Marg, Pragati Maidan",
+      "hi": "भैरों मार्ग, प्रगति मैदान"
+    },
+    "kind": {
+      "en": "Interactive science museum",
+      "hi": "सहभागी विज्ञान संग्रहालय"
+    },
+    "duration": "90–150",
+    "visitTip": {
+      "en": "Decide on any timed show before heading upstairs. Keep a shorter backup route of two galleries for a family visit.",
+      "hi": "ऊपर जाने से पहले निश्चित समय वाला शो तय करें। परिवार के साथ दो दीर्घाओं का छोटा वैकल्पिक मार्ग रखें।"
+    },
+    "hoursSource": null,
+    "entrySource": null
   },
   {
     "slug": "humayuns-tomb",
@@ -1480,7 +1795,22 @@
     "photoExtra": {
       "en": "A side garden path offers a three-quarter view of the tomb and terrace. Stay on open paths and keep the central landing clear.",
       "hi": "बाग़ के किनारे के पथ से मकबरे और चबूतरे का तिरछा दृश्य मिलता है। खुले रास्ते पर रहें और बीच का चबूतरा खाली रखें।"
-    }
+    },
+    "displayAddress": {
+      "en": "Mathura Road, Nizamuddin East",
+      "hi": "मथुरा रोड, निज़ामुद्दीन पूर्व"
+    },
+    "kind": {
+      "en": "Mughal garden tomb",
+      "hi": "मुग़ल बाग़-मकबरा"
+    },
+    "duration": "75–120",
+    "visitTip": {
+      "en": "Start on the central garden line and keep time for a side path. Visit the main façade from ground level if you want fewer steps.",
+      "hi": "बाग़ की केंद्रीय धुरी से शुरू करें और किनारे के पथ के लिए समय रखें। कम सीढ़ियाँ चाहें तो नीचे से मुखभाग देखें।"
+    },
+    "hoursSource": null,
+    "entrySource": null
   },
   {
     "slug": "sunder-nursery",
@@ -1516,7 +1846,10 @@
       "en": "Garden, Sunder Nursery Management Trust",
       "hi": "गार्डन, सुंदर नर्सरी प्रबंधन ट्रस्ट"
     },
-    "hours": null,
+    "hours": {
+      "en": "The park publishes daily opening from 07:00 to 22:00. See its timing page for last entry.",
+      "hi": "उद्यान के अनुसार यह रोज़ 07:00 से 22:00 तक खुलता है। अंतिम प्रवेश का समय उद्यान के समय-सारणी पृष्ठ पर देखें।"
+    },
     "tickets": {
       "en": "₹50 Indian/SAARC adults, ₹200 international visitors; see the park for child rates.",
       "hi": "भारतीय और सार्क वयस्क ₹50, विदेशी आगंतुक ₹200। बच्चों की दर उद्यान की वेबसाइट पर देखें।"
@@ -1553,7 +1886,22 @@
     "photoExtra": {
       "en": "Look back from the edge of an open garden path to place foliage in front of the historic masonry.",
       "hi": "खुले उद्यान पथ के किनारे से पीछे देखकर ऐतिहासिक चिनाई के आगे पत्तियों को फ़्रेम करें।"
-    }
+    },
+    "displayAddress": {
+      "en": "Nizamuddin East, beside Humayun’s Tomb",
+      "hi": "निज़ामुद्दीन पूर्व, हुमायूँ के मकबरे के पास"
+    },
+    "kind": {
+      "en": "Heritage garden and public park",
+      "hi": "विरासत उद्यान और सार्वजनिक पार्क"
+    },
+    "duration": "60–120",
+    "visitTip": {
+      "en": "Use the park’s own gate, choose one central lawn and a shaded return. Save a longer loop for a visit without a second monument.",
+      "hi": "उद्यान का अलग द्वार लें, एक केंद्रीय लॉन चुनें और छाया वाले रास्ते से लौटें। लंबा चक्कर उस दिन करें जब दूसरा स्मारक न देखना हो।"
+    },
+    "hoursSource": "https://www.sundernursery.org/timing.php",
+    "entrySource": null
   },
   {
     "slug": "nizamuddin-dargah",
@@ -1590,7 +1938,10 @@
       "en": "Plan around prayer and follow instructions at the entrance.",
       "hi": "इबादत का समय ध्यान में रखें और प्रवेश के निर्देश मानें।"
     },
-    "tickets": null,
+    "tickets": {
+      "en": "Use the public approach through the basti and follow the shrine attendants at the threshold.",
+      "hi": "बस्ती से आने वाला सार्वजनिक रास्ता लें और दहलीज़ पर दरगाह के सेवकों के निर्देश मानें।"
+    },
     "transit": {
       "en": "Use an auto to the Nizamuddin Basti approach and walk the last stretch.",
       "hi": "निज़ामुद्दीन बस्ती तक ऑटो लें और आख़िरी हिस्सा पैदल चलें।"
@@ -1623,7 +1974,22 @@
     "photoExtra": {
       "en": "For an exterior frame, look back along the entrance lane from a recess, leaving the passage and doorway free.",
       "hi": "बाहरी तस्वीर के लिए गली के किनारे की खाली जगह से प्रवेश की ओर देखें और रास्ता व द्वार खुला रखें।"
-    }
+    },
+    "displayAddress": {
+      "en": "Nizamuddin Basti, Nizamuddin West",
+      "hi": "निज़ामुद्दीन बस्ती, निज़ामुद्दीन पश्चिम"
+    },
+    "kind": {
+      "en": "Active Sufi shrine",
+      "hi": "सक्रिय सूफ़ी दरगाह"
+    },
+    "duration": "30–60",
+    "visitTip": {
+      "en": "Agree on a meeting spot on the wider road before entering the lanes. Keep time for the walk and follow the attendants at the shrine.",
+      "hi": "गलियों में जाने से पहले चौड़ी सड़क पर मिलने की जगह तय करें। पैदल रास्ते के लिए समय रखें और दरगाह के सेवकों के निर्देश मानें।"
+    },
+    "hoursSource": null,
+    "entrySource": "https://www.nizamuddinaulia.org/about-us/"
   },
   {
     "slug": "india-gate",
@@ -1696,7 +2062,22 @@
     "photoExtra": {
       "en": "For a second view, move to a public path off the central axis and allow space around the arch in the frame.",
       "hi": "दूसरे दृश्य के लिए केंद्रीय धुरी से हटकर सार्वजनिक पथ लें और तस्वीर में मेहराब के आसपास जगह छोड़ें।"
-    }
+    },
+    "displayAddress": {
+      "en": "East end of Kartavya Path",
+      "hi": "कर्तव्य पथ का पूर्वी छोर"
+    },
+    "kind": {
+      "en": "War memorial arch and public approach",
+      "hi": "युद्ध स्मारक की मेहराब और सार्वजनिक मार्ग"
+    },
+    "duration": "25–45",
+    "visitTip": {
+      "en": "Start with a wide view from Kartavya Path and then approach on the pedestrian route. Allow extra time if adding the war memorial.",
+      "hi": "कर्तव्य पथ से खुला दृश्य देखकर शुरू करें, फिर पैदल मार्ग से पास जाएँ। समर स्मारक भी देखें तो अतिरिक्त समय रखें।"
+    },
+    "hoursSource": null,
+    "entrySource": null
   },
   {
     "slug": "national-war-memorial",
@@ -1732,8 +2113,14 @@
       "en": "Directorate of National War Memorial & Museum",
       "hi": "राष्ट्रीय समर स्मारक और संग्रहालय निदेशालय"
     },
-    "hours": null,
-    "tickets": null,
+    "hours": {
+      "en": "November–March 09:00–19:30, last entry 19:00. April–October 09:00–20:30, last entry 20:00. See the memorial’s notice for ceremony-day access.",
+      "hi": "नवंबर–मार्च 09:00–19:30, अंतिम प्रवेश 19:00। अप्रैल–अक्टूबर 09:00–20:30, अंतिम प्रवेश 20:00। समारोह के दिन प्रवेश के लिए स्मारक की सूचना देखें।"
+    },
+    "tickets": {
+      "en": "Free entry. Use the dedicated memorial entrance from the India Gate side.",
+      "hi": "निःशुल्क प्रवेश। इंडिया गेट की ओर से स्मारक का अलग द्वार लें।"
+    },
     "transit": {
       "en": "From India Gate use the dedicated visitor approach to the memorial.",
       "hi": "इंडिया गेट से समर स्मारक के अलग आगंतुक प्रवेश की ओर जाएँ।"
@@ -1766,7 +2153,22 @@
     "photoExtra": {
       "en": "Frame a section of the curved inscription wall from the open path, keeping visitors reading names outside the shot.",
       "hi": "खुले पथ से अभिलेख की घुमावदार दीवार का हिस्सा लें और नाम पढ़ते आगंतुकों को तस्वीर से बाहर रखें।"
-    }
+    },
+    "displayAddress": {
+      "en": "Visitor entrance, India Gate Circle",
+      "hi": "आगंतुक प्रवेश, इंडिया गेट सर्किल"
+    },
+    "kind": {
+      "en": "National military memorial",
+      "hi": "राष्ट्रीय सैन्य स्मारक"
+    },
+    "duration": "35–60",
+    "visitTip": {
+      "en": "Leave enough time to read the names along one ring and follow the posted route around the obelisk. Arrive before the last admission listed on the visitor page.",
+      "hi": "एक घेरे में नाम पढ़ने और स्तंभ के आसपास चिह्नित मार्ग से चलने का समय रखें। आगंतुक पृष्ठ पर दिए अंतिम प्रवेश से पहले पहुँचें।"
+    },
+    "hoursSource": "https://nationalwarmemorial.gov.in/plan-your-visit",
+    "entrySource": "https://nationalwarmemorial.gov.in/plan-your-visit"
   },
   {
     "slug": "agrasen-ki-baoli",
@@ -1806,7 +2208,10 @@
       "en": "09:00–17:30 daily, per Delhi Tourism.",
       "hi": "दिल्ली पर्यटन के अनुसार रोज़ 09:00–17:30।"
     },
-    "tickets": null,
+    "tickets": {
+      "en": "Use the visitor entrance on Hailey Road. The upper landing is the easiest place to see the well without taking the long stairs.",
+      "hi": "हेली रोड पर आगंतुक द्वार लें। लंबी सीढ़ियाँ उतरे बिना बावली देखने के लिए ऊपरी चबूतरा सबसे आसान जगह है।"
+    },
     "transit": {
       "en": "Walk to Hailey Road from Janpath or Mandi House metro.",
       "hi": "जनपथ या मंडी हाउस मेट्रो से हेली रोड तक पैदल जाएँ।"
@@ -1839,7 +2244,22 @@
     "photoExtra": {
       "en": "From a broad landing, turn slightly to show the stairs beside the repeated side arches. Let people pass before stopping.",
       "hi": "चौड़े चबूतरे से थोड़ा मुड़कर सीढ़ियों के साथ बगल की मेहराबों का क्रम दिखाएँ। रुकने से पहले लोगों को निकलने दें।"
-    }
+    },
+    "displayAddress": {
+      "en": "Hailey Road",
+      "hi": "हेली रोड"
+    },
+    "kind": {
+      "en": "Historic stone stepwell",
+      "hi": "ऐतिहासिक पत्थर की बावली"
+    },
+    "duration": "15–35",
+    "visitTip": {
+      "en": "See the full stairway from the upper landing. Descend only as far as you are comfortable climbing back, especially when the stone is wet.",
+      "hi": "ऊपरी चबूतरे से पूरी सीढ़ी देखें। उतना ही उतरें जितना आसानी से चढ़ सकें, खासकर पत्थर गीला हो तो।"
+    },
+    "hoursSource": null,
+    "entrySource": "https://www.delhitourism.gov.in/dt/explore_the_city/agrasen_ki_baoli.html"
   },
   {
     "slug": "jantar-mantar",
@@ -1875,7 +2295,10 @@
       "en": "Archaeological Survey of India",
       "hi": "भारतीय पुरातत्व सर्वेक्षण"
     },
-    "hours": null,
+    "hours": {
+      "en": "Daily from sunrise to sunset, as listed by Delhi Tourism.",
+      "hi": "दिल्ली पर्यटन के अनुसार रोज़ सूर्योदय से सूर्यास्त तक।"
+    },
     "tickets": {
       "en": "Ticketed; check the ASI rate for your category.",
       "hi": "टिकट ज़रूरी है। अपनी श्रेणी की दर भारतीय पुरातत्व सर्वेक्षण के यहाँ देखें।"
@@ -1912,7 +2335,22 @@
     "photoExtra": {
       "en": "Use a side view of Misra Yantra from the visitor path to bring its curves into the same frame.",
       "hi": "आगंतुक पथ से मिश्र यंत्र को किनारे से लें ताकि उसकी घुमावदार रेखाएँ एक फ़्रेम में आएँ।"
-    }
+    },
+    "displayAddress": {
+      "en": "Sansad Marg",
+      "hi": "संसद मार्ग"
+    },
+    "kind": {
+      "en": "Historic masonry observatory",
+      "hi": "ऐतिहासिक पत्थर की वेधशाला"
+    },
+    "duration": "35–60",
+    "visitTip": {
+      "en": "Read the diagrams before walking around the instruments. Follow the open paths so you can compare the shadows and geometry from ground level.",
+      "hi": "यंत्रों के आसपास चलने से पहले चित्र पढ़ें। खुले रास्तों से नीचे खड़े होकर छाया और बनावट की तुलना करें।"
+    },
+    "hoursSource": "https://www.delhitourism.gov.in/tourist_place/jantar_mantar.html",
+    "entrySource": null
   },
   {
     "slug": "connaught-place",
@@ -1985,7 +2423,22 @@
     "photoExtra": {
       "en": "Take the second frame along the curve of the white façades from a signed pedestrian crossing or an open pavement.",
       "hi": "चिह्नित पारपथ या खुले फुटपाथ से सफ़ेद मुखभागों के घुमाव के साथ दूसरी तस्वीर लें।"
-    }
+    },
+    "displayAddress": {
+      "en": "Inner Circle at Rajiv Chowk",
+      "hi": "राजीव चौक का इनर सर्किल"
+    },
+    "kind": {
+      "en": "Commercial district and colonnades",
+      "hi": "व्यापारिक इलाका और स्तंभों वाले बरामदे"
+    },
+    "duration": "45–90",
+    "visitTip": {
+      "en": "Pick a block before leaving the metro. Walk the colonnade of that ring before using a marked crossing to change rings.",
+      "hi": "मेट्रो से निकलने से पहले ब्लॉक चुनें। दूसरा घेरा लेने को चिह्नित पारपथ इस्तेमाल करने से पहले उसी घेरे के बरामदे में चलें।"
+    },
+    "hoursSource": null,
+    "entrySource": null
   },
   {
     "slug": "gurudwara-bangla-sahib",
@@ -2021,7 +2474,10 @@
       "en": "Delhi Sikh Gurdwara Management Committee",
       "hi": "दिल्ली सिख गुरुद्वारा प्रबंधक कमेटी"
     },
-    "hours": null,
+    "hours": {
+      "en": "For worship and special programmes, use the gurdwara committee’s schedule and follow the attendants at the entrance.",
+      "hi": "उपासना और विशेष कार्यक्रमों के लिए गुरुद्वारा समिति की समय-सारणी देखें और द्वार पर सेवकों के निर्देश मानें।"
+    },
     "tickets": {
       "en": "Free entry to the prayer hall.",
       "hi": "दरबार में प्रवेश निःशुल्क है।"
@@ -2058,7 +2514,22 @@
     "photoExtra": {
       "en": "Try a low viewpoint from a permitted path to emphasise the sarovar, while leaving room for people circling it.",
       "hi": "अनुमत रास्ते पर नीचे से सरोवर को प्रमुखता दें और उसकी परिक्रमा करने वालों के लिए जगह छोड़ें।"
-    }
+    },
+    "displayAddress": {
+      "en": "Ashoka Road",
+      "hi": "अशोक रोड"
+    },
+    "kind": {
+      "en": "Active Sikh shrine and sarovar",
+      "hi": "सक्रिय सिख गुरुद्वारा और सरोवर"
+    },
+    "duration": "30–60",
+    "visitTip": {
+      "en": "Allow time to leave shoes and cover your head before entering. Keep the path around the sarovar clear for others.",
+      "hi": "प्रवेश से पहले जूते जमा करने और सिर ढकने का समय रखें। सरोवर के आसपास दूसरों के लिए रास्ता खुला रखें।"
+    },
+    "hoursSource": "https://www.dsgmc.in/",
+    "entrySource": null
   },
   {
     "slug": "national-gallery-modern-art",
@@ -2094,8 +2565,14 @@
       "en": "National Gallery of Modern Art, Ministry of Culture",
       "hi": "राष्ट्रीय आधुनिक कला संग्रहालय, संस्कृति मंत्रालय"
     },
-    "hours": null,
-    "tickets": null,
+    "hours": {
+      "en": "Tuesday–Friday 10:00–18:00. Saturday–Sunday 11:00–20:00. Closed Mondays and national holidays.",
+      "hi": "मंगलवार–शुक्रवार 10:00–18:00। शनिवार–रविवार 11:00–20:00। सोमवार और राष्ट्रीय छुट्टियों पर बंद।"
+    },
+    "tickets": {
+      "en": "Use the Jaipur House admission desk for entry and ask about tickets for special exhibitions when choosing what to see.",
+      "hi": "प्रवेश के लिए जयपुर हाउस के प्रवेश काउंटर पर जाएँ। प्रदर्शनी चुनते समय विशेष प्रदर्शनियों के टिकट पूछें।"
+    },
     "transit": {
       "en": "Ask for Jaipur House by India Gate for the last leg.",
       "hi": "आख़िरी हिस्से के लिए इंडिया गेट के पास जयपुर हाउस बताएँ।"
@@ -2128,7 +2605,22 @@
     "photoExtra": {
       "en": "From the public approach, take an angled view to show Jaipur House’s projecting entrance against the main façade.",
       "hi": "सार्वजनिक रास्ते से तिरछी तस्वीर लें ताकि मुख्य मुखभाग के सामने उभरा जयपुर हाउस का प्रवेश दिखे।"
-    }
+    },
+    "displayAddress": {
+      "en": "Jaipur House near India Gate",
+      "hi": "इंडिया गेट के पास जयपुर हाउस"
+    },
+    "kind": {
+      "en": "Modern art gallery in a historic residence",
+      "hi": "ऐतिहासिक आवास में आधुनिक कला दीर्घा"
+    },
+    "duration": "75–120",
+    "visitTip": {
+      "en": "Choose an exhibition before crossing Jaipur House. Save ten minutes for the exterior, where the historic residence is easier to read as a whole.",
+      "hi": "जयपुर हाउस पार करने से पहले एक प्रदर्शनी चुनें। बाहर के लिए दस मिनट रखें, जहाँ ऐतिहासिक आवास को पूरा देख सकते हैं।"
+    },
+    "hoursSource": "https://ngmaindia.gov.in/plan-your-visit.asp",
+    "entrySource": "https://ngmaindia.gov.in/plan-your-visit.asp"
   },
   {
     "slug": "lodhi-garden",
@@ -2204,7 +2696,22 @@
     "photoExtra": {
       "en": "Photograph a tomb through trees from an established path, using the garden setting alongside the stonework.",
       "hi": "बने हुए पथ से पेड़ों के बीच मकबरे की तस्वीर लें ताकि पत्थर के साथ उद्यान भी दिखे।"
-    }
+    },
+    "displayAddress": {
+      "en": "Lodhi Road",
+      "hi": "लोदी रोड"
+    },
+    "kind": {
+      "en": "Public garden with historic tombs",
+      "hi": "ऐतिहासिक मकबरों वाला सार्वजनिक उद्यान"
+    },
+    "duration": "45–90",
+    "visitTip": {
+      "en": "Pick two structures and return to the same gate if time is short. Stay on the garden paths between the monuments.",
+      "hi": "समय कम हो तो दो स्मारक चुनें और उसी द्वार पर लौटें। स्मारकों के बीच उद्यान पथ पर रहें।"
+    },
+    "hoursSource": null,
+    "entrySource": null
   },
   {
     "slug": "safdarjungs-tomb",
@@ -2280,7 +2787,22 @@
     "photoExtra": {
       "en": "From a side path, take a three-quarter view of the platform and dome to complement the central-axis frame.",
       "hi": "बगल की पगडंडी से चबूतरे और गुंबद का तिरछा दृश्य लें, ताकि बीच की धुरी वाली तस्वीर के साथ दूसरा कोण मिले।"
-    }
+    },
+    "displayAddress": {
+      "en": "Aurobindo Marg, near Lodhi Road",
+      "hi": "लोदी रोड के पास अरविंदो मार्ग"
+    },
+    "kind": {
+      "en": "Late Mughal garden mausoleum",
+      "hi": "उत्तर मुग़ल काल का बाग़-मकबरा"
+    },
+    "duration": "35–70",
+    "visitTip": {
+      "en": "Walk the main axis first and return by a side path. If visiting Lodhi Garden too, give each site its own stop.",
+      "hi": "पहले मुख्य धुरी पर चलें, फिर किनारे की पगडंडी से लौटें। लोदी उद्यान भी देखें तो दोनों के लिए अलग पड़ाव रखें।"
+    },
+    "hoursSource": null,
+    "entrySource": null
   },
   {
     "slug": "akshardham",
@@ -2356,6 +2878,21 @@
     "photoExtra": {
       "en": "Check the official permitted-items rules before leaving. Keep your camera outside the restricted complex and use the official gallery for interior views.",
       "hi": "निकलने से पहले अनुमत सामान के आधिकारिक नियम देखें। कैमरा प्रतिबंधित परिसर से बाहर रखें और अंदर के दृश्यों के लिए आधिकारिक चित्र दीर्घा देखें।"
-    }
+    },
+    "displayAddress": {
+      "en": "Noida Link Road, Pandav Nagar",
+      "hi": "नोएडा लिंक रोड, पांडव नगर"
+    },
+    "kind": {
+      "en": "BAPS mandir and exhibition complex",
+      "hi": "बीएपीएस मंदिर और प्रदर्शनी परिसर"
+    },
+    "duration": "90–180",
+    "visitTip": {
+      "en": "Check the permitted-items rules before boarding the metro. Choose temple-only or temple plus exhibitions before you queue.",
+      "hi": "मेट्रो लेने से पहले अनुमत सामान के नियम पढ़ें। कतार में लगने से पहले तय करें कि केवल मंदिर देखना है या प्रदर्शनी भी।"
+    },
+    "hoursSource": null,
+    "entrySource": null
   }
 ]
