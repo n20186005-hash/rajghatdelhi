@@ -1,16 +1,91 @@
-import fs from 'node:fs/promises';import path from 'node:path';import React from 'react';import {renderToString} from 'react-dom/server';
-import Home,{copy,site} from '../client/src/pages/Home';import Policy,{policyData} from '../client/src/pages/Policy';import NotFound from '../client/src/pages/NotFound';
-const out=path.resolve('dist/public'),base='https://rajghatdelhi.com';const template=await fs.readFile(out+'/index.html','utf8');const esc=(s:string)=>s.replaceAll('&','&amp;').replaceAll('"','&quot;').replaceAll('<','&lt;');
-for(const route of ['/','/en/','/privacy/','/terms/','/cookies/','/404.html']){
- const home=route==='/'||route==='/en/',hi=route==='/',kind=route.slice(1,-1) as keyof typeof policyData;const lang=hi?'hi':'en';
- const title=home?(hi?'राजघाट दिल्ली: समय, प्रवेश और यात्रा गाइड':'Raj Ghat Delhi: visiting hours, entry and memorial guide'):route==='/404.html'?'Page not found | Raj Ghat Field Guide':policyData[kind].title+' | Raj Ghat Field Guide';
- const description=home?(hi?'राजघाट के आधिकारिक और Maps समय में अंतर, प्रवेश, स्थान और गांधी स्मृति से भेद जानें। स्वतंत्र हिंदी आगंतुक गाइड।':'Compare official and Maps visiting hours for Raj Ghat, Gandhi’s cremation memorial. Plan entry and location, and distinguish Gandhi Smriti. Independent visitor guide.'):route==='/404.html'?'This address does not exist in the Raj Ghat visitor guide.':policyData[kind].description;
- const component=home?<Home initialLang={hi?'hi':'en'}/>:route==='/404.html'?<NotFound/>:<Policy type={kind}/>;
- const alternates=home?`<link rel="alternate" hreflang="hi" href="${base}/"/><link rel="alternate" hreflang="en" href="${base}/en/"/><link rel="alternate" hreflang="x-default" href="${base}/"/>`:'';
- const schema=home?`<script type="application/ld+json">${JSON.stringify({'@context':'https://schema.org','@type':'TouristAttraction','@id':base+'/#memorial',name:'Raj Ghat Memorial New Delhi',alternateName:'राजघाट स्मारक नई दिल्ली',description,url:base+route,address:{'@type':'PostalAddress',streetAddress:'Mahatma Gandhi Road / Ring Road',addressLocality:'New Delhi',addressRegion:'Delhi',postalCode:'110002',addressCountry:'IN'},geo:{'@type':'GeoCoordinates',latitude:site.lat,longitude:site.lng},hasMap:site.mapsUrl,sameAs:[site.mapsUrl]})}</script>`:'';
- const metadata=`<meta name="description" content="${esc(description)}"/><link rel="canonical" href="${base+route}"/>${alternates}<meta property="og:type" content="website"/><meta property="og:title" content="${esc(title)}"/><meta property="og:description" content="${esc(description)}"/><meta property="og:url" content="${base+route}"/><meta property="og:image" content="${base}/assets/raj-ghat-garden.svg"/><meta property="og:image:alt" content="Concept illustration, not a photograph or real site plan"/><meta property="og:locale" content="${hi?'hi_IN':'en_US'}"/><meta name="twitter:card" content="summary_large_image"/><meta name="twitter:title" content="${esc(title)}"/>${route==='/404.html'?'<meta name="robots" content="noindex"/>':''}${schema}`;
- const html=template.replace(/<html lang="[^"]*"/,`<html lang="${lang}"`).replace(/<title>.*?<\/title>/,`<title>${title}</title>`).replace('<!--ROUTE_META-->',metadata).replace('<div id="root"></div>',`<div id="root">${renderToString(component)}</div>`);
- const filename=route==='/404.html'?out+'/404.html':route==='/'?out+'/index.html':out+route+'index.html';await fs.mkdir(path.dirname(filename),{recursive:true});await fs.writeFile(filename,html);
+import fs from "node:fs/promises";
+import path from "node:path";
+import { renderToString } from "react-dom/server";
+import Home, { site } from "../client/src/pages/Home";
+import Nearby, { attractions, mapsLink, nearbyPath } from "../client/src/pages/Nearby";
+import Policy, { policyData } from "../client/src/pages/Policy";
+import NotFound from "../client/src/pages/NotFound";
+
+const out = path.resolve("dist/public");
+const base = "https://rajghatdelhi.com";
+const template = await fs.readFile(out + "/index.html", "utf8");
+const escape = (value: string) => value.replaceAll("&", "&amp;").replaceAll('"', "&quot;").replaceAll("<", "&lt;");
+const homeUrls = { hi: "/", en: "/en/" };
+const directoryUrls = { hi: nearbyPath("hi"), en: nearbyPath("en") };
+const languages = ["hi", "en"] as const;
+const policyTypes = ["privacy", "terms", "cookies"] as const;
+
+const pages = [
+  ...languages.map(lang => ({
+    lang, route: homeUrls[lang], urls: homeUrls,
+    component: <Home initialLang={lang} />,
+    title: lang === "hi" ? "राजघाट दिल्ली: समय, प्रवेश और यात्रा गाइड" : "Raj Ghat Delhi: visiting hours, entry and memorial guide",
+    description: lang === "hi" ? "राजघाट के आधिकारिक और Maps समय में अंतर, प्रवेश, स्थान और गांधी स्मृति से भेद जानें। स्वतंत्र हिंदी आगंतुक गाइड।" : "Compare official and Maps visiting hours for Raj Ghat, Gandhi’s cremation memorial. Plan entry and location, and distinguish Gandhi Smriti. Independent visitor guide.",
+    image: "/assets/raj-ghat-garden.svg", imageAlt: "Raj Ghat Memorial New Delhi",
+    schema: { "@type": "TouristAttraction", "@id": base + "/#memorial", name: "Raj Ghat Memorial New Delhi", alternateName: "राजघाट स्मारक नई दिल्ली",
+      address: { "@type": "PostalAddress", streetAddress: "Mahatma Gandhi Road / Ring Road", addressLocality: "New Delhi", addressRegion: "Delhi", postalCode: "110002", addressCountry: "IN" },
+      geo: { "@type": "GeoCoordinates", latitude: site.lat, longitude: site.lng }, hasMap: site.mapsUrl, sameAs: [site.mapsUrl] },
+  })),
+  ...languages.map(lang => ({
+    lang, route: directoryUrls[lang], urls: directoryUrls, component: <Nearby lang={lang} />,
+    title: lang === "hi" ? "राजघाट के आसपास घूमने की जगहें | दिल्ली गाइड" : "Places to visit around Raj Ghat | Delhi Field Guide",
+    description: lang === "hi" ? "राजघाट के आसपास पुरानी दिल्ली, निज़ामुद्दीन और नई दिल्ली के दर्शनीय स्थलों के लिए यात्रा मार्ग, तस्वीरें और मानचित्र।" : "Plan visits to museums, markets, monuments and gardens around Raj Ghat with photos, maps and travel tips for each stop.",
+    image: attractions[0].image, imageAlt: attractions[0].name[lang],
+    schema: { "@type": "ItemList", itemListElement: attractions.map((item, index) => ({
+      "@type": "ListItem", position: index + 1, name: item.name[lang], url: base + nearbyPath(lang, item.slug),
+    })) },
+  })),
+  ...attractions.flatMap(place => languages.map(lang => ({
+    lang, route: nearbyPath(lang, place.slug), urls: { hi: nearbyPath("hi", place.slug), en: nearbyPath("en", place.slug) },
+    component: <Nearby lang={lang} slug={place.slug} />,
+    title: lang === "hi" ? `${place.name.hi}, दिल्ली | यात्रा और मानचित्र` : `${place.name.en}, Delhi | Visitor Guide and Map`,
+    description: place.about[lang], image: place.image, imageAlt: place.name[lang],
+    schema: { "@type": "TouristAttraction", name: place.name[lang], alternateName: place.name[lang === "hi" ? "en" : "hi"],
+      address: { "@type": "PostalAddress", streetAddress: place.address, addressLocality: "Delhi", addressCountry: "IN" }, hasMap: mapsLink(place),
+    },
+  }))),
+  ...policyTypes.map(kind => ({
+    lang: "en", route: `/${kind}/`, component: <Policy type={kind} />, title: policyData[kind].title + " | Raj Ghat Field Guide",
+    description: policyData[kind].description, image: "/assets/raj-ghat-garden.svg", imageAlt: "Raj Ghat Memorial New Delhi",
+  })),
+  { lang: "en", route: "/404.html", component: <NotFound />, title: "Page not found | Raj Ghat Field Guide",
+    description: "This address does not exist in the Raj Ghat visitor guide.", image: "/assets/raj-ghat-garden.svg", imageAlt: "Raj Ghat Memorial New Delhi" },
+];
+
+for (const page of pages) {
+  const { lang, route, title, description } = page;
+  const canonical = base + route;
+  const alternates = "urls" in page ? [...languages, "x-default" as const].map(code =>
+    `<link rel="alternate" hreflang="${code}" href="${base + page.urls[code === "x-default" ? "hi" : code]}"/>`).join("") : "";
+  const schema = "schema" in page ? `<script type="application/ld+json">${JSON.stringify({
+    "@context": "https://schema.org", ...page.schema, description, url: canonical, image: base + page.image,
+  }).replaceAll("<", "\\u003c")}</script>` : "";
+  const metadata = [
+    `<meta name="description" content="${escape(description)}"/>`,
+    `<link rel="canonical" href="${canonical}"/>`, alternates,
+    '<meta property="og:type" content="website"/>',
+    `<meta property="og:title" content="${escape(title)}"/>`,
+    `<meta property="og:description" content="${escape(description)}"/>`,
+    `<meta property="og:url" content="${canonical}"/>`,
+    `<meta property="og:image" content="${base + page.image}"/>`,
+    `<meta property="og:image:alt" content="${escape(page.imageAlt)}"/>`,
+    `<meta property="og:locale" content="${lang === "hi" ? "hi_IN" : "en_US"}"/>`,
+    '<meta name="twitter:card" content="summary_large_image"/>',
+    `<meta name="twitter:title" content="${escape(title)}"/>`,
+    route === "/404.html" ? '<meta name="robots" content="noindex"/>' : "", schema,
+  ].join("");
+  const html = template.replace(/<html lang="[^"]*"/, `<html lang="${lang}"`)
+    .replace(/<title>.*?<\/title>/, () => `<title>${escape(title)}</title>`)
+    .replace("<!--ROUTE_META-->", () => metadata)
+    .replace('<div id="root"></div>', () => `<div id="root">${renderToString(page.component)}</div>`);
+  const filename = out + (route === "/404.html" ? route : route + "index.html");
+  await fs.mkdir(path.dirname(filename), { recursive: true });
+  await fs.writeFile(filename, html);
 }
-await fs.writeFile(out+'/sitemap.xml',`<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">${['/','/en/','/privacy/','/terms/','/cookies/'].map(p=>`<url><loc>${base+p}</loc>${p==='/'||p==='/en/'?`<xhtml:link rel="alternate" hreflang="hi" href="${base}/"/><xhtml:link rel="alternate" hreflang="en" href="${base}/en/"/>`:''}</url>`).join('')}</urlset>`);
-await fs.writeFile(out+'/robots.txt','User-agent: *\nAllow: /\nSitemap: '+base+'/sitemap.xml\n');
+
+const entries = pages.filter(page => page.route !== "/404.html").map(page => {
+  const alternates = "urls" in page ? languages.map(lang => `<xhtml:link rel="alternate" hreflang="${lang}" href="${base + page.urls[lang]}"/>`).join("") : "";
+  return `<url><loc>${base + page.route}</loc>${alternates}</url>`;
+});
+await fs.writeFile(out + "/sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">' + entries.join("") + "</urlset>");
+await fs.writeFile(out + "/robots.txt", "User-agent: *\nAllow: /\nSitemap: " + base + "/sitemap.xml\n");

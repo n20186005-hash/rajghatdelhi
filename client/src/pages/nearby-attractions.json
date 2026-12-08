@@ -1,0 +1,1401 @@
+[
+  {
+    "slug": "national-gandhi-museum",
+    "group": "memorial",
+    "name": {
+      "en": "National Gandhi Museum",
+      "hi": "राष्ट्रीय गांधी संग्रहालय"
+    },
+    "address": "Mahatma Gandhi Road",
+    "about": {
+      "en": "Start with the photographs of Gandhi’s life, then look closely at the spinning wheels and everyday objects that anchor the collection.",
+      "hi": "गांधी के जीवन की तस्वीरों से शुरू करें, फिर संग्रह में रखे चरखों और रोज़मर्रा की वस्तुओं को करीब से देखें।"
+    },
+    "route": {
+      "en": [
+        "Walk over from the samadhi and use the museum entrance across the road.",
+        "Allow 60 minutes for the galleries."
+      ],
+      "hi": [
+        "समाधि से पैदल आएँ और सड़क पार संग्रहालय के प्रवेश द्वार का उपयोग करें।",
+        "दीर्घाओं के लिए एक घंटा रखें।"
+      ]
+    },
+    "photoTip": {
+      "en": "Frame the museum entrance from the forecourt.",
+      "hi": "प्रांगण से संग्रहालय के प्रवेश द्वार की तस्वीर लें।"
+    },
+    "image": "/assets/nearby/national-gandhi-museum.webp",
+    "photoSource": "https://mindtrip.ai/attraction/new-delhi-national-capital-territory/national-gandhi-museum/at-KjmGwMBH",
+    "reference": "https://en.wikipedia.org/wiki/National_Gandhi_Museum",
+    "source": "https://gandhimuseum.org/museum/index.php/visit/plan-your-visit",
+    "manager": {
+      "en": "National Gandhi Museum",
+      "hi": "राष्ट्रीय गांधी संग्रहालय"
+    },
+    "hours": {
+      "en": "Tuesday–Sunday 10:00–17:00; last entry 16:30",
+      "hi": "मंगलवार–रविवार 10:00–17:00, अंतिम प्रवेश 16:30"
+    },
+    "tickets": {
+      "en": "Free entry",
+      "hi": "निःशुल्क प्रवेश"
+    },
+    "transit": {
+      "en": "From Raj Ghat, cross Mahatma Gandhi Road at a designated crossing.",
+      "hi": "राजघाट से महात्मा गांधी मार्ग को निर्धारित पारपथ से पार करें।"
+    },
+    "rating": {
+      "value": "4.5",
+      "count": 910,
+      "date": "2026-12-08",
+      "source": "https://wanderlog.com/place/details/116911/national-gandhi-museum"
+    }
+  },
+  {
+    "slug": "gandhi-smriti",
+    "group": "memorial",
+    "name": {
+      "en": "Gandhi Smriti",
+      "hi": "गांधी स्मृति"
+    },
+    "address": "5 Tees January Marg",
+    "about": {
+      "en": "At the former Birla House, follow Gandhi’s final walk from his room to the prayer ground where he was assassinated on 30 January 1948.",
+      "hi": "पूर्व बिड़ला हाउस में गांधी के कमरे से प्रार्थना स्थल तक उनका अंतिम पैदल मार्ग देखें, जहाँ 30 जनवरी 1948 को उनकी हत्या हुई थी।"
+    },
+    "route": {
+      "en": [
+        "Enter on Tees January Marg, see the preserved room, then follow the marked footsteps outside."
+      ],
+      "hi": [
+        "तीस जनवरी मार्ग से प्रवेश करें, संरक्षित कमरा देखें और बाहर अंकित पदचिह्नों का अनुसरण करें।"
+      ]
+    },
+    "photoTip": {
+      "en": "Photograph the footsteps from the side of the path.",
+      "hi": "पगडंडी के किनारे से पदचिह्नों की तस्वीर लें।"
+    },
+    "image": "/assets/nearby/gandhi-smriti.webp",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Birla_HouseGandhi_Smriti%2C_New_Delhi.jpg",
+    "reference": "https://en.wikipedia.org/wiki/Gandhi_Smriti",
+    "source": "https://www.gandhismriti.gov.in/",
+    "manager": {
+      "en": "Gandhi Smriti and Darshan Samiti",
+      "hi": "गांधी स्मृति एवं दर्शन समिति"
+    },
+    "hours": {
+      "en": "Tuesday–Sunday 10:00–17:00",
+      "hi": "मंगलवार–रविवार 10:00–17:00"
+    },
+    "tickets": {
+      "en": "Free entry",
+      "hi": "निःशुल्क प्रवेश"
+    },
+    "transit": {
+      "en": "Use the Tees January Marg address for an auto or taxi from central Delhi.",
+      "hi": "मध्य दिल्ली से ऑटो या टैक्सी के लिए तीस जनवरी मार्ग का पता दें।"
+    },
+    "rating": {
+      "value": "4.5",
+      "count": 6019,
+      "date": "2026-12-08",
+      "source": "https://wanderlog.com/place/details/6451/gandhi-smriti"
+    }
+  },
+  {
+    "slug": "red-fort",
+    "group": "old",
+    "name": {
+      "en": "Red Fort",
+      "hi": "लाल किला"
+    },
+    "address": "Netaji Subhash Marg",
+    "about": {
+      "en": "The Lahori Gate opens into a covered bazaar and a sequence of Mughal audience halls. Watch how the red sandstone gives way to more delicate pavilion details.",
+      "hi": "लाहौरी दरवाज़े के बाद छत्ते वाला बाज़ार और मुग़ल दरबारों की शृंखला आती है। लाल बलुआ पत्थर से मंडपों की बारीक कारीगरी तक का बदलाव देखें।"
+    },
+    "route": {
+      "en": [
+        "Approach from Lal Quila metro, pass through Chhatta Chowk and give the Diwan-i-Aam its own stop."
+      ],
+      "hi": [
+        "लाल किला मेट्रो से आएँ, छत्ता चौक पार करें और दीवान-ए-आम में रुकें।"
+      ]
+    },
+    "photoTip": {
+      "en": "Frame Lahori Gate from the public approach without blocking the security queue.",
+      "hi": "सुरक्षा कतार से हटकर सार्वजनिक रास्ते से लाहौरी दरवाज़े की तस्वीर लें।"
+    },
+    "image": "/assets/nearby/red-fort.webp",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Delhi_fort.jpg",
+    "reference": "https://en.wikipedia.org/wiki/Red_Fort",
+    "source": "https://asi.nic.in/admin/whatsnew/download/524",
+    "manager": {
+      "en": "Archaeological Survey of India",
+      "hi": "भारतीय पुरातत्व सर्वेक्षण"
+    },
+    "hours": {
+      "en": "Sunrise to sunset on opening days",
+      "hi": "खुले दिनों में सूर्योदय से सूर्यास्त तक"
+    },
+    "tickets": {
+      "en": "Ticketed; check the ASI portal for current rates.",
+      "hi": "टिकट ज़रूरी है। वर्तमान दर भारतीय पुरातत्व सर्वेक्षण के पोर्टल पर देखें।"
+    },
+    "transit": {
+      "en": "Lal Quila metro station serves the entrance approach.",
+      "hi": "लाल किला मेट्रो स्टेशन से प्रवेश तक जाएँ।"
+    },
+    "rating": null
+  },
+  {
+    "slug": "jama-masjid",
+    "group": "old",
+    "name": {
+      "en": "Jama Masjid",
+      "hi": "जामा मस्जिद"
+    },
+    "address": "Off Netaji Subhash Marg",
+    "about": {
+      "en": "Shah Jahan’s mosque opens onto a vast courtyard with striped minarets and a prayer hall at the far end.",
+      "hi": "शाहजहाँ की मस्जिद में विशाल आँगन, धारीदार मीनारें और सामने नमाज़गाह है।"
+    },
+    "route": {
+      "en": [
+        "Walk from Chawri Bazaar, climb to the visitor entrance and check the prayer schedule before crossing the courtyard."
+      ],
+      "hi": [
+        "चावड़ी बाज़ार से पैदल आकर सीढ़ियों से आगंतुक द्वार तक जाएँ और आँगन में जाने से पहले नमाज़ का समय देखें।"
+      ]
+    },
+    "photoTip": {
+      "en": "If photography is allowed, compose the arches from the courtyard edge.",
+      "hi": "फ़ोटोग्राफ़ी की अनुमति हो तो आँगन के किनारे से मेहराबों की तस्वीर लें।"
+    },
+    "image": "/assets/nearby/jama-masjid.webp",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Jama_Masjid_-_In_the_Noon.jpg",
+    "reference": "https://en.wikipedia.org/wiki/Jama_Masjid,_Delhi",
+    "source": "https://delhitourism.gov.in/tourist_place/jama_masjid.html",
+    "manager": null,
+    "hours": {
+      "en": "Delhi Tourism lists 08:00–sunset for international visitors and 11:00–sunset for Indian visitors.",
+      "hi": "दिल्ली पर्यटन के अनुसार विदेशी आगंतुकों के लिए 08:00 से सूर्यास्त और भारतीय आगंतुकों के लिए 11:00 से सूर्यास्त तक।"
+    },
+    "tickets": {
+      "en": "Delhi Tourism lists free entry for Indian visitors and ₹400 for international visitors.",
+      "hi": "दिल्ली पर्यटन के अनुसार भारतीय आगंतुकों का प्रवेश निःशुल्क और विदेशी आगंतुकों का टिकट ₹400 है।"
+    },
+    "transit": {
+      "en": "Take the metro to Chawri Bazaar and continue on foot.",
+      "hi": "मेट्रो से चावड़ी बाज़ार उतरें और पैदल आगे जाएँ।"
+    },
+    "rating": null
+  },
+  {
+    "slug": "feroz-shah-kotla",
+    "group": "memorial",
+    "name": {
+      "en": "Feroz Shah Kotla",
+      "hi": "फ़िरोज़ शाह कोटला"
+    },
+    "address": "Bahadur Shah Zafar Marg",
+    "about": {
+      "en": "A polished Ashokan pillar stands above the ruins of Firoz Shah Tughlaq’s citadel. Look up from ground level to see the pillar against the rubble masonry.",
+      "hi": "फ़िरोज़ शाह तुग़लक़ के दुर्ग के अवशेषों पर अशोक का चमकदार स्तंभ खड़ा है। नीचे से पत्थर की चिनाई के ऊपर उठते स्तंभ को देखें।"
+    },
+    "route": {
+      "en": [
+        "Use the monument entrance on Bahadur Shah Zafar Marg.",
+        "Follow the open paths from the citadel walls toward the pillar."
+      ],
+      "hi": [
+        "बहादुर शाह ज़फ़र मार्ग से स्मारक में प्रवेश करें।",
+        "खुले रास्तों से दुर्ग की दीवारों से स्तंभ तक जाएँ।"
+      ]
+    },
+    "photoTip": {
+      "en": "Use the base of the platform to frame the pillar from below.",
+      "hi": "चबूतरे के नीचे से स्तंभ की ऊँचाई दिखाती तस्वीर लें।"
+    },
+    "image": "/assets/nearby/feroz-shah-kotla.webp",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Ferozabad_Panorama.jpg",
+    "reference": "https://en.wikipedia.org/wiki/Feroz_Shah_Kotla",
+    "source": "https://asi.nic.in/",
+    "manager": {
+      "en": "Archaeological Survey of India",
+      "hi": "भारतीय पुरातत्व सर्वेक्षण"
+    },
+    "hours": null,
+    "tickets": {
+      "en": "Ticketed monument. Use the ASI visitor portal for rates.",
+      "hi": "स्मारक के लिए टिकट लगता है। दरें भारतीय पुरातत्व सर्वेक्षण के आगंतुक पोर्टल पर देखें।"
+    },
+    "transit": {
+      "en": "Start from Delhi Gate metro and walk toward Bahadur Shah Zafar Marg.",
+      "hi": "दिल्ली गेट मेट्रो से बहादुर शाह ज़फ़र मार्ग की ओर पैदल जाएँ।"
+    },
+    "rating": null
+  },
+  {
+    "slug": "shankar-dolls-museum",
+    "group": "memorial",
+    "name": {
+      "en": "Shankar’s International Dolls Museum",
+      "hi": "शंकर अंतरराष्ट्रीय गुड़िया संग्रहालय"
+    },
+    "address": "Nehru House, Bahadur Shah Zafar Marg",
+    "about": {
+      "en": "The collection brings together dolls dressed in regional and national costumes. Compare the fabrics and headwear across the Indian and international displays.",
+      "hi": "क्षेत्रीय और राष्ट्रीय वेशभूषाओं में सजी गुड़ियों के संग्रह में भारतीय और विदेशी प्रदर्शनों की पोशाक व सिर के आभूषणों की तुलना करें।"
+    },
+    "route": {
+      "en": [
+        "Start at ITO and head to Nehru House.",
+        "Give each display room a separate pass with children."
+      ],
+      "hi": [
+        "आईटीओ से नेहरू हाउस जाएँ।",
+        "बच्चों के साथ हर प्रदर्शनी कक्ष को अलग से देखें।"
+      ]
+    },
+    "photoTip": {
+      "en": "Use the street entrance for a souvenir photograph and follow gallery camera rules inside.",
+      "hi": "स्मृति के लिए सड़क वाले प्रवेश की तस्वीर लें और अंदर कैमरा नियम मानें।"
+    },
+    "image": "/assets/nearby/shankar-dolls-museum.webp",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:ShankarsInternationalDollsMuseum.jpg",
+    "reference": "https://en.wikipedia.org/wiki/Shankar%27s_International_Dolls_Museum",
+    "source": "https://www.delhitourism.gov.in/entertainment/children_entertainment.html",
+    "manager": {
+      "en": "Children’s Book Trust",
+      "hi": "चिल्ड्रन्स बुक ट्रस्ट"
+    },
+    "hours": null,
+    "tickets": null,
+    "transit": {
+      "en": "Use ITO metro for Nehru House.",
+      "hi": "नेहरू हाउस के लिए आईटीओ मेट्रो लें।"
+    },
+    "rating": null
+  },
+  {
+    "slug": "khooni-darwaza",
+    "group": "memorial",
+    "name": {
+      "en": "Khooni Darwaza",
+      "hi": "खूनी दरवाज़ा"
+    },
+    "address": "Bahadur Shah Zafar Marg",
+    "about": {
+      "en": "The freestanding gateway near Delhi Gate predates 1857. It later became associated with the killing of Mughal princes after the uprising.",
+      "hi": "दिल्ली गेट के पास अकेला खड़ा यह दरवाज़ा 1857 से पहले का है। बाद में यह विद्रोह के बाद मुग़ल राजकुमारों की हत्या से जुड़ा।"
+    },
+    "route": {
+      "en": [
+        "See the gateway from the pavement, then carry on toward the Feroz Shah Kotla entrance.",
+        "Use marked crossings on the main road."
+      ],
+      "hi": [
+        "फुटपाथ से दरवाज़ा देखें, फिर फ़िरोज़ शाह कोटला की ओर बढ़ें।",
+        "मुख्य सड़क पर चिह्नित पारपथ का उपयोग करें।"
+      ]
+    },
+    "photoTip": {
+      "en": "Photograph the gateway from a safe pavement position with its full span in view.",
+      "hi": "सुरक्षित फुटपाथ से पूरे दरवाज़े को फ़्रेम में रखें।"
+    },
+    "image": "/assets/nearby/khooni-darwaza.webp",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Khuni_Darwaza.jpg",
+    "reference": "https://en.wikipedia.org/wiki/Khooni_Darwaza",
+    "source": "https://en.wikipedia.org/wiki/Khooni_Darwaza",
+    "manager": null,
+    "hours": null,
+    "tickets": {
+      "en": "View the gateway from public space.",
+      "hi": "सार्वजनिक स्थान से दरवाज़ा देखें।"
+    },
+    "transit": {
+      "en": "Use Delhi Gate metro and approach along the pavement.",
+      "hi": "दिल्ली गेट मेट्रो से फुटपाथ के रास्ते आएँ।"
+    },
+    "rating": null
+  },
+  {
+    "slug": "chandni-chowk",
+    "group": "old",
+    "name": {
+      "en": "Chandni Chowk",
+      "hi": "चांदनी चौक"
+    },
+    "address": "Chandni Chowk main road",
+    "about": {
+      "en": "The main avenue threads religious buildings, street food and trading lanes through Shahjahanabad. Give yourself time for the side streets as well as the main road.",
+      "hi": "शाहजहानाबाद की मुख्य सड़क पर धार्मिक स्थल, खाने की दुकानें और व्यापारिक गलियाँ मिलती हैं। मुख्य सड़क के साथ छोटी गलियों के लिए भी समय रखें।"
+    },
+    "route": {
+      "en": [
+        "Start near the Red Fort end, pause at Sis Ganj Sahib and continue west toward Fatehpuri."
+      ],
+      "hi": [
+        "लाल किले वाले छोर से शुरू करें, शीश गंज साहिब पर रुकें और पश्चिम में फ़तेहपुरी तक बढ़ें।"
+      ]
+    },
+    "photoTip": {
+      "en": "Photograph the long avenue from a clear space outside the flow of shoppers.",
+      "hi": "खरीदारों की आवाजाही से हटकर लंबी सड़क की तस्वीर लें।"
+    },
+    "image": "/assets/nearby/chandni-chowk.webp",
+    "photoSource": "https://www.outlookindia.com/national/walking-through-the-homes-in-chandni-chowk",
+    "reference": "https://en.wikipedia.org/wiki/Chandni_Chowk",
+    "source": "https://www.delhitourism.gov.in/itinerary/metro_itinerary.html",
+    "manager": null,
+    "hours": {
+      "en": "Opening hours vary by shop.",
+      "hi": "हर दुकान के खुलने का समय अलग है।"
+    },
+    "tickets": {
+      "en": "Free to walk the public avenue.",
+      "hi": "सार्वजनिक सड़क पर पैदल घूमना निःशुल्क है।"
+    },
+    "transit": {
+      "en": "Use Chandni Chowk metro for the market or Lal Quila for the east end.",
+      "hi": "बाज़ार के लिए चांदनी चौक और पूर्वी छोर के लिए लाल किला मेट्रो लें।"
+    },
+    "rating": null
+  },
+  {
+    "slug": "gurudwara-sis-ganj",
+    "group": "old",
+    "name": {
+      "en": "Gurdwara Sis Ganj Sahib",
+      "hi": "गुरुद्वारा शीश गंज साहिब"
+    },
+    "address": "Chandni Chowk main road",
+    "about": {
+      "en": "This Sikh shrine remembers Guru Tegh Bahadur. The street gives way to a space for prayer, and a visit is best paced around the congregation.",
+      "hi": "यह सिख तीर्थ गुरु तेग बहादुर की स्मृति को समर्पित है। बाज़ार से प्रार्थना स्थल में पहुँचकर संगत की गति और मर्यादा का ध्यान रखें।"
+    },
+    "route": {
+      "en": [
+        "Enter from the main avenue, cover your head and leave shoes in the designated area before going to the prayer hall."
+      ],
+      "hi": [
+        "मुख्य सड़क से प्रवेश करें, सिर ढकें और दरबार में जाने से पहले जूते निर्धारित स्थान पर जमा करें।"
+      ]
+    },
+    "photoTip": {
+      "en": "Photograph the exterior from the avenue and seek permission for indoor photography.",
+      "hi": "सड़क से बाहरी दृश्य लें और अंदर फ़ोटो के लिए अनुमति माँगें।"
+    },
+    "image": "/assets/nearby/gurudwara-sis-ganj.webp",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Sisganj_GUrudwara_in_Old_Delhi.jpg4.jpg",
+    "reference": "https://en.wikipedia.org/wiki/Gurdwara_Sis_Ganj_Sahib",
+    "source": "https://www.dsgmc.in/",
+    "manager": {
+      "en": "Delhi Sikh Gurdwara Management Committee",
+      "hi": "दिल्ली सिख गुरुद्वारा प्रबंधक कमेटी"
+    },
+    "hours": null,
+    "tickets": {
+      "en": "Free entry to the prayer hall.",
+      "hi": "दरबार में प्रवेश निःशुल्क है।"
+    },
+    "transit": {
+      "en": "Take Chandni Chowk metro and walk to the main avenue.",
+      "hi": "चांदनी चौक मेट्रो से मुख्य मार्ग तक पैदल चलें।"
+    },
+    "rating": null
+  },
+  {
+    "slug": "gali-paranthe-wali",
+    "group": "old",
+    "name": {
+      "en": "Gali Paranthe Wali",
+      "hi": "गली परांठे वाली"
+    },
+    "address": "Paranthe Wali Gali, Chandni Chowk",
+    "about": {
+      "en": "This narrow food lane is known for stuffed parathas. Compare fillings and order a small selection to share at one of the compact shops.",
+      "hi": "यह सँकरी गली भरवाँ पराठों के लिए जानी जाती है। किसी छोटी दुकान में अलग-अलग भरावन के कुछ पराठे मँगाकर बाँटें।"
+    },
+    "route": {
+      "en": [
+        "Leave Chandni Chowk on foot and pick a shop with room to sit.",
+        "Return to the avenue before continuing toward Fatehpuri."
+      ],
+      "hi": [
+        "चांदनी चौक से पैदल गली में आएँ और बैठने की जगह वाली दुकान चुनें।",
+        "फ़तेहपुरी जाने के लिए मुख्य सड़क पर लौटें।"
+      ]
+    },
+    "photoTip": {
+      "en": "Take a close-up of your plate once you’re seated.",
+      "hi": "बैठने के बाद अपनी थाली की नज़दीक से तस्वीर लें।"
+    },
+    "image": "/assets/nearby/gali-paranthe-wali.webp",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Paratha_stall_in_Parathe_wali_gali%2C_Delhi%2C_India.JPG",
+    "reference": "https://en.wikipedia.org/wiki/Gali_Paranthe_Wali",
+    "source": "https://en.wikipedia.org/wiki/Gali_Paranthe_Wali",
+    "manager": null,
+    "hours": {
+      "en": "Opening hours vary by restaurant.",
+      "hi": "हर भोजनालय के खुलने का समय अलग है।"
+    },
+    "tickets": {
+      "en": "The lane is public; food is priced by each shop.",
+      "hi": "गली सार्वजनिक है। खाने की कीमत हर दुकान अलग तय करती है।"
+    },
+    "transit": {
+      "en": "Arrive on foot from Chandni Chowk metro and navigate to Paranthe Wali Gali.",
+      "hi": "चांदनी चौक मेट्रो से पैदल परांठे वाली गली तक आएँ।"
+    },
+    "rating": null
+  },
+  {
+    "slug": "khari-baoli",
+    "group": "old",
+    "name": {
+      "en": "Khari Baoli",
+      "hi": "खारी बावली"
+    },
+    "address": "Khari Baoli Road, Fatehpuri",
+    "about": {
+      "en": "Sacks of dried chillies, nuts and spices identify this wholesale market at the west end of Chandni Chowk. Browse a handful of shops on the main lane.",
+      "hi": "चांदनी चौक के पश्चिमी छोर के इस थोक बाज़ार में सूखी मिर्च, मेवे और मसालों की बोरियाँ दिखती हैं। मुख्य गली की कुछ दुकानों पर रुकें।"
+    },
+    "route": {
+      "en": [
+        "Start at Fatehpuri Masjid, continue west into the spice market and leave room for handcarts in the lanes."
+      ],
+      "hi": [
+        "फ़तेहपुरी मस्जिद से पश्चिम में मसाला बाज़ार जाएँ और गलियों में हाथगाड़ियों के लिए जगह छोड़ें।"
+      ]
+    },
+    "photoTip": {
+      "en": "Ask a vendor before photographing the open spice sacks.",
+      "hi": "खुली मसाले की बोरियों की फ़ोटो से पहले दुकानदार से पूछें।"
+    },
+    "image": "/assets/nearby/khari-baoli.webp",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:A_shop_selling_Dates_in_Khari_Baoli_market.jpg",
+    "reference": "https://en.wikipedia.org/wiki/Khari_Baoli",
+    "source": "https://en.wikipedia.org/wiki/Khari_Baoli",
+    "manager": null,
+    "hours": {
+      "en": "Opening hours vary by merchant.",
+      "hi": "हर व्यापारी के खुलने का समय अलग है।"
+    },
+    "tickets": {
+      "en": "The lanes are public; purchases are priced by vendors.",
+      "hi": "गलियाँ सार्वजनिक हैं। सामान की कीमत विक्रेता तय करते हैं।"
+    },
+    "transit": {
+      "en": "Approach on foot via Fatehpuri at the west end of Chandni Chowk.",
+      "hi": "चांदनी चौक के पश्चिमी छोर पर फ़तेहपुरी से पैदल आएँ।"
+    },
+    "rating": null
+  },
+  {
+    "slug": "fatehpuri-masjid",
+    "group": "old",
+    "name": {
+      "en": "Fatehpuri Masjid",
+      "hi": "फ़तेहपुरी मस्जिद"
+    },
+    "address": "West end of Chandni Chowk",
+    "about": {
+      "en": "Built for Fatehpuri Begum, the mosque marks the western end of the avenue. Its courtyard makes a striking change of pace from the spice market outside.",
+      "hi": "फ़तेहपुरी बेगम की बनवाई मस्जिद सड़क के पश्चिमी छोर पर है। उसका आँगन बाहर के मसाला बाज़ार से अलग शांत माहौल देता है।"
+    },
+    "route": {
+      "en": [
+        "Walk west along Chandni Chowk, see the entrance and follow the caretakers’ instructions during prayer."
+      ],
+      "hi": [
+        "चांदनी चौक में पश्चिम की ओर पैदल जाएँ, प्रवेश द्वार देखें और नमाज़ के समय सेवादारों के निर्देश मानें।"
+      ]
+    },
+    "photoTip": {
+      "en": "Photograph the entrance from the public street without lingering in the doorway.",
+      "hi": "दरवाज़े पर रुके बिना सार्वजनिक सड़क से प्रवेश की तस्वीर लें।"
+    },
+    "image": "/assets/nearby/fatehpuri-masjid.webp",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Fatehpuri_Masjid_in_Delhi_19.jpg",
+    "reference": "https://en.wikipedia.org/wiki/Fatehpuri_Masjid",
+    "source": "https://www.delhitourism.gov.in/itinerary/metro_itinerary.html",
+    "manager": null,
+    "hours": {
+      "en": "Plan around prayer and follow instructions at the gate.",
+      "hi": "नमाज़ के समय को ध्यान में रखें और द्वार के निर्देश मानें।"
+    },
+    "tickets": {
+      "en": "Follow the caretakers’ instructions for entry.",
+      "hi": "प्रवेश के लिए सेवादारों के निर्देश मानें।"
+    },
+    "transit": {
+      "en": "Walk west from Chandni Chowk metro along the main avenue.",
+      "hi": "चांदनी चौक मेट्रो से मुख्य मार्ग पर पश्चिम की ओर पैदल चलें।"
+    },
+    "rating": null
+  },
+  {
+    "slug": "haveli-mirza-ghalib",
+    "group": "old",
+    "name": {
+      "en": "Ghalib’s Haveli",
+      "hi": "मिर्ज़ा ग़ालिब की हवेली"
+    },
+    "address": "Gali Qasim Jan, Ballimaran",
+    "about": {
+      "en": "The modest haveli in Ballimaran recalls the last years of Urdu and Persian poet Mirza Ghalib. Take time to read the displays alongside the restored brickwork.",
+      "hi": "बल्लीमारान की यह छोटी हवेली उर्दू और फ़ारसी के शायर मिर्ज़ा ग़ालिब के अंतिम वर्षों की याद दिलाती है। ईंटों की बहाल दीवारों के साथ प्रदर्शनी को पढ़ें।"
+    },
+    "route": {
+      "en": [
+        "Enter Ballimaran from Chandni Chowk and follow Gali Qasim Jan on foot to find the doorway."
+      ],
+      "hi": [
+        "चांदनी चौक से बल्लीमारान में आएँ और गली क़ासिम जान में पैदल हवेली के दरवाज़े तक जाएँ।"
+      ]
+    },
+    "photoTip": {
+      "en": "Include the doorway and its sign in one frame.",
+      "hi": "एक ही फ़्रेम में दरवाज़े और नामपट्ट को रखें।"
+    },
+    "image": "/assets/nearby/haveli-mirza-ghalib.webp",
+    "photoSource": "https://www.dawnnews.tv/news/1045475",
+    "reference": "https://en.wikipedia.org/wiki/Ghalib_ki_Haveli",
+    "source": "https://en.wikipedia.org/wiki/Ghalib_ki_Haveli",
+    "manager": null,
+    "hours": null,
+    "tickets": null,
+    "transit": {
+      "en": "Continue on foot to Gali Qasim Jan in Ballimaran.",
+      "hi": "बल्लीमारान में गली क़ासिम जान तक पैदल जाएँ।"
+    },
+    "rating": null
+  },
+  {
+    "slug": "kashmiri-gate",
+    "group": "old",
+    "name": {
+      "en": "Kashmiri Gate",
+      "hi": "कश्मीरी गेट"
+    },
+    "address": "Lothian Road, Kashmere Gate",
+    "about": {
+      "en": "The old city gate beside the transport district is associated with the 1857 siege of Delhi. Read it as a gateway in the former defensive wall.",
+      "hi": "परिवहन क्षेत्र के पास का पुराना शहर दरवाज़ा 1857 की दिल्ली की घेराबंदी से जुड़ा है। इसे पुरानी सुरक्षा दीवार के प्रवेश के रूप में देखें।"
+    },
+    "route": {
+      "en": [
+        "From Kashmere Gate station head toward Lothian Road and continue to St James’ Church on foot."
+      ],
+      "hi": [
+        "कश्मीरी गेट स्टेशन से लोथियन रोड की ओर जाएँ और पैदल सेंट जेम्स चर्च तक बढ़ें।"
+      ]
+    },
+    "photoTip": {
+      "en": "Frame both arches from a safe space off the road.",
+      "hi": "सड़क से हटकर सुरक्षित जगह से दोनों मेहराबों की तस्वीर लें।"
+    },
+    "image": "/assets/nearby/kashmiri-gate.webp",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Kashmere_Gate_Entrance_view.jpg",
+    "reference": "https://en.wikipedia.org/wiki/Kashmiri_Gate,_Delhi",
+    "source": "https://en.wikipedia.org/wiki/Kashmiri_Gate,_Delhi",
+    "manager": null,
+    "hours": null,
+    "tickets": {
+      "en": "View from the public approach on Lothian Road.",
+      "hi": "लोथियन रोड के सार्वजनिक रास्ते से देखें।"
+    },
+    "transit": {
+      "en": "Set your destination to the historic gate on Lothian Road, distinct from the metro station itself.",
+      "hi": "लोथियन रोड के ऐतिहासिक दरवाज़े को गंतव्य चुनें। मेट्रो स्टेशन अलग है।"
+    },
+    "rating": null
+  },
+  {
+    "slug": "st-james-church",
+    "group": "old",
+    "name": {
+      "en": "St James’ Church",
+      "hi": "सेंट जेम्स चर्च"
+    },
+    "address": "Lothian Road, Kashmere Gate",
+    "about": {
+      "en": "The domed church commissioned by James Skinner stands close to the old city gate. Walk around the accessible exterior to see how the porticoes meet the central dome.",
+      "hi": "जेम्स स्किनर का बनवाया गुंबददार चर्च शहर के पुराने दरवाज़े के पास है। खुले बाहरी भाग से देखें कि स्तंभयुक्त बरामदे केंद्रीय गुंबद से कैसे जुड़ते हैं।"
+    },
+    "route": {
+      "en": [
+        "Walk from Kashmere Gate and check the church’s visitor arrangements around services."
+      ],
+      "hi": [
+        "कश्मीरी गेट से पैदल आएँ और प्रार्थना सभा के समय चर्च की आगंतुक व्यवस्था देखें।"
+      ]
+    },
+    "photoTip": {
+      "en": "Step back from a permitted point to frame the dome and front portico.",
+      "hi": "अनुमत जगह से थोड़ा पीछे हटकर गुंबद और सामने के बरामदे को एक फ़्रेम में लें।"
+    },
+    "image": "/assets/nearby/st-james-church.webp",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:St._James_Church_9.jpg",
+    "reference": "https://en.wikipedia.org/wiki/St._James%27_Church,_Delhi",
+    "source": "https://en.wikipedia.org/wiki/St._James%27_Church,_Delhi",
+    "manager": null,
+    "hours": {
+      "en": "Arrange your visit around services.",
+      "hi": "प्रार्थना सभा के समय के अनुसार यात्रा तय करें।"
+    },
+    "tickets": {
+      "en": "Follow the parish’s visitor instructions.",
+      "hi": "चर्च के आगंतुक निर्देश मानें।"
+    },
+    "transit": {
+      "en": "Walk from Kashmere Gate metro to Lothian Road.",
+      "hi": "कश्मीरी गेट मेट्रो से लोथियन रोड तक पैदल जाएँ।"
+    },
+    "rating": null
+  },
+  {
+    "slug": "purana-qila",
+    "group": "east",
+    "name": {
+      "en": "Purana Qila",
+      "hi": "पुराना किला"
+    },
+    "address": "Mathura Road",
+    "about": {
+      "en": "Behind the massive gate, the Qila-i-Kuhna Mosque and the Sher Mandal give the fort two distinct architectural stops.",
+      "hi": "विशाल दरवाज़े के भीतर क़िला-ए-कुहना मस्जिद और शेर मंडल दो अलग स्थापत्य पड़ाव हैं।"
+    },
+    "route": {
+      "en": [
+        "Enter from Mathura Road, then walk from the gate to the mosque and onward to Sher Mandal."
+      ],
+      "hi": [
+        "मथुरा रोड से प्रवेश करें, फिर दरवाज़े से मस्जिद और वहाँ से शेर मंडल तक पैदल जाएँ।"
+      ]
+    },
+    "photoTip": {
+      "en": "Use the open ground in front of the mosque to frame its arches.",
+      "hi": "मस्जिद के सामने के खुले मैदान से मेहराबों की तस्वीर लें।"
+    },
+    "image": "/assets/nearby/purana-qila.webp",
+    "photoSource": "https://www.ftd.travel/delhi-history",
+    "reference": "https://en.wikipedia.org/wiki/Purana_Qila",
+    "source": "https://www.delhitourism.gov.in/tourist_place/purana_quila.html",
+    "manager": {
+      "en": "Archaeological Survey of India",
+      "hi": "भारतीय पुरातत्व सर्वेक्षण"
+    },
+    "hours": {
+      "en": "Open daily according to Delhi Tourism.",
+      "hi": "दिल्ली पर्यटन के अनुसार रोज़ खुला है।"
+    },
+    "tickets": {
+      "en": "Delhi Tourism lists ₹30 for Indian visitors and ₹300 for international visitors.",
+      "hi": "दिल्ली पर्यटन के अनुसार भारतीय आगंतुकों के लिए ₹30 और विदेशी आगंतुकों के लिए ₹300।"
+    },
+    "transit": {
+      "en": "Use Supreme Court metro (formerly Pragati Maidan) and continue toward Mathura Road.",
+      "hi": "सुप्रीम कोर्ट मेट्रो (पूर्व में प्रगति मैदान) से मथुरा रोड की ओर जाएँ।"
+    },
+    "rating": null
+  },
+  {
+    "slug": "national-zoological-park",
+    "group": "east",
+    "name": {
+      "en": "National Zoological Park",
+      "hi": "राष्ट्रीय प्राणी उद्यान"
+    },
+    "address": "Mathura Road, next to Purana Qila",
+    "about": {
+      "en": "The zoo occupies a large landscaped site. Choose a few sections in advance and use the site map to avoid doubling back.",
+      "hi": "चिड़ियाघर विस्तृत हरित क्षेत्र में फैला है। चुनिंदा हिस्से पहले तय करें और बार-बार लौटने से बचने के लिए स्थल मानचित्र देखें।"
+    },
+    "route": {
+      "en": [
+        "Use the zoo entrance near Purana Qila and plan breaks between groups of enclosures."
+      ],
+      "hi": [
+        "पुराने किले के पास चिड़ियाघर के द्वार से आएँ और बाड़ों के समूहों के बीच आराम का समय रखें।"
+      ]
+    },
+    "photoTip": {
+      "en": "Use zoom from the visitor path and skip the flash around animals.",
+      "hi": "आगंतुक पथ से ज़ूम करें और जानवरों के पास फ़्लैश बंद रखें।"
+    },
+    "image": "/assets/nearby/national-zoological-park.webp",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:NZP_Delhi.jpg",
+    "reference": "https://en.wikipedia.org/wiki/National_Zoological_Park_Delhi",
+    "source": "https://nzpnewdelhi.gov.in/timing_and_tariff?ln=en",
+    "manager": {
+      "en": "National Zoological Park, Ministry of Environment, Forest and Climate Change",
+      "hi": "राष्ट्रीय प्राणी उद्यान, पर्यावरण, वन और जलवायु परिवर्तन मंत्रालय"
+    },
+    "hours": {
+      "en": "08:30–17:30 (1 Apr–15 Oct); 09:00–17:00 (16 Oct–31 Mar). Fridays closed.",
+      "hi": "08:30–17:30 (1 अप्रैल–15 अक्टूबर), 09:00–17:00 (16 अक्टूबर–31 मार्च)। शुक्रवार बंद।"
+    },
+    "tickets": {
+      "en": "Standard adult admission ₹80; consult the zoo tariff for age and visitor categories.",
+      "hi": "सामान्य वयस्क प्रवेश ₹80। आयु और आगंतुक श्रेणी के लिए उद्यान की दर सूची देखें।"
+    },
+    "transit": {
+      "en": "Use the zoo drop-off on Mathura Road rather than the fort entrance.",
+      "hi": "पुराने किले के द्वार के बजाय मथुरा रोड पर चिड़ियाघर के प्रवेश के पास उतरें।"
+    },
+    "rating": null
+  },
+  {
+    "slug": "national-crafts-museum",
+    "group": "east",
+    "name": {
+      "en": "National Crafts Museum",
+      "hi": "राष्ट्रीय शिल्प संग्रहालय"
+    },
+    "address": "Bhairon Marg, Pragati Maidan",
+    "about": {
+      "en": "Courtyards, vernacular structures and galleries bring together textiles, woodwork and other Indian craft traditions.",
+      "hi": "आँगनों, लोक स्थापत्य और दीर्घाओं में कपड़ा, लकड़ी की कारीगरी और भारत की दूसरी शिल्प परंपराएँ एक साथ दिखती हैं।"
+    },
+    "route": {
+      "en": [
+        "Enter from Bhairon Marg and set aside separate time for the outdoor displays and textile galleries."
+      ],
+      "hi": [
+        "भैरों मार्ग से प्रवेश करें और खुले प्रदर्शनों व वस्त्र दीर्घाओं के लिए अलग-अलग समय रखें।"
+      ]
+    },
+    "photoTip": {
+      "en": "Try a courtyard view that includes the architectural backdrop, subject to the museum’s camera rules.",
+      "hi": "संग्रहालय के कैमरा नियमों के अनुसार आँगन और उसके पीछे का स्थापत्य एक फ़्रेम में लें।"
+    },
+    "image": "/assets/nearby/national-crafts-museum.webp",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:%E0%A4%B6%E0%A4%BF%E0%A4%B2%E0%A5%8D%E0%A4%AA_%E0%A4%B8%E0%A4%82%E0%A4%97%E0%A5%8D%E0%A4%B0%E0%A4%B9%E0%A4%BE%E0%A4%B2%E0%A4%AF_%E0%A4%95%E0%A4%BE_%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%B5%E0%A5%85%E0%A4%B6_%E0%A4%A6%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B0.jpg",
+    "reference": "https://en.wikipedia.org/wiki/National_Handicrafts_and_Handlooms_Museum",
+    "source": "https://nationalcraftsmuseum.nic.in/plan-your-visit",
+    "manager": {
+      "en": "National Crafts Museum & Hastkala Academy",
+      "hi": "राष्ट्रीय शिल्प संग्रहालय और हस्तकला अकादमी"
+    },
+    "hours": null,
+    "tickets": null,
+    "transit": {
+      "en": "From Supreme Court metro, continue toward the museum’s own entrance on Bhairon Marg.",
+      "hi": "सुप्रीम कोर्ट मेट्रो से भैरों मार्ग पर संग्रहालय के अपने प्रवेश तक जाएँ।"
+    },
+    "rating": null
+  },
+  {
+    "slug": "national-science-centre",
+    "group": "east",
+    "name": {
+      "en": "National Science Centre",
+      "hi": "राष्ट्रीय विज्ञान केंद्र"
+    },
+    "address": "Bhairon Marg, Pragati Maidan",
+    "about": {
+      "en": "Make this a hands-on stop for children. Use the indoor galleries to explore physical phenomena before moving on to the larger displays.",
+      "hi": "बच्चों के साथ यहाँ प्रयोग करके सीखें। पहले दीर्घाओं में भौतिक घटनाओं को समझें, फिर बड़े प्रदर्शनों की ओर जाएँ।"
+    },
+    "route": {
+      "en": [
+        "Enter on Bhairon Marg and start with a pair of galleries suited to your group before choosing timed programmes."
+      ],
+      "hi": [
+        "भैरों मार्ग से आएँ और निश्चित समय वाले कार्यक्रम चुनने से पहले अपने समूह के अनुकूल दो दीर्घाएँ देखें।"
+      ]
+    },
+    "photoTip": {
+      "en": "Use the forecourt for a group photo before entering.",
+      "hi": "अंदर जाने से पहले प्रांगण में समूह फ़ोटो लें।"
+    },
+    "image": "/assets/nearby/national-science-centre.webp",
+    "photoSource": "https://delhitourism.travel/national-science-centre-delhi",
+    "reference": "https://en.wikipedia.org/wiki/National_Science_Centre,_Delhi",
+    "source": "https://nscd.gov.in/en_us/opening-hours/",
+    "manager": {
+      "en": "National Council of Science Museums",
+      "hi": "राष्ट्रीय विज्ञान संग्रहालय परिषद"
+    },
+    "hours": {
+      "en": "09:30–18:00 daily except Holi and Diwali; ticket counter closes 17:15.",
+      "hi": "होली और दिवाली को छोड़कर रोज़ 09:30–18:00। टिकट खिड़की 17:15 पर बंद।"
+    },
+    "tickets": {
+      "en": "General admission and optional shows may be priced separately.",
+      "hi": "सामान्य प्रवेश और वैकल्पिक कार्यक्रमों की कीमत अलग हो सकती है।"
+    },
+    "transit": {
+      "en": "Use Supreme Court metro or ask for Bhairon Marg at Pragati Maidan.",
+      "hi": "सुप्रीम कोर्ट मेट्रो लें या प्रगति मैदान का भैरों मार्ग बताएँ।"
+    },
+    "rating": null
+  },
+  {
+    "slug": "humayuns-tomb",
+    "group": "east",
+    "name": {
+      "en": "Humayun’s Tomb",
+      "hi": "हुमायूँ का मकबरा"
+    },
+    "address": "Mathura Road, Nizamuddin East",
+    "about": {
+      "en": "The mausoleum rises from a formal charbagh garden. Follow the water channels and look at how the high platform changes the view across the complex.",
+      "hi": "मकबरा चारबाग़ से ऊपर उठता है। जल नहरों के साथ चलें और देखें कि ऊँचा चबूतरा परिसर के दृश्य को कैसे बदलता है।"
+    },
+    "route": {
+      "en": [
+        "Start at the visitor entrance and follow the main garden axis to the tomb terrace, allowing time for the return walk."
+      ],
+      "hi": [
+        "आगंतुक द्वार से मुख्य बाग़ पथ पर मकबरे के चबूतरे तक जाएँ और लौटने का समय रखें।"
+      ]
+    },
+    "photoTip": {
+      "en": "Centre the dome over the main garden channel for a symmetrical frame.",
+      "hi": "सममित तस्वीर के लिए मुख्य जल नहर के ऊपर गुंबद को केंद्र में रखें।"
+    },
+    "image": "/assets/nearby/humayuns-tomb.webp",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Tomb_of_Humayun%2C_Delhi.jpg",
+    "reference": "https://en.wikipedia.org/wiki/Humayun%27s_Tomb",
+    "source": "https://asi.nic.in/admin/whatsnew/download/422",
+    "manager": {
+      "en": "Archaeological Survey of India",
+      "hi": "भारतीय पुरातत्व सर्वेक्षण"
+    },
+    "hours": {
+      "en": "Sunrise to sunset.",
+      "hi": "सूर्योदय से सूर्यास्त तक।"
+    },
+    "tickets": {
+      "en": "Ticketed. Check the current ASI tariff before visiting.",
+      "hi": "टिकट ज़रूरी है। जाने से पहले भारतीय पुरातत्व सर्वेक्षण की वर्तमान दर देखें।"
+    },
+    "transit": {
+      "en": "Use JLN Stadium metro and take an auto to the tomb’s entrance.",
+      "hi": "जेएलएन स्टेडियम मेट्रो से मकबरे के प्रवेश तक ऑटो लें।"
+    },
+    "rating": null
+  },
+  {
+    "slug": "sunder-nursery",
+    "group": "east",
+    "name": {
+      "en": "Sunder Nursery",
+      "hi": "सुंदर नर्सरी"
+    },
+    "address": "Nizamuddin East, near Humayun’s Tomb",
+    "about": {
+      "en": "Restored monuments, garden paths and woodland sit side by side in this heritage park. Allow time to step off the main axis and explore one quieter path.",
+      "hi": "इस विरासत उद्यान में बहाल स्मारक, बाग़ के रास्ते और पेड़ों वाले हिस्से साथ हैं। मुख्य पथ से हटकर किसी शांत पगडंडी पर समय बिताएँ।"
+    },
+    "route": {
+      "en": [
+        "Enter through the park’s own gate, follow the main garden path and return via one of the shaded paths."
+      ],
+      "hi": [
+        "उद्यान के अपने प्रवेश से आएँ, मुख्य बाग़ पथ पर चलें और किसी छायादार रास्ते से लौटें।"
+      ]
+    },
+    "photoTip": {
+      "en": "Use the path towards Sunder Burj to frame the building through greenery.",
+      "hi": "सुंदर बुर्ज की ओर के रास्ते से हरियाली के बीच इमारत की तस्वीर लें।"
+    },
+    "image": "/assets/nearby/sunder-nursery.webp",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Sunder_Nursery_Sep-2019.jpg",
+    "reference": "https://en.wikipedia.org/wiki/Sunder_Nursery",
+    "source": "https://www.sundernursery.org/book-tickets.php",
+    "manager": {
+      "en": "Garden, Sunder Nursery Management Trust",
+      "hi": "गार्डन, सुंदर नर्सरी प्रबंधन ट्रस्ट"
+    },
+    "hours": null,
+    "tickets": {
+      "en": "₹50 Indian/SAARC adults, ₹200 international visitors; see the park for child rates.",
+      "hi": "भारतीय और सार्क वयस्क ₹50, विदेशी आगंतुक ₹200। बच्चों की दर उद्यान की वेबसाइट पर देखें।"
+    },
+    "transit": {
+      "en": "Use JLN Stadium metro and take an auto to the park gate near Humayun’s Tomb.",
+      "hi": "जेएलएन स्टेडियम मेट्रो से हुमायूँ के मकबरे के पास उद्यान द्वार तक ऑटो लें।"
+    },
+    "rating": null
+  },
+  {
+    "slug": "nizamuddin-dargah",
+    "group": "east",
+    "name": {
+      "en": "Nizamuddin Dargah",
+      "hi": "निज़ामुद्दीन दरगाह"
+    },
+    "address": "Nizamuddin Basti",
+    "about": {
+      "en": "The shrine of Sufi saint Nizamuddin Auliya is reached through the closely packed lanes of the basti. Leave time for the walk and the rhythms of worship.",
+      "hi": "सूफ़ी संत निज़ामुद्दीन औलिया की दरगाह तक बस्ती की सघन गलियों से पहुँचा जाता है। पैदल रास्ते और इबादत के समय के लिए पर्याप्त समय रखें।"
+    },
+    "route": {
+      "en": [
+        "Continue on foot from the edge of the basti, cover your head and follow the shrine’s instructions at each entrance."
+      ],
+      "hi": [
+        "बस्ती के किनारे से पैदल चलें, सिर ढकें और हर प्रवेश पर दरगाह के निर्देश मानें।"
+      ]
+    },
+    "photoTip": {
+      "en": "Ask before photographing within the shrine and keep the passage clear.",
+      "hi": "दरगाह में फ़ोटो से पहले अनुमति लें और रास्ता खाली रखें।"
+    },
+    "image": "/assets/nearby/nizamuddin-dargah.webp",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Nizamuddin_Dargah_and_Jamaat_Khana_Masjid%2C_Delhi.jpg",
+    "reference": "https://en.wikipedia.org/wiki/Nizamuddin_Dargah",
+    "source": "https://en.wikipedia.org/wiki/Nizamuddin_Dargah",
+    "manager": null,
+    "hours": {
+      "en": "Plan around prayer and follow instructions at the entrance.",
+      "hi": "इबादत का समय ध्यान में रखें और प्रवेश के निर्देश मानें।"
+    },
+    "tickets": null,
+    "transit": {
+      "en": "Use an auto to the Nizamuddin Basti approach and walk the last stretch.",
+      "hi": "निज़ामुद्दीन बस्ती तक ऑटो लें और आख़िरी हिस्सा पैदल चलें।"
+    },
+    "rating": null
+  },
+  {
+    "slug": "india-gate",
+    "group": "central",
+    "name": {
+      "en": "India Gate",
+      "hi": "इंडिया गेट"
+    },
+    "address": "Kartavya Path",
+    "about": {
+      "en": "The memorial arch stands at the eastern end of the ceremonial avenue. Use the approach to take in the scale of the arch before looking closely at its inscriptions.",
+      "hi": "स्मारक मेहराब समारोह मार्ग के पूर्वी छोर पर है। पास जाते हुए उसका आकार देखें और फिर अभिलेखों पर ध्यान दें।"
+    },
+    "route": {
+      "en": [
+        "Walk towards the arch on the public paths and continue to the National War Memorial if you have time."
+      ],
+      "hi": [
+        "सार्वजनिक पैदल रास्ते से मेहराब की ओर जाएँ और समय हो तो राष्ट्रीय समर स्मारक तक बढ़ें।"
+      ]
+    },
+    "photoTip": {
+      "en": "Frame the arch along the central avenue from a designated pedestrian area.",
+      "hi": "निर्धारित पैदल क्षेत्र से केंद्रीय मार्ग के साथ मेहराब को फ़्रेम करें।"
+    },
+    "image": "/assets/nearby/india-gate.webp",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:India_Gate_front.jpg",
+    "reference": "https://en.wikipedia.org/wiki/India_Gate",
+    "source": "https://www.delhitourism.gov.in/itinerary/historical_itinerary.html",
+    "manager": null,
+    "hours": {
+      "en": "Use the public approaches during permitted access; events can affect access.",
+      "hi": "अनुमत समय में सार्वजनिक रास्तों का उपयोग करें। आयोजनों से प्रवेश बदल सकता है।"
+    },
+    "tickets": {
+      "en": "No ticket for the public exterior approach.",
+      "hi": "बाहरी सार्वजनिक रास्ते के लिए टिकट नहीं लगता।"
+    },
+    "transit": {
+      "en": "Approach on foot along Kartavya Path or choose an authorized vehicle drop-off nearby.",
+      "hi": "कर्तव्य पथ से पैदल जाएँ या पास में वाहन से उतरने की अनुमत जगह चुनें।"
+    },
+    "rating": null
+  },
+  {
+    "slug": "national-war-memorial",
+    "group": "central",
+    "name": {
+      "en": "National War Memorial",
+      "hi": "राष्ट्रीय समर स्मारक"
+    },
+    "address": "India Gate Circle",
+    "about": {
+      "en": "Four concentric sections guide visitors towards the obelisk and the names of service personnel. Allow time to read the panels quietly.",
+      "hi": "चार संकेंद्रित हिस्से आगंतुकों को स्तंभ और सैनिकों के नामों की ओर ले जाते हैं। शांत गति से पट्ट पढ़ने का समय रखें।"
+    },
+    "route": {
+      "en": [
+        "Find the memorial’s visitor entrance from India Gate and follow the marked paths through the rings."
+      ],
+      "hi": [
+        "इंडिया गेट से स्मारक का आगंतुक प्रवेश ढूँढें और चिह्नित पथों से वृत्तों के बीच जाएँ।"
+      ]
+    },
+    "photoTip": {
+      "en": "Frame the obelisk from the visitor path without blocking people reading the names.",
+      "hi": "नाम पढ़ रहे लोगों को जगह देते हुए आगंतुक पथ से स्तंभ की तस्वीर लें।"
+    },
+    "image": "/assets/nearby/national-war-memorial.webp",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Amar_Chakra%2C_National_War_Memorial%2C_New_Delhi_%28cropped%29.jpg",
+    "reference": "https://en.wikipedia.org/wiki/National_War_Memorial_(India)",
+    "source": "https://nationalwarmemorial.gov.in/plan-your-visit",
+    "manager": {
+      "en": "Directorate of National War Memorial & Museum",
+      "hi": "राष्ट्रीय समर स्मारक और संग्रहालय निदेशालय"
+    },
+    "hours": null,
+    "tickets": null,
+    "transit": {
+      "en": "From India Gate use the dedicated visitor approach to the memorial.",
+      "hi": "इंडिया गेट से समर स्मारक के अलग आगंतुक प्रवेश की ओर जाएँ।"
+    },
+    "rating": null
+  },
+  {
+    "slug": "agrasen-ki-baoli",
+    "group": "central",
+    "name": {
+      "en": "Agrasen ki Baoli",
+      "hi": "अग्रसेन की बावली"
+    },
+    "address": "Hailey Road",
+    "about": {
+      "en": "A deep flight of stone steps descends between rows of arches. The changing light makes the upper landing and lower steps feel very different.",
+      "hi": "मेहराबों की कतारों के बीच पत्थर की लंबी सीढ़ी नीचे उतरती है। बदलती रोशनी ऊपरी चबूतरे और निचली सीढ़ियों को अलग रूप देती है।"
+    },
+    "route": {
+      "en": [
+        "Enter from Hailey Road, see the full depth from the upper landing and descend only as far as you can comfortably climb back."
+      ],
+      "hi": [
+        "हेली रोड से आएँ, ऊपरी चबूतरे से पूरी गहराई देखें और उतना ही उतरें जितना आराम से लौट सकें।"
+      ]
+    },
+    "photoTip": {
+      "en": "Use the centre of the top landing to line up the stairs and arches.",
+      "hi": "ऊपरी चबूतरे के बीच से सीढ़ियों और मेहराबों को सीध में फ़्रेम करें।"
+    },
+    "image": "/assets/nearby/agrasen-ki-baoli.webp",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Agrasen_ki_Baoli%2C_New_Delhi.jpg",
+    "reference": "https://en.wikipedia.org/wiki/Agrasen_Ki_Baoli",
+    "source": "https://www.delhitourism.gov.in/dt/explore_the_city/agrasen_ki_baoli.html",
+    "manager": {
+      "en": "Archaeological Survey of India",
+      "hi": "भारतीय पुरातत्व सर्वेक्षण"
+    },
+    "hours": {
+      "en": "09:00–17:30 daily, per Delhi Tourism.",
+      "hi": "दिल्ली पर्यटन के अनुसार रोज़ 09:00–17:30।"
+    },
+    "tickets": null,
+    "transit": {
+      "en": "Walk to Hailey Road from Janpath or Mandi House metro.",
+      "hi": "जनपथ या मंडी हाउस मेट्रो से हेली रोड तक पैदल जाएँ।"
+    },
+    "rating": null
+  },
+  {
+    "slug": "jantar-mantar",
+    "group": "central",
+    "name": {
+      "en": "Jantar Mantar",
+      "hi": "जंतर मंतर"
+    },
+    "address": "Sansad Marg",
+    "about": {
+      "en": "Jai Singh II’s observatory uses masonry instruments to track celestial positions. Compare the great inclined surfaces with the curved measuring walls.",
+      "hi": "जय सिंह द्वितीय की वेधशाला में खगोलीय स्थिति मापने के लिए चिनाई के यंत्र हैं। बड़े ढलवाँ तल और घुमावदार मापक दीवारों की तुलना करें।"
+    },
+    "route": {
+      "en": [
+        "Visit from Sansad Marg and make a circuit of the instruments following the interpretation boards."
+      ],
+      "hi": [
+        "संसद मार्ग से आएँ और सूचना पट्ट पढ़ते हुए यंत्रों का चक्कर लगाएँ।"
+      ]
+    },
+    "photoTip": {
+      "en": "Photograph the strong diagonals of the Samrat Yantra from the permitted path.",
+      "hi": "अनुमत पथ से सम्राट यंत्र की तिरछी रेखाओं की तस्वीर लें।"
+    },
+    "image": "/assets/nearby/jantar-mantar.webp",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Jantar_Mantar%2C_New_Delhi_%28Misra_Yantra%29.jpg",
+    "reference": "https://en.wikipedia.org/wiki/Jantar_Mantar,_New_Delhi",
+    "source": "https://www.delhitourism.gov.in/tourist_place/jantar_mantar.html",
+    "manager": {
+      "en": "Archaeological Survey of India",
+      "hi": "भारतीय पुरातत्व सर्वेक्षण"
+    },
+    "hours": null,
+    "tickets": {
+      "en": "Ticketed; check the ASI rate for your category.",
+      "hi": "टिकट ज़रूरी है। अपनी श्रेणी की दर भारतीय पुरातत्व सर्वेक्षण के यहाँ देखें।"
+    },
+    "transit": {
+      "en": "Use Janpath or Patel Chowk metro for Sansad Marg.",
+      "hi": "संसद मार्ग के लिए जनपथ या पटेल चौक मेट्रो लें।"
+    },
+    "rating": null
+  },
+  {
+    "slug": "connaught-place",
+    "group": "central",
+    "name": {
+      "en": "Connaught Place",
+      "hi": "कनॉट प्लेस"
+    },
+    "address": "Inner Circle, Rajiv Chowk",
+    "about": {
+      "en": "The concentric shopping blocks are recognizable by their white colonnades. Walk one arc slowly and use the covered passages to see the storefronts up close.",
+      "hi": "गोलाकार बाज़ार के खंड सफ़ेद स्तंभों वाले बरामदों से पहचाने जाते हैं। एक चाप धीरे-धीरे चलें और बरामदों से दुकानों को करीब से देखें।"
+    },
+    "route": {
+      "en": [
+        "Exit at Rajiv Chowk, pick an Inner Circle block and use designated crossings when moving between blocks."
+      ],
+      "hi": [
+        "राजीव चौक से निकलें, इनर सर्किल का एक ब्लॉक चुनें और ब्लॉक बदलते समय निर्धारित पारपथ लें।"
+      ]
+    },
+    "photoTip": {
+      "en": "Look along a colonnade from the side without blocking the storefronts.",
+      "hi": "दुकानों का रास्ता खुला रखते हुए किनारे से स्तंभों की कतार का दृश्य लें।"
+    },
+    "image": "/assets/nearby/connaught-place.webp",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Skyline_at_Rajiv_Chowk.JPG",
+    "reference": "https://en.wikipedia.org/wiki/Connaught_Place,_New_Delhi",
+    "source": "https://www.delhitourism.gov.in/itinerary/metro_itinerary.html",
+    "manager": null,
+    "hours": {
+      "en": "Shops and restaurants set their own hours.",
+      "hi": "दुकानें और भोजनालय अपना समय अलग तय करते हैं।"
+    },
+    "tickets": {
+      "en": "The arcades and streets are public.",
+      "hi": "बरामदे और सड़कें सार्वजनिक हैं।"
+    },
+    "transit": {
+      "en": "Take the Blue or Yellow Line to Rajiv Chowk and choose an exit for your block.",
+      "hi": "ब्लू या येलो लाइन से राजीव चौक आएँ और अपने ब्लॉक का निकास चुनें।"
+    },
+    "rating": null
+  },
+  {
+    "slug": "gurudwara-bangla-sahib",
+    "group": "central",
+    "name": {
+      "en": "Gurudwara Bangla Sahib",
+      "hi": "गुरुद्वारा बंगला साहिब"
+    },
+    "address": "Ashoka Road",
+    "about": {
+      "en": "The white buildings and golden dome surround a reflecting pool at this active Sikh shrine. The sound of devotional singing shapes the visit.",
+      "hi": "इस सक्रिय सिख तीर्थ में सफ़ेद इमारतें और सुनहरा गुंबद सरोवर के पास हैं। गुरबाणी की ध्वनि यात्रा का अनुभव बनाती है।"
+    },
+    "route": {
+      "en": [
+        "Begin at the entrance shoe counter, cover your head and visit the hall before walking beside the sarovar where permitted."
+      ],
+      "hi": [
+        "प्रवेश के जूता घर से शुरू करें, सिर ढकें और अनुमति वाले सरोवर पथ पर जाने से पहले दरबार में जाएँ।"
+      ]
+    },
+    "photoTip": {
+      "en": "From an approved point, use the sarovar to frame the dome and its reflection.",
+      "hi": "अनुमत स्थान से सरोवर में गुंबद और उसका प्रतिबिंब फ़्रेम करें।"
+    },
+    "image": "/assets/nearby/gurudwara-bangla-sahib.webp",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Front_view_of_Gurudwara_Bangla_Sahib%2C_Delhi.jpg",
+    "reference": "https://en.wikipedia.org/wiki/Gurudwara_Bangla_Sahib",
+    "source": "https://www.dsgmc.in/",
+    "manager": {
+      "en": "Delhi Sikh Gurdwara Management Committee",
+      "hi": "दिल्ली सिख गुरुद्वारा प्रबंधक कमेटी"
+    },
+    "hours": null,
+    "tickets": {
+      "en": "Free entry to the prayer hall.",
+      "hi": "दरबार में प्रवेश निःशुल्क है।"
+    },
+    "transit": {
+      "en": "Walk from Patel Chowk metro or use the Ashoka Road entrance by auto.",
+      "hi": "पटेल चौक मेट्रो से पैदल चलें या ऑटो से अशोक रोड के प्रवेश तक आएँ।"
+    },
+    "rating": null
+  },
+  {
+    "slug": "national-gallery-modern-art",
+    "group": "central",
+    "name": {
+      "en": "National Gallery of Modern Art",
+      "hi": "राष्ट्रीय आधुनिक कला संग्रहालय"
+    },
+    "address": "Jaipur House, India Gate",
+    "about": {
+      "en": "Jaipur House links a former princely residence with a collection of modern Indian art. Choose galleries by interest and leave time for temporary exhibitions.",
+      "hi": "जयपुर हाउस में पूर्व रियासती आवास और आधुनिक भारतीय कला का संग्रह साथ हैं। रुचि के अनुसार दीर्घाएँ चुनें और अस्थायी प्रदर्शनियों के लिए समय रखें।"
+    },
+    "route": {
+      "en": [
+        "Use the Jaipur House visitor entrance near India Gate and check the exhibition roster before committing to a route."
+      ],
+      "hi": [
+        "इंडिया गेट के पास जयपुर हाउस के आगंतुक प्रवेश से आएँ और मार्ग तय करने से पहले प्रदर्शनी सूची देखें।"
+      ]
+    },
+    "photoTip": {
+      "en": "Photograph the Jaipur House exterior and follow exhibition-specific rules indoors.",
+      "hi": "जयपुर हाउस के बाहरी भाग की तस्वीर लें और अंदर प्रदर्शनी के नियम मानें।"
+    },
+    "image": "/assets/nearby/national-gallery-modern-art.webp",
+    "photoSource": "https://www.hindustantimes.com/photos/india-news/photos-jaipur-house-gets-a-new-life/photo-d7kkPDVjblJDHTCnJTynKO.html",
+    "reference": "https://en.wikipedia.org/wiki/National_Gallery_of_Modern_Art",
+    "source": "https://ngmaindia.gov.in/plan-your-visit.asp",
+    "manager": {
+      "en": "National Gallery of Modern Art, Ministry of Culture",
+      "hi": "राष्ट्रीय आधुनिक कला संग्रहालय, संस्कृति मंत्रालय"
+    },
+    "hours": null,
+    "tickets": null,
+    "transit": {
+      "en": "Ask for Jaipur House by India Gate for the last leg.",
+      "hi": "आख़िरी हिस्से के लिए इंडिया गेट के पास जयपुर हाउस बताएँ।"
+    },
+    "rating": null
+  },
+  {
+    "slug": "lodhi-garden",
+    "group": "south",
+    "name": {
+      "en": "Lodhi Garden",
+      "hi": "लोधी उद्यान"
+    },
+    "address": "Lodhi Road",
+    "about": {
+      "en": "Sayyid and Lodi-era tombs punctuate a public garden used for daily walks. A loop past Bara Gumbad and Sikandar Lodi’s tomb reveals contrasting forms.",
+      "hi": "लोदी उद्यान की पैदल पगडंडियों के बीच सैयद और लोदी काल के मकबरे हैं। बड़ा गुंबद और सिकंदर लोदी के मकबरे का चक्कर अलग स्थापत्य रूप दिखाता है।"
+    },
+    "route": {
+      "en": [
+        "Enter from Lodhi Road and use the garden paths to connect the central monuments with the northern tomb."
+      ],
+      "hi": [
+        "लोदी रोड से आएँ और उद्यान पथों से मध्य के स्मारकों को उत्तरी मकबरे से जोड़ें।"
+      ]
+    },
+    "photoTip": {
+      "en": "Use the lawn edge to frame Bara Gumbad without stepping into planted beds.",
+      "hi": "क्यारियों में उतरे बिना घास के किनारे से बड़ा गुंबद फ़्रेम करें।"
+    },
+    "image": "/assets/nearby/lodhi-garden.webp",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Lodhi_Gardens_on_a_sunny_day.jpg",
+    "reference": "https://en.wikipedia.org/wiki/Lodi_Gardens",
+    "source": "https://www.ndmc.gov.in/services/ndmc_gardens.aspx",
+    "manager": {
+      "en": "New Delhi Municipal Council",
+      "hi": "नई दिल्ली नगरपालिका परिषद"
+    },
+    "hours": {
+      "en": "05:00–20:00 April–September; 06:00–20:00 October–March.",
+      "hi": "अप्रैल–सितंबर 05:00–20:00, अक्टूबर–मार्च 06:00–20:00।"
+    },
+    "tickets": {
+      "en": "Free public garden.",
+      "hi": "सार्वजनिक उद्यान में निःशुल्क प्रवेश।"
+    },
+    "transit": {
+      "en": "Use Jor Bagh or Khan Market metro, then head to a Lodhi Road entrance.",
+      "hi": "जोर बाग़ या ख़ान मार्केट मेट्रो से लोदी रोड के प्रवेश की ओर जाएँ।"
+    },
+    "rating": null
+  },
+  {
+    "slug": "safdarjungs-tomb",
+    "group": "south",
+    "name": {
+      "en": "Safdarjung’s Tomb",
+      "hi": "सफ़दरजंग का मकबरा"
+    },
+    "address": "Aurobindo Marg",
+    "about": {
+      "en": "The domed mausoleum sits at the centre of a late Mughal garden. Pause at the distant end of the main approach before moving in to see the masonry.",
+      "hi": "गुंबद वाला मकबरा उत्तर मुग़ल काल के बाग़ के केंद्र में है। चिनाई को करीब से देखने से पहले मुख्य रास्ते के दूर वाले छोर पर रुकें।"
+    },
+    "route": {
+      "en": [
+        "Start from the entrance near the Lodhi Road junction and follow the central garden axis to the mausoleum."
+      ],
+      "hi": [
+        "लोदी रोड चौराहे के पास प्रवेश से शुरू करें और मुख्य बाग़ पथ से मकबरे तक जाएँ।"
+      ]
+    },
+    "photoTip": {
+      "en": "Set the dome and its towers in a symmetrical view along the channel.",
+      "hi": "नहर की दिशा में गुंबद और मीनारों का सममित दृश्य लें।"
+    },
+    "image": "/assets/nearby/safdarjungs-tomb.webp",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Safdar_Jang%E2%80%99s_Tomb%2C_Delhi_.jpg",
+    "reference": "https://en.wikipedia.org/wiki/Safdarjung%27s_Tomb",
+    "source": "https://www.delhitourism.gov.in/tourist_place/safdarjang_tomb.html",
+    "manager": {
+      "en": "Archaeological Survey of India",
+      "hi": "भारतीय पुरातत्व सर्वेक्षण"
+    },
+    "hours": {
+      "en": "Daily from sunrise to sunset.",
+      "hi": "रोज़ सूर्योदय से सूर्यास्त तक।"
+    },
+    "tickets": {
+      "en": "Delhi Tourism lists ₹25 for Indian visitors and ₹300 for international visitors.",
+      "hi": "दिल्ली पर्यटन के अनुसार भारतीय आगंतुकों के लिए ₹25 और विदेशी आगंतुकों के लिए ₹300।"
+    },
+    "transit": {
+      "en": "Walk from Jor Bagh metro toward the junction on Aurobindo Marg.",
+      "hi": "जोर बाग़ मेट्रो से अरविंदो मार्ग के चौराहे की ओर पैदल जाएँ।"
+    },
+    "rating": null
+  },
+  {
+    "slug": "akshardham",
+    "group": "east",
+    "name": {
+      "en": "Swaminarayan Akshardham",
+      "hi": "अक्षरधाम"
+    },
+    "address": "Noida Link Road, Pandav Nagar",
+    "about": {
+      "en": "Carved stone, a formal approach and separate exhibitions make this a longer visit than a quick temple stop. Choose the mandir or plan extra time for the full complex.",
+      "hi": "पत्थर की नक्काशी, औपचारिक प्रवेश और अलग प्रदर्शनियाँ यहाँ की यात्रा को लंबा बनाती हैं। केवल मंदिर देखें या पूरे परिसर के लिए अतिरिक्त समय रखें।"
+    },
+    "route": {
+      "en": [
+        "Take the metro to Akshardham, allow time for security and check the items policy before bringing a bag."
+      ],
+      "hi": [
+        "मेट्रो से अक्षरधाम आएँ, सुरक्षा के लिए समय रखें और थैला लाने से पहले सामान संबंधी नियम देखें।"
+      ]
+    },
+    "photoTip": {
+      "en": "Keep cameras and phones out of the temple complex in line with visitor rules.",
+      "hi": "आगंतुक नियमों के अनुसार कैमरे और फ़ोन मंदिर परिसर के बाहर रखें।"
+    },
+    "image": "/assets/nearby/akshardham.webp",
+    "photoSource": "https://nari.punjabkesari.in/nari/news/unique-facts-related-to-swaminarayan-akshardham-temple-1175720",
+    "reference": "https://en.wikipedia.org/wiki/Akshardham_(Delhi)",
+    "source": "https://akshardham.com/visitor-info/",
+    "manager": {
+      "en": "BAPS Swaminarayan Sanstha",
+      "hi": "बीएपीएस स्वामीनारायण संस्था"
+    },
+    "hours": {
+      "en": "Tuesday–Sunday, first entry 10:00, last entry 18:30. Mondays closed.",
+      "hi": "मंगलवार–रविवार पहला प्रवेश 10:00 और अंतिम प्रवेश 18:30। सोमवार बंद।"
+    },
+    "tickets": {
+      "en": "Complex entry is free; exhibitions and the water show are ticketed separately.",
+      "hi": "परिसर में प्रवेश निःशुल्क है। प्रदर्शनियों और जल कार्यक्रम के अलग टिकट हैं।"
+    },
+    "transit": {
+      "en": "From Akshardham metro follow signs to Gate 1.",
+      "hi": "अक्षरधाम मेट्रो से द्वार 1 के संकेतों का पालन करें।"
+    },
+    "rating": null
+  }
+]

@@ -14,3 +14,15 @@
 .faq p[hidden] {display:none}.image-caption{flex-wrap:wrap;gap:8px}.source-contact{display:flex;flex-direction:column;gap:12px}.policy-content a{text-decoration:underline}.policy-main .footer-links{flex-wrap:wrap;gap:14px;color:var(--ink)} .policy-content p+p{margin-top:18px} .image-caption{position:relative;bottom:auto;left:auto;right:auto;margin-top:12px;font-size:11px;line-height:1.5} html[lang="hi"] .hero h1,html[lang="hi"] h2{font-family:"Noto Sans Devanagari",sans-serif;line-height:1.25;letter-spacing:0} .practical-grid{grid-template-columns:repeat(2,minmax(0,1fr))} @media(max-width:850px){.practical-grid{grid-template-columns:1fr}}
 
 .faq p[hidden] {display:none}.image-caption{flex-wrap:wrap;gap:8px}.source-contact{display:flex;flex-direction:column;gap:12px}.policy-content a{text-decoration:underline}.policy-main .footer-links{flex-wrap:wrap;gap:14px;color:var(--ink)} .policy-content p+p{margin-top:18px} .image-caption{position:relative;bottom:auto;left:auto;right:auto;margin-top:12px;font-size:11px;line-height:1.5} html[lang="hi"] .hero h1,html[lang="hi"] h2{font-family:"Noto Sans Devanagari",sans-serif;line-height:1.25;letter-spacing:0} .practical-grid{grid-template-columns:repeat(2,minmax(0,1fr))} @media(max-width:850px){.practical-grid{grid-template-columns:1fr}}
+
+/* Reuse the home page typography and section grid for the Delhi visitor guides. */
+.guide-page h1{font-family:"DM Serif Display",serif;font-size:clamp(36px,5.4vw,76px);line-height:1.05;letter-spacing:-.035em;margin:0 0 24px}
+.guide-page .hero-visual{margin:0}
+.guide-page .section p,.guide-page .section li,.guide-page dd{line-height:1.75}
+.guide-page .section li{padding:4px 0}
+.guide-page .guide-facts{display:grid;grid-template-columns:minmax(7rem,.8fr) 2fr;gap:0 16px;margin:0}
+.guide-page .guide-facts dt,.guide-page .guide-facts dd{margin:0;padding:12px 0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
+.guide-page .guide-facts dt{font-weight:700}
+.guide-page details{padding:14px 0;border-bottom:1px solid var(--line)}
+.guide-page summary{cursor:pointer;font-weight:700}
+.guide-page details p .text-link{margin:0 12px 6px 0}
