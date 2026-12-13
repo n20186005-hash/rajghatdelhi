@@ -342,5 +342,341 @@
         "hi": "विक्रेता से समयसीमा और शर्त तय करें। रसीद माँगें और जाने से पहले दुकान का अंक लिखें।"
       }
     }
+  },
+  "digambar-jain-lal-mandir": {
+    "stops": [
+      {
+        "title": {
+          "en": "Read the skyline",
+          "hi": "शिखरों की कतार देखें"
+        },
+        "body": {
+          "en": "Start far enough back to see the pointed red towers above the lower domes. Move along the pavement until the tops separate against the sky.",
+          "hi": "कुछ पीछे से छोटे गुम्बदों के ऊपर लाल शिखर देखें। फुटपाथ पर आगे बढ़ें जहाँ हर शिखर आकाश में अलग दिखे।"
+        }
+      },
+      {
+        "title": {
+          "en": "Watch the change at the threshold",
+          "hi": "दहलीज़ पर बदलाव महसूस करें"
+        },
+        "body": {
+          "en": "At the shoe counter check where leather articles belong. Inside, let your eyes adjust before looking at the painted surfaces and fine decorative borders.",
+          "hi": "जूते जमा करते समय चमड़े का सामान रखने की जगह पूछें। भीतर आँखों को रोशनी का अभ्यस्त होने दें और फिर चित्रित सतहें व बारीक किनारे देखें।"
+        }
+      },
+      {
+        "title": {
+          "en": "Find the bird hospital sign",
+          "hi": "पक्षी अस्पताल का बोर्ड खोजें"
+        },
+        "body": {
+          "en": "Read the information about injured birds from the public area. A working treatment room needs quiet, so let the staff decide how far visitors may go.",
+          "hi": "सार्वजनिक हिस्से में घायल पक्षियों की जानकारी पढ़ें। उपचार कक्ष में शांति ज़रूरी है इसलिए कर्मचारी जहाँ तक अनुमति दें वहीं तक जाएँ।"
+        }
+      }
+    ],
+    "when": {
+      "en": "A morning start combines well with the fort. If you already have a timed entry there, see the towers first and return for worship after checking the next opening.",
+      "hi": "सुबह मंदिर के साथ किला देखना आसान है। किले का समय तय हो तो पहले शिखर देखें और अगला दर्शन समय पूछकर लौटें।"
+    },
+    "budget": {
+      "en": "Ten minutes cover the exterior. Allow 25–45 minutes to store belongings, visit quietly and rejoin the market. Treat the hospital as a separate decision.",
+      "hi": "बाहर से देखने को दस मिनट काफ़ी हैं। सामान रखने, दर्शन करने और बाज़ार लौटने के लिए 25–45 मिनट दें। अस्पताल का निर्णय अलग लें।"
+    },
+    "worth": {
+      "en": "This stop suits visitors interested in Jain life and the contrast between a living shrine and a royal fort. With luggage, keep to the street view until you have arranged storage.",
+      "hi": "जैन जीवन और शाही किले के सामने जीवंत पूजा स्थल में रुचि हो तो यहाँ रुकें। बड़ा सामान हो तो उसे रखने की व्यवस्था तक बाहर से देखें।"
+    },
+    "extra": {
+      "question": {
+        "en": "Is the red building part of the fort ticket?",
+        "hi": "क्या लाल मंदिर किले के टिकट में आता है?"
+      },
+      "answer": {
+        "en": "The temple has its own entrance across the road. Keep the fort booking for the security queue on the fort side.",
+        "hi": "मंदिर का अलग प्रवेश सड़क पार है। किले की बुकिंग किले की ओर वाली जाँच कतार के लिए रखें।"
+      }
+    }
+  },
+  "sunehri-masjid-chandni-chowk": {
+    "stops": [
+      {
+        "title": {
+          "en": "Separate the three domes",
+          "hi": "तीनों गुम्बद अलग देखें"
+        },
+        "body": {
+          "en": "Walk a few shopfronts along the main street until one dome stops hiding another. Compare their ribbed surfaces with the smooth outlines of the buildings below.",
+          "hi": "मुख्य सड़क पर कुछ दुकानों तक चलें जहाँ गुम्बद एक दूसरे को न ढकें। उनकी धारियों को नीचे की इमारतों की सीधी रेखाओं से मिलाएँ।"
+        }
+      },
+      {
+        "title": {
+          "en": "Look below the parapet",
+          "hi": "मुंडेर के नीचे देखें"
+        },
+        "body": {
+          "en": "Trace the pale railing to the corners. It marks the elevated space above the crowded commercial frontage.",
+          "hi": "हल्की रंगत वाली रेलिंग को कोनों तक देखें। उससे दुकानों की भीड़ के ऊपर ऊँचे परिसर का आकार समझ आता है।"
+        }
+      },
+      {
+        "title": {
+          "en": "Find the neighbouring landmark",
+          "hi": "पास की निशानी पहचानें"
+        },
+        "body": {
+          "en": "Locate the gurdwara entrance from the same stretch of pavement. Note which side you approached from before going into Kinari Bazaar.",
+          "hi": "उसी फुटपाथ से गुरुद्वारे का प्रवेश पहचानें। किनारी बाज़ार में जाने से पहले याद रखें कि किस तरफ़ से आए थे।"
+        }
+      }
+    ],
+    "when": {
+      "en": "Early daylight helps separate the domes from the dense street signs. Avoid the Friday midday rush if your purpose is architectural sightseeing.",
+      "hi": "सुबह की रोशनी में गुम्बद घने बोर्डों से अलग दिखते हैं। स्थापत्य देखने के लिए शुक्रवार की दोपहर की भीड़ से बचें।"
+    },
+    "budget": {
+      "en": "Fifteen minutes cover the exterior and orientation. Allow half an hour if you also want to find the entrance to the nearby specialist lanes.",
+      "hi": "बाहरी दृश्य और दिशा के लिए पंद्रह मिनट रखें। पास की ख़ास गलियों का प्रवेश भी खोजना हो तो आधा घंटा दें।"
+    },
+    "worth": {
+      "en": "An easy addition to a Chandni Chowk walk. For a large open mosque courtyard and a longer visit, set aside a different time for Jama Masjid.",
+      "hi": "चाँदनी चौक की सैर में इसे आसानी से जोड़ें। बड़े खुले आँगन और लंबी यात्रा के लिए जामा मस्जिद अलग समय पर रखें।"
+    },
+    "extra": {
+      "question": {
+        "en": "Do the domes still look bright gold?",
+        "hi": "क्या गुम्बद आज भी चमकीले सुनहरे दिखते हैं?"
+      },
+      "answer": {
+        "en": "The name recalls their gilding. Identify the building by the group of three domes and neighbouring gurdwara rather than by colour alone.",
+        "hi": "नाम पुरानी सोने की परत की याद है। सिर्फ़ रंग के बजाय तीन गुम्बदों और पड़ोसी गुरुद्वारे से इमारत पहचानें।"
+      }
+    }
+  },
+  "st-stephens-church": {
+    "stops": [
+      {
+        "title": {
+          "en": "Find the rose window",
+          "hi": "गुलाब के आकार वाली खिड़की देखें"
+        },
+        "body": {
+          "en": "Follow the radiating pattern out from the centre. The circle fits neatly into the triangle formed by the pitched roof.",
+          "hi": "बीच से बाहर फैलती रेखाएँ देखें। ढलवाँ छत से बने त्रिकोण में गोल खिड़की सटीक बैठती है।"
+        }
+      },
+      {
+        "title": {
+          "en": "Compare the arches",
+          "hi": "मेहराबों की तुलना करें"
+        },
+        "body": {
+          "en": "Look at the main porch and then the smaller openings to either side. The repeated pointed shapes tie the entrance to the higher windows.",
+          "hi": "मुख्य बरामदा और दोनों ओर छोटे खुले भाग देखें। बार-बार दिखते नुकीले आकार प्रवेश और ऊपरी खिड़कियों को जोड़ते हैं।"
+        }
+      },
+      {
+        "title": {
+          "en": "Look up the tower",
+          "hi": "घंटाघर पर नज़र डालें"
+        },
+        "body": {
+          "en": "From an angle, trace the successive levels of openings to the roof. The higher viewpoint of the tower contrasts with the low entrance canopy.",
+          "hi": "तिरछी ओर से खुली खिड़कियों की मंज़िलें छत तक देखें। ऊँचे घंटाघर और नीचे प्रवेश की छत का अंतर पहचानें।"
+        }
+      }
+    ],
+    "when": {
+      "en": "A weekday morning leaves time to explore the spice district afterwards. On Sunday, give arriving families space and plan around posted service times.",
+      "hi": "कार्यदिवस की सुबह के बाद मसाला बाज़ार के लिए समय रहता है। रविवार को आने वाले परिवारों को जगह दें और प्रार्थना का समय देखें।"
+    },
+    "budget": {
+      "en": "Ten minutes cover the façade. Allow 20–35 minutes from the market junction and back, especially when deliveries slow the lane.",
+      "hi": "मुखभाग दस मिनट में देख सकते हैं। बाज़ार के मोड़ से आने-जाने सहित 20–35 मिनट दें, खासकर सामान उतरने के समय।"
+    },
+    "worth": {
+      "en": "A rewarding detour for brickwork and street photography. If your only aim is to see inside, check parish access before leaving Chandni Chowk.",
+      "hi": "ईंट की बनावट और गली की तस्वीरों के लिए अच्छा पड़ाव है। केवल भीतर देखना हो तो चाँदनी चौक छोड़ने से पहले प्रवेश पूछें।"
+    },
+    "extra": {
+      "question": {
+        "en": "Can I go in during a wedding?",
+        "hi": "क्या विवाह के दौरान अंदर जा सकते हैं?"
+      },
+      "answer": {
+        "en": "Leave the ceremony private. View the exterior and ask an attendant about a later visit.",
+        "hi": "समारोह की निजता बनाए रखें। बाहर से देखें और बाद में आने का समय सेवक से पूछें।"
+      }
+    }
+  },
+  "delhi-gate": {
+    "stops": [
+      {
+        "title": {
+          "en": "Trace the pointed opening",
+          "hi": "नुकीली मेहराब देखें"
+        },
+        "body": {
+          "en": "Notice the second edge recessed behind the first. A slight change in angle reveals the depth of the masonry.",
+          "hi": "पहली धार के पीछे धँसी दूसरी धार देखें। थोड़ा कोण बदलने पर चिनाई की गहराई दिखती है।"
+        }
+      },
+      {
+        "title": {
+          "en": "Follow the roofline",
+          "hi": "ऊपरी किनारा देखें"
+        },
+        "body": {
+          "en": "Find the row of small battlements above the broad arch. Count the repeated shapes before foliage hides the ends.",
+          "hi": "चौड़ी मेहराब के ऊपर छोटे कंगूरे देखें। पेड़ों से छिपे सिरों तक दोहराते आकार गिनें।"
+        }
+      },
+      {
+        "title": {
+          "en": "Read the roads",
+          "hi": "सड़कों की दिशा पहचानें"
+        },
+        "body": {
+          "en": "Use the map to identify Netaji Subhash Marg heading into Daryaganj and the route south towards Kotla. The gate becomes a compass for the walk.",
+          "hi": "नक्शे में दरियागंज जाता नेताजी सुभाष मार्ग और दक्षिण में कोटला का रास्ता देखें। द्वार से सैर की दिशा समझ आएगी।"
+        }
+      }
+    ],
+    "when": {
+      "en": "Morning light brings out the stone edges and leaves time for the ruins at Kotla. In summer finish the exposed roadside section early.",
+      "hi": "सुबह की रोशनी में पत्थर की धार दिखती है और कोटला के खंडहरों का समय बचता है। गर्मी में सड़क वाला खुला हिस्सा जल्दी पूरा करें।"
+    },
+    "budget": {
+      "en": "A quick look takes ten minutes. With 25 minutes you can compare both street directions and find the onward pickup without rushing.",
+      "hi": "एक नज़र के लिए दस मिनट रखें। 25 मिनट में दोनों दिशाएँ समझकर आराम से आगे की सवारी मिल सकती है।"
+    },
+    "worth": {
+      "en": "Worth a pause on the journey from Raj Ghat to Old Delhi. Visitors looking for courtyards and gardens should save their longer stop for the fort.",
+      "hi": "राजघाट से पुरानी दिल्ली जाते हुए रुकें। आँगन और बाग़ देखने हों तो लंबा पड़ाव किले में रखें।"
+    },
+    "extra": {
+      "question": {
+        "en": "Can I visit on the way to Raj Ghat from the metro?",
+        "hi": "क्या मेट्रो से राजघाट जाते समय इसे देख सकते हैं?"
+      },
+      "answer": {
+        "en": "Yes. See the arch first, then arrange an auto to the memorial entrance on Ring Road.",
+        "hi": "हाँ। पहले मेहराब देखें और फिर रिंग रोड पर समाधि के प्रवेश तक ऑटो लें।"
+      }
+    }
+  },
+  "ajmeri-gate": {
+    "stops": [
+      {
+        "title": {
+          "en": "Follow the recessed arch",
+          "hi": "भीतर धँसी मेहराब देखें"
+        },
+        "body": {
+          "en": "Start at the pointed crown and follow the bands of dressed stone down each side. The changing shadow shows the depth of the opening.",
+          "hi": "नुकीले शीर्ष से दोनों तरफ़ तराशे पत्थर की पट्टियाँ नीचे तक देखें। बदलती छाया से द्वार की गहराई दिखती है।"
+        }
+      },
+      {
+        "title": {
+          "en": "Match the side panels",
+          "hi": "दोनों ओर के फलक मिलाएँ"
+        },
+        "body": {
+          "en": "Look for small recessed arches set into the flat façade. Compare the upper panels with the lower ones partly hidden by street activity.",
+          "hi": "समतल मुखभाग में छोटी धँसी मेहराबें खोजें। ऊपर के फलक और नीचे सड़क की हलचल में आंशिक रूप से छिपे फलक मिलाएँ।"
+        }
+      },
+      {
+        "title": {
+          "en": "Find the skyline of the wall",
+          "hi": "दीवार की ऊपरी रेखा पहचानें"
+        },
+        "body": {
+          "en": "Follow the row of battlements across the parapet. Imagine extending that line past the neighbouring buildings to understand the old boundary.",
+          "hi": "मुंडेर के कंगूरों की कतार देखें। पुरानी सीमा समझने के लिए उस रेखा को पड़ोसी इमारतों के पार बढ़ाकर कल्पना करें।"
+        }
+      }
+    ],
+    "when": {
+      "en": "Come after dropping bags at your accommodation. Late morning gives a lively street scene, while an earlier visit makes it easier to study the lower stonework.",
+      "hi": "सामान ठहरने की जगह पर रखकर आएँ। देर सुबह गली की चहल-पहल दिखती है और जल्दी आने पर नीचे के पत्थर देखना आसान है।"
+    },
+    "budget": {
+      "en": "Allow 15–30 minutes at the monument. Count the transfer from your platform or hotel separately, especially if carrying bags.",
+      "hi": "स्मारक पर 15–30 मिनट रखें। प्लेटफ़ॉर्म या होटल से आने का समय अलग गिनें, खासकर सामान के साथ।"
+    },
+    "worth": {
+      "en": "A convenient final stop on a city-wall tour. If you are staying across town and have time for one gate, choose the one closest to your next destination.",
+      "hi": "शहर की दीवार की सैर का अच्छा अंतिम पड़ाव है। दूर ठहरे हों और एक ही द्वार का समय हो तो आगे के गंतव्य के पास वाला चुनें।"
+    },
+    "extra": {
+      "question": {
+        "en": "Can we meet beneath the arch?",
+        "hi": "क्या मेहराब के नीचे मिल सकते हैं?"
+      },
+      "answer": {
+        "en": "Choose a named shop on the pavement and share its pin instead. That works even when the gate railings are closed.",
+        "hi": "फुटपाथ की किसी दुकान का नाम और पता भेजें। द्वार की रेलिंग बंद हो तब भी यह जगह काम आएगी।"
+      }
+    }
+  },
+  "turkman-gate": {
+    "stops": [
+      {
+        "title": {
+          "en": "Count the facets",
+          "hi": "बुर्जियों के फलक गिनें"
+        },
+        "body": {
+          "en": "Follow the changes in angle along one bastion. The semi-octagonal form is easiest to recognise where two faces catch different amounts of light.",
+          "hi": "एक बुर्जी के बदलते कोण देखें। दो फलकों पर अलग रोशनी पड़ने से आधा अष्टकोण आसानी से पहचाना जाता है।"
+        }
+      },
+      {
+        "title": {
+          "en": "Look through the arches",
+          "hi": "मेहराबों के पार देखें"
+        },
+        "body": {
+          "en": "Where the sightline allows, find the next arch within the outer opening. The passage has two successive bays, one with a flat roof and another with a dome.",
+          "hi": "दृश्य साफ़ हो तो बाहरी मेहराब में अगली मेहराब देखें। रास्ते के लगातार दो खंड हैं, एक पर सपाट छत और दूसरे पर गुम्बद है।"
+        }
+      },
+      {
+        "title": {
+          "en": "Find the missing wall",
+          "hi": "पुरानी दीवार की दिशा खोजें"
+        },
+        "body": {
+          "en": "Look where the stonework ends beside the roadway. The loss of the adjoining wall makes the thick sides of the gate especially easy to distinguish.",
+          "hi": "सड़क के पास पत्थर की चिनाई जहाँ समाप्त होती है वहाँ देखें। बगल की दीवार हटने से द्वार के मोटे किनारे साफ़ पहचाने जाते हैं।"
+        }
+      }
+    ],
+    "when": {
+      "en": "Choose a morning with slanting light to read the corners. For a shorter return trip, arrive from the metro closest to your hotel and leave by the other station.",
+      "hi": "कोनों को देखने के लिए सुबह तिरछी रोशनी चुनें। वापसी छोटी रखने के लिए होटल के पास वाले मेट्रो से आएँ और दूसरे स्टेशन से लौटें।"
+    },
+    "budget": {
+      "en": "Twenty minutes cover the main view and a side angle. Add 15 minutes for sketching or looking up the old wall on a map.",
+      "hi": "मुख्य और तिरछे दृश्य के लिए बीस मिनट रखें। रेखाचित्र या नक्शे पर पुरानी दीवार खोजने के लिए 15 मिनट और दें।"
+    },
+    "worth": {
+      "en": "Of the three southern gates this is a strong choice for seeing the depth of the passage. For travellers who want an indoor exhibition, use the time at a museum instead.",
+      "hi": "तीन दक्षिणी द्वारों में रास्ते की गहराई देखने के लिए यह अच्छा विकल्प है। भीतर प्रदर्शनी देखनी हो तो समय संग्रहालय में दें।"
+    },
+    "extra": {
+      "question": {
+        "en": "Can we follow the old wall all the way to Delhi Gate?",
+        "hi": "क्या दीवार के साथ दिल्ली गेट तक चल सकते हैं?"
+      },
+      "answer": {
+        "en": "The continuous wall no longer survives here. Use today’s roads and pedestrian crossings or take an auto between monuments.",
+        "hi": "यहाँ लगातार दीवार नहीं बची है। वर्तमान सड़क और पैदल पारपथ लें या स्मारकों के बीच ऑटो करें।"
+      }
+    }
   }
 }

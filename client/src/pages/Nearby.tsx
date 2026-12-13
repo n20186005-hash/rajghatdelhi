@@ -270,13 +270,76 @@ function Pass({ lang }: { lang: Language }) {
   );
 }
 
+const oldCityRoutes = [
+  {
+    id: "chandni-walk",
+    en: "Chandni Chowk from east to west",
+    hi: "चाँदनी चौक में पूर्व से पश्चिम",
+    stops: [
+      "red-fort",
+      "digambar-jain-lal-mandir",
+      "sunehri-masjid-chandni-chowk",
+      "gurudwara-sis-ganj",
+      "fatehpuri-masjid",
+      "st-stephens-church",
+      "khari-baoli",
+    ],
+    note: {
+      en: "Allow two to three hours from Lal Quila metro for the street walk, with extra time for the fort interior. Start opposite the ramparts and stay on the main market axis to Sis Ganj. At Fatehpuri, make a short return walk along Church Mission Road before heading for the spice shops. If worship is underway, enjoy the architecture from the street and keep moving.",
+      hi: "लाल किला मेट्रो से गलियों की सैर के लिए दो से तीन घंटे दें। किले के भीतर का समय अलग रखें। प्राचीर के सामने से शुरू कर मुख्य बाज़ार में सीस गंज तक जाएँ। फ़तेहपुरी से चर्च मिशन रोड की छोटी सैर करके मसालों की दुकानों की ओर लौटें। उपासना चल रही हो तो सड़क से स्थापत्य देखकर आगे बढ़ें।",
+    },
+  },
+  {
+    id: "city-gates",
+    en: "Three gates along the southern edge",
+    hi: "दक्षिणी सीमा के तीन दरवाज़े",
+    stops: ["delhi-gate", "turkman-gate", "ajmeri-gate"],
+    note: {
+      en: "From Raj Ghat take an auto to the stone arch in Daryaganj. Follow Asaf Ali Road west, using autos for the stretches between gates. Allow 90 minutes to two hours with transfers. Finish near New Delhi station for the Yellow Line. If you have only 45 minutes, visit Delhi Gate and leave the other two for another morning.",
+      hi: "राजघाट से ऑटो लेकर दरियागंज की पत्थर की मेहराब तक आएँ। आसफ़ अली रोड से पश्चिम बढ़ें और द्वारों के बीच ऑटो लें। सवारी सहित डेढ़ से दो घंटे रखें। अंत में नई दिल्ली स्टेशन के पास येलो लाइन लें। केवल 45 मिनट हों तो दिल्ली गेट देखें और बाकी दो द्वार दूसरी सुबह के लिए रखें।",
+    },
+  },
+];
+function RouteLinks({
+  lang,
+  route,
+  current,
+}: {
+  lang: Language;
+  route: (typeof oldCityRoutes)[number];
+  current?: string;
+}) {
+  return (
+    <ol className="old-city-links">
+      {route.stops.map(slug => {
+        const name = attractions.find(x => x.slug === slug)!.name[lang];
+        return (
+          <li key={slug}>
+            {slug === current ? (
+              <strong aria-current="page">{name}</strong>
+            ) : (
+              <a className="text-link" href={nearbyPath(lang, slug)}>
+                {name}
+              </a>
+            )}
+          </li>
+        );
+      })}
+    </ol>
+  );
+}
+
 function DelhiGuide({ lang }: { lang: Language }) {
   const t = (en: string, hi: string) => (lang === "hi" ? hi : en);
   const stops = [
     "national-gandhi-museum",
     "feroz-shah-kotla",
+    ...oldCityRoutes[1].stops,
     "red-fort",
+    "digambar-jain-lal-mandir",
     "chandni-chowk",
+    "sunehri-masjid-chandni-chowk",
+    "st-stephens-church",
     "khari-baoli",
     "national-crafts-museum",
     "humayuns-tomb",
@@ -286,7 +349,9 @@ function DelhiGuide({ lang }: { lang: Language }) {
     "mehrauli-archaeological-park",
     "hauz-khas-fort",
     "lotus-temple",
-    ...Object.keys(features),
+    ...Object.keys(features).filter(
+      slug => !oldCityRoutes.some(r => r.stops.includes(slug))
+    ),
   ];
   const questions = [
     [
@@ -378,8 +443,8 @@ function DelhiGuide({ lang }: { lang: Language }) {
       <GuideSection
         id="best"
         title={t(
-          "19 things to do in Delhi from Raj Ghat",
-          "राजघाट से दिल्ली में करने लायक 19 चीज़ें"
+          "25 things to do in Delhi from Raj Ghat",
+          "राजघाट से दिल्ली में करने लायक 25 चीज़ें"
         )}
       >
         {stops.map((slug, i) => {
@@ -436,6 +501,13 @@ function DelhiGuide({ lang }: { lang: Language }) {
         id="routes"
         title={t("Suggested itineraries", "सुझाए गए यात्रा क्रम")}
       >
+        {oldCityRoutes.map(route => (
+          <article id={route.id} key={route.id}>
+            <h3>{route[lang]}</h3>
+            <p>{route.note[lang]}</p>
+            <RouteLinks lang={lang} route={route} />
+          </article>
+        ))}
         <h3>{t("Half a day · Gandhi’s Delhi", "आधा दिन · गांधी की दिल्ली")}</h3>
         <p>
           {t(
@@ -572,6 +644,7 @@ export default function Nearby({
   const walk = walks[slug as keyof typeof walks];
   const feature = features[slug as keyof typeof features];
   const label = (en: string, hi: string) => (lang === "hi" ? hi : en);
+  const circuit = oldCityRoutes.find(r => r.stops.includes(slug ?? ""));
   const cover = place ?? attractions[0];
   const related = place
     ? attractions
@@ -675,7 +748,10 @@ export default function Nearby({
             {!place && (
               <nav className="hero-actions">
                 <a className="button-primary" href="#best">
-                  {lang === "hi" ? "19 पड़ाव" : "19 highlights"}
+                  {lang === "hi" ? "25 पड़ाव" : "25 highlights"}
+                </a>
+                <a className="text-link" href="#chandni-walk">
+                  {lang === "hi" ? "पुरानी दिल्ली की सैर" : "Old Delhi walks"}
                 </a>
                 <a className="text-link" href="#routes">
                   {lang === "hi" ? "यात्रा क्रम" : "Itineraries"} ↓
@@ -861,6 +937,18 @@ export default function Nearby({
                   style={{ display: "inline-block", verticalAlign: "middle" }}
                 />
               </a>
+              {circuit && (
+                <>
+                  <h3>{circuit[lang]}</h3>
+                  <RouteLinks lang={lang} route={circuit} current={slug} />
+                  <a
+                    href={nearbyPath(lang) + "#" + circuit.id}
+                    className="text-link"
+                  >
+                    {label("See the full itinerary", "पूरा यात्रा क्रम देखें")}
+                  </a>
+                </>
+              )}
             </GuideSection>
             <GuideSection
               id="opening-hours"
@@ -879,7 +967,7 @@ export default function Nearby({
                 className="text-link"
                 href={place.hoursSource ?? source ?? place.reference}
               >
-                {t.officialHours}{" "}
+                {circuit && feature ? t.sources : t.officialHours}{" "}
                 <ArrowUpRight
                   aria-hidden="true"
                   size={15}
@@ -919,7 +1007,7 @@ export default function Nearby({
                 className="text-link"
                 href={place.entrySource ?? source ?? place.reference}
               >
-                {t.officialTickets}{" "}
+                {circuit && feature ? t.sources : t.officialTickets}{" "}
                 <ArrowUpRight
                   aria-hidden="true"
                   size={15}
@@ -1055,7 +1143,7 @@ export default function Nearby({
                         : "Check the Biennale pass dates."
                       : tickets}{" "}
                     <a href="#entry">
-                      {t.officialTickets}{" "}
+                      {circuit && feature ? t.sources : t.officialTickets}{" "}
                       <ArrowUpRight
                         aria-hidden="true"
                         size={15}

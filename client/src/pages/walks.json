@@ -208,5 +208,35 @@
     "next": "dilli-haat-ina",
     "en": "Ride one stop on the Pink Line to Dilli Haat–INA for regional food. Finish buying clothes first so you can compare them in daylight.",
     "hi": "क्षेत्रीय भोजन के लिए पिंक लाइन पर एक स्टेशन आगे दिल्ली हाट–आईएनए जाएँ। कपड़े पहले ख़रीदें ताकि दिन के उजाले में तुलना कर सकें।"
+  },
+  "digambar-jain-lal-mandir": {
+    "next": "sunehri-masjid-chandni-chowk",
+    "en": "Continue along the main market street. At Sis Ganj look above the shopfronts for three rounded domes, a useful contrast to the tall Jain spires.",
+    "hi": "मुख्य बाज़ार से आगे चलें। सीस गंज पर दुकानों के ऊपर तीन गोल गुम्बद देखें और उनकी तुलना ऊँचे जैन शिखरों से करें।"
+  },
+  "sunehri-masjid-chandni-chowk": {
+    "next": "gurudwara-sis-ganj",
+    "en": "At Sis Ganj allow time to cover your head and deposit shoes. Arrange to meet outside before anyone joins the line.",
+    "hi": "सीस गंज में सिर ढकने और जूते जमा करने का समय रखें। कतार में लगने से पहले बाहर मिलने की जगह तय करें।"
+  },
+  "st-stephens-church": {
+    "next": "khari-baoli",
+    "en": "Return towards Fatehpuri and head west for Khari Baoli. Buy spices last so the packets stay packed during the ride home.",
+    "hi": "फ़तेहपुरी लौटकर खारी बावली के लिए पश्चिम बढ़ें। मसाले अंत में लें ताकि वापसी तक पैकेट बंद रहें।"
+  },
+  "delhi-gate": {
+    "next": "feroz-shah-kotla",
+    "en": "Head south to the Kotla ruins. Ask for the historic fort entrance to avoid arriving at the cricket stadium nearby.",
+    "hi": "दक्षिण में कोटला के खंडहरों की ओर जाएँ। पास के क्रिकेट मैदान से बचने के लिए ऐतिहासिक किले का प्रवेश बताएँ।"
+  },
+  "ajmeri-gate": {
+    "next": "turkman-gate",
+    "en": "Compare Ajmeri Gate’s broad flat face with the projecting sides at Turkman Gate. Take an auto between them if walking conditions are crowded.",
+    "hi": "अजमेरी गेट के चौड़े समतल चेहरे की तुलना तुर्कमान गेट के उभरे किनारों से करें। भीड़ अधिक हो तो बीच का रास्ता ऑटो से तय करें।"
+  },
+  "turkman-gate": {
+    "next": "ajmeri-gate",
+    "en": "Continue west towards Ajmeri Gate for a flatter façade and the railway neighbourhood. Save the New Delhi station pin separately if catching a train.",
+    "hi": "समतल मुखभाग और रेलवे के इलाक़े के लिए पश्चिम में अजमेरी गेट जाएँ। रेल पकड़नी हो तो नई दिल्ली स्टेशन का पता अलग सहेजें।"
   }
 }

@@ -3814,5 +3814,557 @@
         "hi": "अतिरिक्त स्टॉक का नाप बदल सकता है। जाना-पहचाना लेबल हो तब भी कपड़ा समतल रखकर अपने माप से मिलाएँ।"
       }
     }
+  },
+  {
+    "slug": "digambar-jain-lal-mandir",
+    "group": "old",
+    "duration": "25–45",
+    "image": "/assets/nearby/digambar-jain-lal-mandir.webp",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Digambar_Jain_Lal_Mandir%2C_Chandni_Chowk%2C_Delhi.jpg",
+    "source": "https://www.delhitourism.gov.in/delhitourism/pdf/Small-walk.pdf",
+    "reference": "https://www.delhitourism.gov.in/delhitourism/pdf/Small-walk.pdf",
+    "stewardshipSource": "https://www.delhitourism.gov.in/delhitourism/pdf/Small-walk.pdf",
+    "hoursSource": null,
+    "entrySource": null,
+    "name": {
+      "en": "Shri Digambar Jain Lal Mandir",
+      "hi": "श्री दिगंबर जैन लाल मंदिर"
+    },
+    "displayAddress": {
+      "en": "Chandni Chowk, opposite the Red Fort",
+      "hi": "चाँदनी चौक, लाल किले के सामने"
+    },
+    "kind": {
+      "en": "Jain temple and charitable precinct",
+      "hi": "जैन मंदिर और सेवा परिसर"
+    },
+    "manager": {
+      "en": "Lal Mandir temple committee",
+      "hi": "लाल मंदिर प्रबंध समिति"
+    },
+    "stewardship": {
+      "en": "Temple attendants direct access to the shrine. The bird hospital on the grounds has its own staff and visiting arrangements.",
+      "hi": "मंदिर के सेवक दर्शन की व्यवस्था सँभालते हैं। परिसर के पक्षी अस्पताल में अलग कर्मचारी और आगंतुक नियम हैं।"
+    },
+    "hours": {
+      "en": "Plan a morning or late afternoon visit. Check the posted worship hours before leaving your shoes. The street view is available during the midday break.",
+      "hi": "सुबह या देर दोपहर आएँ। जूते जमा करने से पहले द्वार पर दर्शन का समय देखें। दोपहर के विराम में सड़क से मंदिर देख सकते हैं।"
+    },
+    "tickets": {
+      "en": "No admission charge for ordinary temple visits. Donations are optional.",
+      "hi": "सामान्य दर्शन निःशुल्क हैं। दान इच्छानुसार दें।"
+    },
+    "transit": {
+      "en": "From Delhi Gate ride the Violet Line to Lal Quila. Follow signs for Chandni Chowk and look for the red spires opposite the fort.",
+      "hi": "दिल्ली गेट से वायलेट लाइन पर लाल किला उतरें। चाँदनी चौक के संकेतों के साथ चलें और किले के सामने लाल शिखर देखें।"
+    },
+    "about": {
+      "en": "At the eastern end of Chandni Chowk, the first surprise is how close the temple stands to the Red Fort. Turn slowly from the long line of ramparts to the tightly grouped spires across the road.",
+      "hi": "चाँदनी चौक के पूर्वी छोर पर मंदिर और लाल किले की नज़दीकी ध्यान खींचती है। किले की लंबी प्राचीर से नज़र घुमाकर सड़क पार पास-पास बने शिखर देखें।"
+    },
+    "history": {
+      "en": "The Jain community established a place of worship here in the seventeenth century as Shahjahanabad grew around the imperial court. Later additions shaped the skyline seen today. The bird hospital gives the Jain principle of nonviolence an everyday expression.",
+      "hi": "सत्रहवीं सदी में शाही दरबार के आसपास शाहजहानाबाद बसते समय जैन समुदाय ने यहाँ उपासना स्थल बनाया। बाद के निर्माणों से आज दिखने वाली रूपरेखा बनी। पक्षी अस्पताल जैन अहिंसा को रोज़मर्रा की सेवा में उतारता है।"
+    },
+    "address": "Chandni Chowk, opposite the Red Fort",
+    "mapQuery": "Shri Digambar Jain Lal Mandir, Chandni Chowk, opposite the Red Fort",
+    "lookFor": {
+      "en": "Stand at the market entrance and pick out three separate sounds, from bicycle bells to shopkeepers opening up. Compare that soundscape with the pause inside the temple. Children can draw the spires afterwards without taking a camera into the shrine.",
+      "hi": "बाज़ार के मुहाने पर साइकिल की घंटी से दुकान खुलने तक तीन आवाज़ें पहचानें। उनकी तुलना मंदिर की शांति से करें। बच्चे भीतर कैमरा ले जाए बिना बाद में शिखरों का चित्र बना सकते हैं।"
+    },
+    "route": {
+      "hi": [
+        "प्रवेश और दर्शन का समय देखने के लिए बाहर पाँच मिनट रखें।",
+        "निर्देश के अनुसार जूते रखकर आगंतुकों के लिए खुले हिस्से में शांत चक्कर लगाएँ।",
+        "सामान लेकर चाँदनी चौक में पश्चिम की ओर सीस गंज तक चलें।"
+      ],
+      "en": [
+        "Allow five minutes outside to locate the entrance and check the visiting period.",
+        "Leave footwear as directed and make a quiet circuit of the areas open to visitors.",
+        "Collect belongings before following Chandni Chowk west towards Sis Ganj."
+      ]
+    },
+    "visitTip": {
+      "en": "Carry a cloth bag for belts or wallets. Ask before using a phone inside and keep food outside the worship area.",
+      "hi": "बेल्ट या बटुए के लिए कपड़े का थैला रखें। भीतर फ़ोन इस्तेमाल करने से पहले पूछें और भोजन पूजा स्थल से बाहर रखें।"
+    },
+    "photoTip": {
+      "en": "Use the market end of the pavement to place the lower domes beneath the taller spires.",
+      "hi": "बाज़ार की ओर फुटपाथ से छोटे गुम्बदों के ऊपर ऊँचे शिखर रखें।"
+    },
+    "photoExtra": {
+      "en": "For a closer view isolate the finials against the sky. Keep the entrance clear for worshippers.",
+      "hi": "पास से शिखरों के कलश आकाश की पृष्ठभूमि में लें। श्रद्धालुओं के लिए प्रवेश खुला रखें।"
+    },
+    "visitorQuestion": {
+      "question": {
+        "en": "Does temple entry include a hospital tour?",
+        "hi": "क्या दर्शन के साथ अस्पताल का भ्रमण मिलता है?"
+      },
+      "answer": {
+        "en": "Hospital access depends on care activity. Ask at its desk and never handle or feed a patient on your own.",
+        "hi": "अस्पताल में प्रवेश उपचार के काम पर निर्भर है। कक्ष में पूछें और किसी पक्षी को स्वयं छुएँ या खिलाएँ नहीं।"
+      }
+    }
+  },
+  {
+    "slug": "sunehri-masjid-chandni-chowk",
+    "group": "old",
+    "duration": "15–30",
+    "image": "/assets/nearby/sunehri-masjid-chandni-chowk.webp",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Sunehri_Masjid%2C_Chandni_Chowk%2C_Delhi.jpg",
+    "source": "https://www.delhitourism.gov.in/delhitourism/pdf/Small-walk.pdf#page=4",
+    "reference": "https://www.delhitourism.gov.in/delhitourism/pdf/Small-walk.pdf#page=4",
+    "stewardshipSource": "https://www.delhitourism.gov.in/delhitourism/pdf/Small-walk.pdf#page=4",
+    "hoursSource": null,
+    "entrySource": null,
+    "name": {
+      "en": "Sunehri Masjid, Chandni Chowk",
+      "hi": "सुनहरी मस्जिद, चाँदनी चौक"
+    },
+    "displayAddress": {
+      "en": "Beside Gurdwara Sis Ganj Sahib, Chandni Chowk",
+      "hi": "गुरुद्वारा सीस गंज साहिब के पास, चाँदनी चौक"
+    },
+    "kind": {
+      "en": "Historic neighbourhood mosque",
+      "hi": "ऐतिहासिक मुहल्ला मस्जिद"
+    },
+    "manager": {
+      "en": "Local mosque caretakers",
+      "hi": "मस्जिद के स्थानीय देखभालकर्ता"
+    },
+    "stewardship": {
+      "en": "The caretakers guide visitors at the prayer entrance. The adjacent gurdwara has a separate entrance and its own customs.",
+      "hi": "नमाज़ के प्रवेश पर मस्जिद के देखभालकर्ता आगंतुकों को दिशा देते हैं। पास के गुरुद्वारे का प्रवेश और मर्यादा अलग हैं।"
+    },
+    "hours": {
+      "en": "See the façade in daylight. Ask about entry between prayers and leave the approach free during congregational worship.",
+      "hi": "दिन में बाहरी हिस्सा देखें। नमाज़ के बीच प्रवेश पूछें और सामूहिक नमाज़ के समय रास्ता खुला रखें।"
+    },
+    "tickets": {
+      "en": "The street view is free. There is no sightseeing ticket needed to follow this walk.",
+      "hi": "सड़क से दृश्य निःशुल्क है। इस सैर के लिए दर्शनीय स्थल का टिकट नहीं चाहिए।"
+    },
+    "transit": {
+      "en": "From Chandni Chowk metro on the Yellow Line follow the route to Sis Ganj Sahib. Look up from the main street before turning into the shopping lanes.",
+      "hi": "येलो लाइन के चाँदनी चौक स्टेशन से सीस गंज साहिब की ओर चलें। खरीदारी की गलियों में मुड़ने से पहले मुख्य सड़क से ऊपर देखें।"
+    },
+    "about": {
+      "en": "The mosque almost disappears at shop level. Look up and three rounded domes rise above the street, each ending in a slender finial. The close view explains how worship and commerce share this stretch of the bazaar.",
+      "hi": "दुकानों की ऊँचाई पर मस्जिद लगभग छिप जाती है। ऊपर देखें तो पतले कलशों वाले तीन गोल गुम्बद दिखते हैं। यहाँ पूजा और व्यापार एक ही बाज़ार में साथ चलते हैं।"
+    },
+    "history": {
+      "en": "Roshan-ud-Daula commissioned this mosque in the early eighteenth century. Its copper domes were once gilded, giving it the name Sunehri. Delhi’s history also connects the building with Nadir Shah’s occupation of the city in 1739.",
+      "hi": "अठारहवीं सदी के आरंभ में रोशनुद्दौला ने यह मस्जिद बनवाई। ताँबे के गुम्बदों पर कभी सोने की परत थी जिससे सुनहरी नाम पड़ा। 1739 में नादिर शाह के दिल्ली पर क़ब्ज़े का इतिहास भी इस इमारत से जुड़ा है।"
+    },
+    "address": "Beside Gurdwara Sis Ganj Sahib, Chandni Chowk",
+    "mapQuery": "Sunehri Masjid, Chandni Chowk, Beside Gurdwara Sis Ganj Sahib, Chandni Chowk",
+    "lookFor": {
+      "en": "After seeing the old gilded roofline, look for metallic embroidery in Kinari Bazaar. Ask a trim seller to show a flat woven border beside a raised embroidered one and compare how they catch the light.",
+      "hi": "पुराने सुनहरे गुम्बद देखने के बाद किनारी बाज़ार में धातु के धागे की कढ़ाई देखें। दुकानदार से सपाट बुनी और उभरी कढ़ाई वाली किनारी साथ दिखाने को कहें और उनकी चमक मिलाएँ।"
+    },
+    "route": {
+      "hi": [
+        "सीस गंज से शुरू करें और नक्शे पर चाँदनी चौक नाम देखें।",
+        "सार्वजनिक पैदल रास्ते से साफ़ दृश्य खोजने को दस मिनट दें।",
+        "फ़तेहपुरी के लिए पश्चिम जाएँ या किनारी बाज़ार घूमकर इसी मोड़ पर लौटें।"
+      ],
+      "en": [
+        "Start at the Sis Ganj landmark and check that your map names Chandni Chowk.",
+        "Spend ten minutes finding the clearest view from the public walkway.",
+        "Continue west for Fatehpuri or turn into the trim market and return to the same junction."
+      ]
+    },
+    "visitTip": {
+      "en": "Dress modestly if asking to enter. Follow instructions on shoes and leave immediately if the prayer area is needed.",
+      "hi": "भीतर जाना हो तो सादे कपड़े पहनें। जूतों के निर्देश मानें और नमाज़ के लिए जगह चाहिए तो तुरंत बाहर आ जाएँ।"
+    },
+    "photoTip": {
+      "en": "Include one line of shops below the domes to show their height above the bazaar.",
+      "hi": "बाज़ार से गुम्बदों की ऊँचाई दिखाने के लिए नीचे दुकानों की एक कतार रखें।"
+    },
+    "photoExtra": {
+      "en": "Use a tighter crop on the finials instead of aiming into the prayer space.",
+      "hi": "नमाज़ स्थल की ओर कैमरा करने के बजाय कलशों को पास से लें।"
+    },
+    "visitorQuestion": {
+      "question": {
+        "en": "How do I avoid another mosque with the same name?",
+        "hi": "इसी नाम की दूसरी मस्जिद से कैसे बचें?"
+      },
+      "answer": {
+        "en": "Use both Chandni Chowk and Sis Ganj in your destination. A result near the Red Fort’s Delhi Gate takes you to a different mosque.",
+        "hi": "गंतव्य में चाँदनी चौक और सीस गंज दोनों डालें। लाल किले के दिल्ली गेट के पास वाला परिणाम दूसरी मस्जिद है।"
+      }
+    }
+  },
+  {
+    "slug": "st-stephens-church",
+    "group": "old",
+    "duration": "20–35",
+    "image": "/assets/nearby/st-stephens-church.webp",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:St_Stephen%27s_Church_on_Church_Mission_Marg.jpg",
+    "source": "https://en.wikipedia.org/wiki/St._Stephen%27s_Church,_Delhi",
+    "reference": "https://en.wikipedia.org/wiki/St._Stephen%27s_Church,_Delhi",
+    "stewardshipSource": "https://en.wikipedia.org/wiki/St._Stephen%27s_Church,_Delhi",
+    "hoursSource": null,
+    "entrySource": null,
+    "name": {
+      "en": "St Stephen’s Church, Fatehpuri",
+      "hi": "सेंट स्टीफ़न्स चर्च, फ़तेहपुरी"
+    },
+    "displayAddress": {
+      "en": "18 Church Mission Road, Katra Ghel",
+      "hi": "18 चर्च मिशन रोड, कटरा घेल"
+    },
+    "kind": {
+      "en": "Church of North India parish",
+      "hi": "उत्तर भारत की कलीसिया का गिरजाघर"
+    },
+    "manager": {
+      "en": "Church of North India, Diocese of Delhi",
+      "hi": "उत्तर भारत की कलीसिया, दिल्ली धर्मप्रांत"
+    },
+    "stewardship": {
+      "en": "The parish looks after worship and visitor access. Ask at the gate before entering the grounds or sitting inside.",
+      "hi": "स्थानीय कलीसिया उपासना और प्रवेश की व्यवस्था सँभालती है। परिसर में जाने या भीतर बैठने से पहले द्वार पर पूछें।"
+    },
+    "hours": {
+      "en": "Plan a daylight exterior visit. Services and parish events determine when the interior is available.",
+      "hi": "दिन के उजाले में बाहरी सैर रखें। भीतर जाने का समय प्रार्थना और कलीसिया के कार्यक्रमों पर निर्भर है।"
+    },
+    "tickets": {
+      "en": "No ticket for the street view. A parish collection is voluntary.",
+      "hi": "सड़क से देखने का कोई टिकट नहीं है। कलीसिया को दान स्वैच्छिक है।"
+    },
+    "transit": {
+      "en": "From Fatehpuri Masjid turn towards Church Mission Road and walk towards Old Delhi station. Look for a narrow brick tower and a circular window.",
+      "hi": "फ़तेहपुरी मस्जिद से चर्च मिशन रोड पर पुरानी दिल्ली स्टेशन की ओर पैदल बढ़ें। पतली ईंटों की मीनार और गोल खिड़की देखें।"
+    },
+    "about": {
+      "en": "Just beyond the western end of Chandni Chowk, a red brick church rises among wholesale shops. The round window catches the eye first. Step sideways and the tall bell tower comes into view behind it.",
+      "hi": "चाँदनी चौक के पश्चिमी सिरे के आगे थोक दुकानों के बीच लाल ईंटों का गिरजाघर है। पहले गोल खिड़की दिखती है। थोड़ा किनारे जाएँ तो पीछे ऊँचा घंटाघर दिखाई देता है।"
+    },
+    "history": {
+      "en": "Anglican missionaries built St Stephen’s in the 1860s. Italian Gothic influences appear in the pointed openings and slender tower. The parish remains active in a trading district that has grown around it.",
+      "hi": "1860 के दशक में एंग्लिकन मिशनरियों ने सेंट स्टीफ़न्स बनवाया। नुकीली मेहराबों और पतले घंटाघर में इतालवी गोथिक शैली झलकती है। आसपास बढ़े व्यापारिक इलाक़े में आज भी उपासना होती है।"
+    },
+    "address": "18 Church Mission Road, Katra Ghel",
+    "mapQuery": "St Stephen’s Church, Fatehpuri, 18 Church Mission Road, Katra Ghel",
+    "lookFor": {
+      "en": "Sketch the outline in three shapes, a circle, triangle and tall rectangle. At Fatehpuri compare the drawing with the curve of the mosque domes. This makes a short architecture exercise for children.",
+      "hi": "एक गोला, त्रिकोण और लंबा आयत बनाकर रूपरेखा खींचें। फ़तेहपुरी में इसकी तुलना मस्जिद के गोल गुम्बदों से करें। बच्चों के लिए यह वास्तुकला समझने की छोटी गतिविधि है।"
+    },
+    "route": {
+      "hi": [
+        "चर्च मिशन रोड के फ़तेहपुरी वाले सिरे से शुरू करें।",
+        "द्वार के पास रुककर देखें कि प्रार्थना चल रही है या नहीं।",
+        "खारी बावली की ओर मुड़ने के लिए बाज़ार के चौराहे पर लौटें।"
+      ],
+      "en": [
+        "Begin at the Fatehpuri end of Church Mission Road.",
+        "Pause beside the gate and check whether there is a service in progress.",
+        "Return to the market junction for the turn towards Khari Baoli."
+      ]
+    },
+    "visitTip": {
+      "en": "Keep luggage off the church steps. If you have a train to catch, verify the station name before extending the walk.",
+      "hi": "चर्च की सीढ़ियों पर सामान न रखें। रेल पकड़नी हो तो सैर बढ़ाने से पहले स्टेशन का नाम जाँचें।"
+    },
+    "photoTip": {
+      "en": "Use a diagonal view from the public walkway to separate the tower from the front gable.",
+      "hi": "सार्वजनिक पैदल रास्ते से तिरछी तस्वीर में घंटाघर और सामने की त्रिकोणीय छत अलग रखें।"
+    },
+    "photoExtra": {
+      "en": "Frame the round window tightly to leave overhead cables outside the picture. Ask before photographing indoors.",
+      "hi": "गोल खिड़की को पास से लें ताकि ऊपर के तार बाहर रहें। भीतर तस्वीर से पहले पूछें।"
+    },
+    "visitorQuestion": {
+      "question": {
+        "en": "Is this the church near Kashmiri Gate?",
+        "hi": "क्या यह कश्मीरी गेट के पास वाला चर्च है?"
+      },
+      "answer": {
+        "en": "St James’s stands near Kashmiri Gate. Choose St Stephen’s on Church Mission Road for this walk.",
+        "hi": "कश्मीरी गेट के पास सेंट जेम्स है। इस सैर के लिए चर्च मिशन रोड का सेंट स्टीफ़न्स चुनें।"
+      }
+    }
+  },
+  {
+    "slug": "delhi-gate",
+    "group": "old",
+    "duration": "15–25",
+    "image": "/assets/nearby/delhi-gate.webp",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Delhi_Gate.JPG",
+    "source": "https://srdc.delhi.gov.in/en/srdc/1600-1700",
+    "reference": "https://srdc.delhi.gov.in/en/srdc/heritage-buildings-under-asi",
+    "stewardshipSource": "https://srdc.delhi.gov.in/en/srdc/heritage-buildings-under-asi",
+    "hoursSource": null,
+    "entrySource": null,
+    "name": {
+      "en": "Delhi Gate, Daryaganj",
+      "hi": "दिल्ली गेट, दरियागंज"
+    },
+    "displayAddress": {
+      "en": "Netaji Subhash Marg, Daryaganj",
+      "hi": "नेताजी सुभाष मार्ग, दरियागंज"
+    },
+    "kind": {
+      "en": "Southern gateway of Shahjahanabad",
+      "hi": "शाहजहानाबाद का दक्षिणी द्वार"
+    },
+    "manager": {
+      "en": "Archaeological Survey of India",
+      "hi": "भारतीय पुरातत्त्व सर्वेक्षण"
+    },
+    "stewardship": {
+      "en": "The official heritage list identifies the protected gateway at Daryaganj. Public pavements provide the viewpoints for this route.",
+      "hi": "आधिकारिक धरोहर सूची दरियागंज के इस संरक्षित द्वार को दर्ज करती है। इस सैर के दृश्य सार्वजनिक फुटपाथ से मिलते हैं।"
+    },
+    "hours": {
+      "en": "Choose daylight for the street-side walk. This itinerary needs no access through the gate.",
+      "hi": "सड़क किनारे सैर दिन के उजाले में करें। इस मार्ग में द्वार के भीतर जाने की ज़रूरत नहीं है।"
+    },
+    "tickets": {
+      "en": "Free exterior view. Feroz Shah Kotla has its own admission rules.",
+      "hi": "बाहरी दृश्य निःशुल्क है। फ़िरोज़ शाह कोटला की प्रवेश व्यवस्था अलग है।"
+    },
+    "transit": {
+      "en": "Take an auto from Raj Ghat to Delhi Gate in Daryaganj or arrive at Delhi Gate metro on the Violet Line. Check the street map before choosing an exit.",
+      "hi": "राजघाट से दरियागंज के दिल्ली गेट तक ऑटो लें या वायलेट लाइन पर दिल्ली गेट उतरें। निकास चुनने से पहले सड़क का नक्शा देखें।"
+    },
+    "about": {
+      "en": "Seen between the trees, a pointed stone arch marks where the old city opened towards earlier settlements to the south. It is a useful first stop for seeing why the market streets change direction at Daryaganj.",
+      "hi": "पेड़ों के बीच नुकीली पत्थर की मेहराब उस जगह को दिखाती है जहाँ से पुराना शहर दक्षिण की पुरानी बस्तियों की ओर खुलता था। यहाँ से दरियागंज की बदलती सड़कों का क्रम समझ आता है।"
+    },
+    "history": {
+      "en": "Shah Jahan’s seventeenth-century capital was enclosed by walls. This gate faced the route towards Feroz Shah Kotla and older parts of Delhi. Its name makes sense once you imagine looking out from the newer city towards the older one.",
+      "hi": "शाहजहाँ की सत्रहवीं सदी की राजधानी दीवारों से घिरी थी। यह द्वार फ़िरोज़ शाह कोटला और पुरानी दिल्ली की पहले की बस्तियों की ओर खुलता था। नए शहर से पुराने की ओर देखने पर इसका नाम समझ आता है।"
+    },
+    "address": "Netaji Subhash Marg, Daryaganj",
+    "mapQuery": "Delhi Gate, Daryaganj, Netaji Subhash Marg, Daryaganj",
+    "lookFor": {
+      "en": "Look for a Daryaganj bookshop and ask for a map of the walled city. Mark the surviving gates and compare the old perimeter with the streets your auto followed from Raj Ghat.",
+      "hi": "दरियागंज की किताब की दुकान पर पुरानी दिल्ली का नक्शा पूछें। बचे दरवाज़े चिह्नित कर पुरानी सीमा को राजघाट से आए ऑटो के रास्ते से मिलाएँ।"
+    },
+    "route": {
+      "hi": [
+        "आगे का रास्ता चुनने से पहले फुटपाथ से पत्थर का द्वार पहचानें।",
+        "उसी फुटपाथ पर आगे जाकर मेहराब और मुंडेर का तिरछा दृश्य लें।",
+        "लंबी सैर के लिए कोटला या बाकी द्वारों के लिए आसफ़ अली रोड चुनें।"
+      ],
+      "en": [
+        "Locate the stone gateway from the footpath before deciding which way to walk.",
+        "Move along the same pavement for an angled view of the arch and parapet.",
+        "Choose Kotla for a longer visit or Asaf Ali Road for the other gates."
+      ]
+    },
+    "visitTip": {
+      "en": "Agree on a pickup beside a named metro exit. The driver cannot stop wherever the monument pin appears on the map.",
+      "hi": "मेट्रो के तय निकास के पास मिलने की जगह बनाएँ। नक्शे पर स्मारक के बिंदु पर गाड़ी रोकना हमेशा संभव नहीं है।"
+    },
+    "photoTip": {
+      "en": "Let branches frame the upper corners while keeping the pointed arch clear.",
+      "hi": "ऊपरी कोनों में शाखाएँ रखें और मेहराब की नोक खुली रखें।"
+    },
+    "photoExtra": {
+      "en": "Use zoom from the pavement to isolate the battlements. Leave the traffic island out of your route.",
+      "hi": "फुटपाथ से ज़ूम करके कंगूरे लें। सड़क के बीच बने हिस्से पर न जाएँ।"
+    },
+    "visitorQuestion": {
+      "question": {
+        "en": "Is this the Delhi Gate of the Red Fort?",
+        "hi": "क्या यह लाल किले का दिल्ली गेट है?"
+      },
+      "answer": {
+        "en": "This is the city gateway in Daryaganj. For the fort use its separate visitor entrance near Lal Quila metro.",
+        "hi": "यह दरियागंज में शहर का द्वार है। किले के लिए लाल किला मेट्रो के पास उसका अलग प्रवेश लें।"
+      }
+    }
+  },
+  {
+    "slug": "ajmeri-gate",
+    "group": "old",
+    "duration": "15–30",
+    "image": "/assets/nearby/ajmeri-gate.webp",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:View_of_Ajmeri_gate.JPG",
+    "source": "https://srdc.delhi.gov.in/en/srdc/heritage-buildings-under-asi",
+    "reference": "https://srdc.delhi.gov.in/en/srdc/heritage-buildings-under-asi",
+    "stewardshipSource": "https://srdc.delhi.gov.in/en/srdc/heritage-buildings-under-asi",
+    "hoursSource": null,
+    "entrySource": null,
+    "name": {
+      "en": "Ajmeri Gate",
+      "hi": "अजमेरी गेट"
+    },
+    "displayAddress": {
+      "en": "Bazar Ajmeri Gate, near the New Delhi station district",
+      "hi": "बाज़ार अजमेरी गेट, नई दिल्ली स्टेशन के पास"
+    },
+    "kind": {
+      "en": "Historic city gate and bazaar entrance",
+      "hi": "ऐतिहासिक नगर द्वार और बाज़ार का प्रवेश"
+    },
+    "manager": {
+      "en": "Archaeological Survey of India",
+      "hi": "भारतीय पुरातत्त्व सर्वेक्षण"
+    },
+    "stewardship": {
+      "en": "The heritage register lists the monument under Bazar Ajmeri Gate. The railway station uses the same name for one side of its complex and has separate management.",
+      "hi": "धरोहर सूची में स्मारक बाज़ार अजमेरी गेट के अंतर्गत है। रेलवे स्टेशन की एक ओर का नाम भी यही है लेकिन उसका प्रबंधन अलग है।"
+    },
+    "hours": {
+      "en": "Visit the exterior in daylight. The route stays outside any locked railings.",
+      "hi": "बाहरी हिस्सा दिन में देखें। यह रास्ता बंद रेलिंग के बाहर रहता है।"
+    },
+    "tickets": {
+      "en": "The public street view is free. You can see the gate without entering the railway station.",
+      "hi": "सड़क से दृश्य निःशुल्क है। रेलवे स्टेशन में प्रवेश किए बिना द्वार दिखता है।"
+    },
+    "transit": {
+      "en": "Use New Delhi metro on the Yellow or Airport Express line. Follow the Ajmeri Gate side and navigate to the historic arch at Bazar Ajmeri Gate, beyond the station forecourt.",
+      "hi": "येलो या एयरपोर्ट एक्सप्रेस लाइन से नई दिल्ली उतरें। अजमेरी गेट की ओर निकलकर स्टेशन के सामने के परिसर से आगे बाज़ार अजमेरी गेट की ऐतिहासिक मेहराब तक जाएँ।"
+    },
+    "about": {
+      "en": "A few minutes spent looking at the stonework can change the way you see this station neighbourhood. The old gateway frames a road once associated with travel towards Ajmer, while today’s travellers arrive by rail.",
+      "hi": "कुछ मिनट पत्थर की बनावट देखने पर स्टेशन के इस इलाक़े का पुराना रूप समझ आता है। कभी अजमेर की दिशा में यात्रा इस द्वार से जुड़ी थी। आज यात्री यहाँ रेल से पहुँचते हैं।"
+    },
+    "history": {
+      "en": "The gate marked a way out of Mughal Shahjahanabad towards Rajasthan. The name survived the loss of much of the enclosing wall and became a landmark for the railway approaches nearby.",
+      "hi": "यह द्वार मुग़ल शाहजहानाबाद से राजस्थान की ओर निकलने का रास्ता था। घेरने वाली दीवार का बड़ा हिस्सा मिट गया लेकिन नाम बचा रहा और पास के रेलवे मार्ग की पहचान बन गया।"
+    },
+    "address": "Bazar Ajmeri Gate, near the New Delhi station district",
+    "mapQuery": "Ajmeri Gate, Bazar Ajmeri Gate, near the New Delhi station district",
+    "lookFor": {
+      "en": "Read a station sign and a bazaar sign with the same place name. Then trace Ajmer on a map of India. This small exercise links a local direction used by taxi drivers to a much older route out of Delhi.",
+      "hi": "एक ही नाम वाले स्टेशन और बाज़ार के बोर्ड पढ़ें। फिर भारत के नक्शे पर अजमेर खोजें। इससे टैक्सी चालक की बताई दिशा का संबंध दिल्ली से निकलने वाले पुराने रास्ते से जुड़ता है।"
+    },
+    "route": {
+      "hi": [
+        "स्मारक जाने से पहले स्टेशन की सवारी वाला स्थान अलग सहेजें।",
+        "चौड़ा मुखभाग खोजकर दोनों ओर के धँसे फलक देखने को दस मिनट दें।",
+        "स्टेशन की ओर लौटें या आसफ़ अली रोड से तुर्कमान गेट की ओर बढ़ें।"
+      ],
+      "en": [
+        "Save the station pickup separately before setting out for the monument.",
+        "Find the broad front face and spend ten minutes comparing the two sets of recessed panels.",
+        "Return towards the station or continue along Asaf Ali Road towards Turkman Gate."
+      ]
+    },
+    "visitTip": {
+      "en": "Avoid scheduling the detour during a short train connection. The walk back through the station approach and finding the right platform need their own time.",
+      "hi": "दो रेलों के बीच कम अंतर हो तो यह सैर छोड़ें। स्टेशन लौटने और सही प्लेटफ़ॉर्म खोजने के लिए अलग समय चाहिए।"
+    },
+    "photoTip": {
+      "en": "Use a straight view to show the paired niches beside the arch.",
+      "hi": "मेहराब के साथ दोनों ओर के आले दिखाने के लिए सामने से तस्वीर लें।"
+    },
+    "photoExtra": {
+      "en": "For a detail shot, crop the frame just above passing vehicles and include the full row of battlements.",
+      "hi": "बारीकियाँ लेने के लिए वाहनों के ऊपर से कंगूरों की पूरी कतार चित्र में रखें।"
+    },
+    "visitorQuestion": {
+      "question": {
+        "en": "What should I type into a taxi app?",
+        "hi": "टैक्सी में कौन सा पता डालूँ?"
+      },
+      "answer": {
+        "en": "Select the historic monument at Bazar Ajmeri Gate. For a train, select New Delhi Railway Station and specify the side your group needs.",
+        "hi": "स्मारक के लिए बाज़ार अजमेरी गेट का ऐतिहासिक द्वार चुनें। रेल के लिए नई दिल्ली रेलवे स्टेशन और समूह की तय दिशा चुनें।"
+      }
+    }
+  },
+  {
+    "slug": "turkman-gate",
+    "group": "old",
+    "duration": "20–35",
+    "image": "/assets/nearby/turkman-gate.webp",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Turkman_gate_view.JPG",
+    "source": "https://archaeology.delhi.gov.in/archaeology/turkman-gate",
+    "reference": "https://archaeology.delhi.gov.in/archaeology/turkman-gate",
+    "stewardshipSource": "https://archaeology.delhi.gov.in/archaeology/turkman-gate",
+    "hoursSource": null,
+    "entrySource": null,
+    "name": {
+      "en": "Turkman Gate",
+      "hi": "तुर्कमान गेट"
+    },
+    "displayAddress": {
+      "en": "Asaf Ali Road, near G.B. Pant Hospital",
+      "hi": "आसफ़ अली रोड, जी. बी. पंत अस्पताल के पास"
+    },
+    "kind": {
+      "en": "Mughal gateway and historic neighbourhood",
+      "hi": "मुग़ल नगर द्वार और ऐतिहासिक मुहल्ला"
+    },
+    "manager": {
+      "en": "Delhi Department of Archaeology · site documentation",
+      "hi": "दिल्ली पुरातत्त्व विभाग · स्थल का अभिलेख"
+    },
+    "stewardship": {
+      "en": "Delhi’s Department of Archaeology records the gate’s location and architecture. Follow posted access instructions at the monument and use the public street for the views below.",
+      "hi": "दिल्ली पुरातत्त्व विभाग ने द्वार की स्थिति और स्थापत्य दर्ज किया है। स्मारक पर प्रवेश के निर्देश मानें और नीचे के दृश्य सार्वजनिक सड़क से देखें।"
+    },
+    "hours": {
+      "en": "Choose a daylight visit from Asaf Ali Road. No interior opening is needed for the suggested walk.",
+      "hi": "आसफ़ अली रोड से दिन के समय देखें। सुझाई सैर के लिए भीतर का रास्ता खुलना ज़रूरी नहीं है।"
+    },
+    "tickets": {
+      "en": "No fee for the public roadside view.",
+      "hi": "सार्वजनिक सड़क से देखने का कोई शुल्क नहीं है।"
+    },
+    "transit": {
+      "en": "Take an auto from Delhi Gate or New Delhi metro to Turkman Gate on Asaf Ali Road. G.B. Pant Hospital is the nearby bus stop listed by the archaeology department.",
+      "hi": "दिल्ली गेट या नई दिल्ली मेट्रो से आसफ़ अली रोड के तुर्कमान गेट तक ऑटो लें। पुरातत्त्व विभाग के अनुसार पास का बस पड़ाव जी. बी. पंत अस्पताल है।"
+    },
+    "about": {
+      "en": "The best view comes from slightly off centre. The flanking towers project towards the street, making it possible to see how much deeper the gateway is than the pointed opening suggests.",
+      "hi": "ठीक सामने से थोड़ा हटकर सबसे अच्छा दृश्य मिलता है। दोनों ओर की बुर्जियाँ सड़क की तरफ़ उभरी हैं। यहाँ से नुकीली मेहराब के पीछे की गहराई समझ आती है।"
+    },
+    "history": {
+      "en": "The gateway takes its name from the nearby tomb of the Sufi saint Shah Turkman Bayabani. His shrine predates the Mughal city that grew around it, preserving an older layer of Delhi in a seventeenth-century place name.",
+      "hi": "द्वार का नाम पास में सूफ़ी संत शाह तुर्कमान बयाबानी के मकबरे से आया है। उनकी दरगाह आसपास बसे मुग़ल शहर से पुरानी है। इस तरह सत्रहवीं सदी के नाम में दिल्ली का पुराना इतिहास बचा है।"
+    },
+    "address": "Asaf Ali Road, near G.B. Pant Hospital",
+    "mapQuery": "Turkman Gate, Asaf Ali Road, near G.B. Pant Hospital",
+    "lookFor": {
+      "en": "Try drawing the footprint from above after seeing the gate from two angles. Use the archaeology department’s description to check where the rectangular passage sits between the projecting bastions.",
+      "hi": "दो कोणों से देखने के बाद ऊपर से द्वार का नक्शा बनाएँ। पुरातत्त्व विभाग के विवरण से मिलाएँ कि उभरी बुर्जियों के बीच आयताकार रास्ता कहाँ है।"
+    },
+    "route": {
+      "hi": [
+        "आसफ़ अली रोड की ओर से दोनों बुर्जियाँ साथ देखते हुए शुरू करें।",
+        "फुटपाथ पर चलकर एक किनारे की तुलना मुख्य मेहराब से करें।",
+        "अजमेरी गेट की सवारी के लिए पहचान वाले स्थान पर सैर पूरी करें।"
+      ],
+      "en": [
+        "Start on the Asaf Ali Road side with both towers in view.",
+        "Walk along the pavement to compare a side face with the main arch.",
+        "Finish at a signed pickup point for the onward ride towards Ajmeri Gate."
+      ]
+    },
+    "visitTip": {
+      "en": "The lanes beyond the gate serve a residential neighbourhood. Keep doorways clear and ask before photographing residents or religious activity.",
+      "hi": "द्वार के आगे आवासीय गलियाँ हैं। दरवाज़े खुले रखें और निवासियों या धार्मिक गतिविधि की तस्वीर से पहले पूछें।"
+    },
+    "photoTip": {
+      "en": "Frame one bastion together with the pointed arch to show the projecting stone faces.",
+      "hi": "उभरे पत्थर दिखाने के लिए एक बुर्जी और नुकीली मेहराब साथ लें।"
+    },
+    "photoExtra": {
+      "en": "Wait for a gap in passing vehicles while staying on the footpath. A close view of the top edge also works in heavy traffic.",
+      "hi": "फुटपाथ पर रहकर वाहनों के बीच अंतर आने दें। अधिक यातायात में ऊपरी किनारे को पास से भी ले सकते हैं।"
+    },
+    "visitorQuestion": {
+      "question": {
+        "en": "Is the saint’s tomb inside the gateway?",
+        "hi": "क्या संत का मकबरा द्वार के भीतर है?"
+      },
+      "answer": {
+        "en": "The tomb is a separate religious destination in the neighbourhood. Search for Shah Turkman Bayabani separately if visiting the shrine.",
+        "hi": "मकबरा इसी इलाक़े में अलग धार्मिक स्थल है। दरगाह जाना हो तो शाह तुर्कमान बयाबानी अलग खोजें।"
+      }
+    }
   }
 ]

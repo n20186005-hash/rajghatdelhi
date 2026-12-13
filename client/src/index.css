@@ -36,3 +36,7 @@
 .pass-note a,.choice h3 a:hover{text-decoration:underline}
 .guide-page .hero-visual:has(img[src*="qutub-minar"]) img{object-fit:contain}
 .guide-page h1{overflow-wrap:anywhere}
+.old-city-links{padding:0 0 0 1.6rem;margin:1rem 0 2rem;border-left:2px solid var(--ochre);list-style:decimal inside}
+.old-city-links li::marker{color:var(--ochre);font-weight:700}
+.old-city-links .text-link{display:inline;line-height:1.65}
+#chandni-walk,#city-gates{scroll-margin-top:6rem}
