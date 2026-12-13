@@ -26,3 +26,13 @@
 .guide-page details{padding:14px 0;border-bottom:1px solid var(--line)}
 .guide-page summary{cursor:pointer;font-weight:700}
 .guide-page details p .text-link{margin:0 12px 6px 0}
+.guide-page .nearby-section>div:last-child{min-width:0;line-height:1.75}
+.guide-page .nearby-section p{font-size:16px;line-height:1.8}
+.choice{padding:0 0 36px;margin-bottom:36px;border-bottom:1px solid var(--line)}
+.choice h3{font:600 clamp(22px,3vw,32px)/1.35 Georgia,serif;margin:0 0 18px}
+.choice img{display:block;width:100%;max-height:480px;object-fit:cover}
+.choice:nth-child(10) img{object-fit:contain;background:#eae6da}
+.pass-note{border-left:3px solid var(--ochre);padding:16px 20px;background:#ebe7db;color:var(--ink)}
+.pass-note a,.choice h3 a:hover{text-decoration:underline}
+.guide-page .hero-visual:has(img[src*="qutub-minar"]) img{object-fit:contain}
+.guide-page h1{overflow-wrap:anywhere}

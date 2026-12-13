@@ -1,0 +1,182 @@
+{
+  "national-gandhi-museum": {
+    "next": "gandhi-smriti",
+    "en": "After the museum, take a car to Tees January Marg if you want to follow Gandhi’s last day. With only an hour left, stay here and read the letters alongside the photographs.",
+    "hi": "गांधी के अंतिम दिन की घटनाएँ समझने के लिए संग्रहालय से तीस जनवरी मार्ग तक गाड़ी लें। सिर्फ़ एक घंटा बचा हो तो यहीं तस्वीरों के साथ पत्र पढ़ें।"
+  },
+  "gandhi-smriti": {
+    "next": "national-gandhi-museum",
+    "en": "Follow the final footsteps outdoors before returning to the rooms. For a longer chronology, set aside another hour across town at the museum opposite Raj Ghat.",
+    "hi": "कमरों में लौटने से पहले बाहर अंतिम पदचिह्नों का रास्ता देखें। पूरे जीवनक्रम के लिए राजघाट के सामने के संग्रहालय में अलग से एक घंटा रखें।"
+  },
+  "red-fort": {
+    "next": "chandni-chowk",
+    "en": "Leave the fort by the visitor exit and find the east end of Chandni Chowk. Start the market walk here to avoid doubling back from the spice district with shopping bags.",
+    "hi": "किले के पर्यटक निकास से चाँदनी चौक के पूर्वी सिरे पर आएँ। बाज़ार यहीं से शुरू करने पर मसालों की ख़रीदारी के बाद सामान लेकर वापस नहीं चलना पड़ेगा।"
+  },
+  "jama-masjid": {
+    "next": "red-fort",
+    "en": "Look back from the eastern steps towards the fort. If prayers interrupt sightseeing, use the interval for the fort approach and return outside worship time.",
+    "hi": "पूर्वी सीढ़ियों से किले की ओर देखें। नमाज़ के समय दर्शन रुकें तो किले की तरफ़ सैर करें और इबादत के बाद लौटें।"
+  },
+  "feroz-shah-kotla": {
+    "next": "khooni-darwaza",
+    "en": "Find the raised pillar from the lawns before moving closer. On Bahadur Shah Zafar Marg, the old gateway makes a short exterior stop on the way back towards Delhi Gate.",
+    "hi": "लॉन से ऊँचे स्तंभ को पहचानकर पास जाएँ। दिल्ली गेट की ओर लौटते समय बहादुर शाह ज़फ़र मार्ग पर पुराने दरवाज़े को बाहर से देखें।"
+  },
+  "shankar-dolls-museum": {
+    "next": "national-science-centre",
+    "en": "Ask children to pick two costumes with different headwear and remember the regions. For a hands-on second stop, travel to the science centre after lunch.",
+    "hi": "बच्चों से अलग सिरपोश वाली दो पोशाकें चुनवाएँ और उनके क्षेत्र याद रखने को कहें। दोपहर के भोजन के बाद प्रयोगों के लिए विज्ञान केंद्र जाएँ।"
+  },
+  "khooni-darwaza": {
+    "next": "feroz-shah-kotla",
+    "en": "Treat the gateway as a brief street view from the pavement. For a longer look at Delhi’s fortifications, continue to the enclosed ruins of Kotla instead of waiting beside traffic.",
+    "hi": "फुटपाथ से दरवाज़े को कुछ मिनट देखें। सड़क पर रुकने के बजाय किलेबंदी को विस्तार से देखने के लिए कोटला के परिसर जाएँ।"
+  },
+  "chandni-chowk": {
+    "next": "fatehpuri-masjid",
+    "en": "Use Fatehpuri’s domes as the western finish line. If you stop for a meal in the side lanes, return to the main street before looking for the mosque.",
+    "hi": "पश्चिमी छोर पर फ़तेहपुरी के गुम्बदों को निशानी बनाएँ। गलियों में खाने के बाद मस्जिद खोजने के लिए मुख्य सड़क पर लौटें।"
+  },
+  "gurudwara-sis-ganj": {
+    "next": "gali-paranthe-wali",
+    "en": "Leave time to collect footwear and rejoin the main road. Save the paratha lane for after the visit so you can enter the prayer space without carrying hot food.",
+    "hi": "जूते लेने और मुख्य मार्ग पर लौटने का समय रखें। गरम खाना लेकर प्रार्थना स्थल में जाने से बचने के लिए पराँठे वाली गली बाद में जाएँ।"
+  },
+  "gali-paranthe-wali": {
+    "next": "khari-baoli",
+    "en": "Share one filled paratha before ordering another. If spices are on your shopping list, head west past Fatehpuri so you carry purchases only on the return trip.",
+    "hi": "दूसरा पराँठा मँगाने से पहले एक बाँटकर चखें। मसाले ख़रीदने हों तो पश्चिम में फ़तेहपुरी से आगे जाएँ ताकि सामान सिर्फ़ वापसी पर उठाना पड़े।"
+  },
+  "khari-baoli": {
+    "next": "fatehpuri-masjid",
+    "en": "Start at the Fatehpuri end and compare whole spices before choosing ground blends. Ask for sealed packets before taking the metro back.",
+    "hi": "फ़तेहपुरी वाले सिरे से शुरू करें। पिसे मिश्रण लेने से पहले साबुत मसालों को देखें और मेट्रो में लौटने से पहले पैकेट बंद करवा लें।"
+  },
+  "fatehpuri-masjid": {
+    "next": "khari-baoli",
+    "en": "Stand at the edge of the courtyard to see how the arcades frame the prayer hall. Outside, the turn towards Khari Baoli brings you straight into the wholesale trade.",
+    "hi": "आँगन के किनारे से देखें कि बरामदे नमाज़ कक्ष को कैसे घेरते हैं। बाहर खारी बावली की ओर मुड़ते ही थोक बाज़ार मिलता है।"
+  },
+  "haveli-mirza-ghalib": {
+    "next": "chandni-chowk",
+    "en": "Save the Gali Qasim Jan pin before leaving the main market. After the small rooms and courtyard, retrace the same lane to meet your group on Chandni Chowk.",
+    "hi": "मुख्य बाज़ार छोड़ने से पहले गली क़ासिम जान का पता सहेजें। छोटे कमरे और आँगन देखकर उसी गली से चाँदनी चौक पर अपने समूह से मिलें।"
+  },
+  "kashmiri-gate": {
+    "next": "st-james-church",
+    "en": "Use the historic gate as the meeting point and specify the monument when sharing your location. Continue towards the church for a second look at the neighbourhood of 1857.",
+    "hi": "मिलने के लिए ऐतिहासिक दरवाज़े का पता भेजें। 1857 के इस इलाके का दूसरा पहलू देखने के लिए चर्च की ओर बढ़ें।"
+  },
+  "st-james-church": {
+    "next": "kashmiri-gate",
+    "en": "View the cross and dome from the approach. If a service is underway, leave the interior for later and walk to the surviving city gate.",
+    "hi": "पहुँच मार्ग से क्रॉस और गुम्बद देखें। उपासना चल रही हो तो भीतर बाद में जाएँ और पुराने शहर के बचे हुए दरवाज़े तक चलें।"
+  },
+  "purana-qila": {
+    "next": "national-zoological-park",
+    "en": "Choose between a long rampart walk and a full zoo visit before buying both tickets. With children, leave the fort while everyone still has energy for the animal trails.",
+    "hi": "दोनों टिकट लेने से पहले तय करें कि किले की लंबी सैर करनी है या पूरा चिड़ियाघर देखना है। बच्चों के साथ किले से तब निकलें जब आगे चलने की ऊर्जा बची हो।"
+  },
+  "national-zoological-park": {
+    "next": "purana-qila",
+    "en": "Mark the return route on the zoo plan before following the first animal trail. Add the neighbouring fort only if the family can manage another exposed walk.",
+    "hi": "पहले बाड़े की ओर जाने से पहले नक्शे पर वापसी का रास्ता देखें। धूप में एक और सैर कर सकें तभी पास का किला जोड़ें।"
+  },
+  "national-crafts-museum": {
+    "next": "national-science-centre",
+    "en": "Compare the scale of a doorway in the village display with the smaller carved objects indoors. Switch to the science centre if the group prefers experiments to a second gallery.",
+    "hi": "ग्राम प्रदर्शनी के दरवाज़े की नक्काशी और अंदर की छोटी वस्तुओं का आकार मिलाकर देखें। दूसरी दीर्घा से ज़्यादा प्रयोग पसंद हों तो विज्ञान केंद्र जाएँ।"
+  },
+  "national-science-centre": {
+    "next": "national-crafts-museum",
+    "en": "Pick a demonstration time before exploring exhibits. A gap after the show works well for the outdoor village displays at the crafts museum.",
+    "hi": "प्रदर्शनियाँ देखने से पहले प्रयोग का समय चुनें। कार्यक्रम के बाद का खाली समय शिल्प संग्रहालय के ग्रामीण परिसर के लिए रखें।"
+  },
+  "humayuns-tomb": {
+    "next": "sunder-nursery",
+    "en": "Stop at the central intersection of the water channels to see the symmetry. Across at Sunder Nursery, follow a garden path off the main axis for a quieter finish.",
+    "hi": "जल नहरों के बीच चौराहे से सममिति देखें। सुंदर नर्सरी में शांत सैर के लिए मुख्य धुरी छोड़कर बगीचे की पगडंडी लें।"
+  },
+  "sunder-nursery": {
+    "next": "humayuns-tomb",
+    "en": "If you want both gardens in one morning, visit the tomb first. Save the nursery for a slower walk with a pause near the water before heading back.",
+    "hi": "एक सुबह में दोनों बाग़ देखने हों तो पहले मकबरा जाएँ। लौटने से पहले पानी के पास विश्राम और धीमी सैर के लिए नर्सरी बचाएँ।"
+  },
+  "nizamuddin-dargah": {
+    "next": "humayuns-tomb",
+    "en": "Arrange a meeting point outside the narrow lanes. Allow time to reclaim shoes before travelling to the garden tomb on the other side of the main road.",
+    "hi": "तंग गलियों के बाहर मिलने की जगह तय करें। मुख्य सड़क के पार बाग़ वाले मकबरे पर जाने से पहले जूते वापस लेने का समय रखें।"
+  },
+  "india-gate": {
+    "next": "national-war-memorial",
+    "en": "Look along Kartavya Path for the broad view, then approach the separate memorial entrance. Check its closing hour before waiting for the arch to light up.",
+    "hi": "कर्तव्य पथ से चौड़ा दृश्य देखकर अलग स्मारक प्रवेश की ओर बढ़ें। रोशनी का इंतज़ार करने से पहले स्मारक के बंद होने का समय देखें।"
+  },
+  "national-war-memorial": {
+    "next": "india-gate",
+    "en": "Read one engraved name before stepping back to see the rings as a whole. Save the wider India Gate photograph for after leaving the commemorative space.",
+    "hi": "पीछे हटकर पूरे वलय देखने से पहले एक उत्कीर्ण नाम पढ़ें। इंडिया गेट की विस्तृत तस्वीर स्मारक से बाहर आने के बाद लें।"
+  },
+  "agrasen-ki-baoli": {
+    "next": "connaught-place",
+    "en": "Count the repeating arches from the upper landing. If the climb back looks tiring, keep to the top and continue to the shaded colonnades of Connaught Place.",
+    "hi": "ऊपर से मेहराबों की कतार गिनें। वापसी की चढ़ाई कठिन लगे तो ऊपर ही रहें और कनॉट प्लेस के छायादार बरामदों में जाएँ।"
+  },
+  "jantar-mantar": {
+    "next": "agrasen-ki-baoli",
+    "en": "Use the shadow edges to trace a measuring scale. In flat light, the repeating geometry of the nearby stepwell makes a better second subject than waiting for direct sun.",
+    "hi": "छाया के किनारे से पैमाना समझें। धूप न हो तो इंतज़ार करने के बजाय पास की बावली की ज्यामिति देखें।"
+  },
+  "connaught-place": {
+    "next": "jantar-mantar",
+    "en": "Record the block letter as well as the shop name before splitting up. Regroup on the Parliament Street side for the walk to the observatory.",
+    "hi": "अलग होने से पहले दुकान के नाम के साथ ब्लॉक का अक्षर लिख लें। वेधशाला जाने के लिए संसद मार्ग की तरफ़ मिलें।"
+  },
+  "gurudwara-bangla-sahib": {
+    "next": "connaught-place",
+    "en": "Make a circuit beside the sarovar after visiting the hall. Retrieve your footwear before calling an auto and agree on a Connaught Place block for drop-off.",
+    "hi": "दरबार के बाद सरोवर किनारे परिक्रमा करें। ऑटो बुलाने से पहले जूते लें और कनॉट प्लेस में उतरने का ब्लॉक तय करें।"
+  },
+  "national-gallery-modern-art": {
+    "next": "india-gate",
+    "en": "Choose one artist to follow across rooms and note the changing use of colour. Finish outdoors at India Gate while there is still enough light to read the inscriptions.",
+    "hi": "एक कलाकार की अलग कक्षों में रखी कृतियों में रंगों का बदलाव देखें। शिलालेख पढ़ने लायक उजाला रहते इंडिया गेट पहुँचें।"
+  },
+  "lodhi-garden": {
+    "next": "safdarjungs-tomb",
+    "en": "Compare the square mass of Bara Gumbad with the octagonal tombs before leaving. Move on to Safdarjung for a formal garden laid out around a single centrepiece.",
+    "hi": "बड़ा गुम्बद की चौकोर बनावट अष्टकोणीय मकबरों से मिलाएँ। फिर सफ़दरजंग जाएँ जहाँ पूरा बाग़ एक केंद्रीय इमारत के आसपास बना है।"
+  },
+  "safdarjungs-tomb": {
+    "next": "lodhi-garden",
+    "en": "Pause under the entrance arch to align the water channel with the dome. After the axial path, choose the winding routes between the older tombs at Lodhi Garden.",
+    "hi": "प्रवेश की मेहराब से नहर और गुम्बद को एक सीध में देखें। फिर लोदी गार्डन में पुराने मकबरों के बीच घुमावदार रास्ते चुनें।"
+  },
+  "akshardham": {
+    "next": "lotus-temple",
+    "en": "Allow for collecting belongings before returning to the metro. For a shorter, quieter place of worship on another day, choose the single hall at Kalkaji.",
+    "hi": "मेट्रो लौटने से पहले सामान वापस लेने का समय रखें। किसी दूसरे दिन छोटी और शांत यात्रा के लिए कालकाजी का एकल प्रार्थना कक्ष चुनें।"
+  },
+  "qutub-minar": {
+    "next": "mehrauli-archaeological-park",
+    "en": "Walk the formal mosque court first. In the park, look back towards the tower from Dilkusha to see how far the landmark carries beyond the walls.",
+    "hi": "पहले मस्जिद का आँगन देखें। फिर उद्यान में दिलकुशा से पीछे मुड़कर देखें कि दीवारों से कितनी दूर तक मीनार दिखती है।"
+  },
+  "mehrauli-archaeological-park": {
+    "next": "qutub-minar",
+    "en": "For a shorter outing, pair the mosque approach with the tower across the park boundary. Save the longer stepwell detour for a cooler morning.",
+    "hi": "कम समय में मस्जिद के रास्ते के साथ उद्यान की सीमा पार मीनार देखें। बावली का लंबा चक्कर ठंडी सुबह के लिए रखें।"
+  },
+  "hauz-khas-fort": {
+    "next": "lotus-temple",
+    "en": "For a second stop, use the Magenta Line from IIT Delhi to Kalkaji Mandir. Visit the temple first if a late lunch would cut into its opening hours.",
+    "hi": "दूसरे पड़ाव के लिए आईआईटी दिल्ली से मैजेंटा लाइन पर कालकाजी मंदिर जाएँ। देर से भोजन करना हो तो मंदिर पहले देखें।"
+  },
+  "lotus-temple": {
+    "next": "hauz-khas-fort",
+    "en": "After the quiet hall, take the Magenta Line towards IIT Delhi. Reach the village in time to see the old reservoir before sunset.",
+    "hi": "शांत सभागार से निकलकर मैजेंटा लाइन से आईआईटी दिल्ली जाएँ। सूर्यास्त से पहले पुराना जलाशय देखने के लिए गाँव पहुँचें।"
+  }
+}

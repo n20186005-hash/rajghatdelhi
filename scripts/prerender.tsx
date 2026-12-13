@@ -31,9 +31,10 @@ const pages = [
     title: lang === "hi" ? "राजघाट के आसपास घूमने की जगहें | दिल्ली गाइड" : "Places to visit around Raj Ghat | Delhi Field Guide",
     description: lang === "hi" ? "राजघाट के आसपास पुरानी दिल्ली, निज़ामुद्दीन और नई दिल्ली के दर्शनीय स्थलों के लिए यात्रा मार्ग, तस्वीरें और मानचित्र।" : "Plan visits to museums, markets, monuments and gardens around Raj Ghat with photos, maps and travel tips for each stop.",
     image: attractions[0].image, imageAlt: attractions[0].name[lang],
-    schema: { "@type": "ItemList", itemListElement: attractions.map((item, index) => ({
+    schema: { "@type": "Article", inLanguage: lang, headline: lang === "hi" ? "राजघाट के आसपास घूमने की जगहें" : "Places to visit around Raj Ghat",
+      mainEntity: { "@type": "ItemList", itemListElement: attractions.map((item, index) => ({
       "@type": "ListItem", position: index + 1, name: item.name[lang], url: base + nearbyPath(lang, item.slug),
-    })) },
+    })) } },
   })),
   ...attractions.flatMap(place => languages.map(lang => ({
     lang, route: nearbyPath(lang, place.slug), urls: { hi: nearbyPath("hi", place.slug), en: nearbyPath("en", place.slug) },
@@ -60,7 +61,15 @@ for (const page of pages) {
   const schema = "schema" in page ? `<script type="application/ld+json">${JSON.stringify({
     "@context": "https://schema.org", ...page.schema, description, url: canonical, image: base + page.image,
   }).replaceAll("<", "\\u003c")}</script>` : "";
-  const metadata = [
+  const breadcrumb = route.includes("/nearby/") ? `<script type="application/ld+json">${JSON.stringify({
+    "@context": "https://schema.org", "@type": "BreadcrumbList",
+    itemListElement: [
+      {name:lang==="hi"?"राजघाट":"Raj Ghat",item:base+homeUrls[lang]},
+      {name:lang==="hi"?"आसपास के दर्शनीय स्थल":"Nearby attractions",item:base+directoryUrls[lang]},
+      ...(route===directoryUrls[lang]?[]:[{name:page.imageAlt,item:canonical}])
+    ].map((entry,index)=>({"@type":"ListItem",position:index+1,...entry}))
+  })}</script>` : "";
+  const metadata = [breadcrumb,
     `<meta name="description" content="${escape(description)}"/>`,
     `<link rel="canonical" href="${canonical}"/>`, alternates,
     '<meta property="og:type" content="website"/>',

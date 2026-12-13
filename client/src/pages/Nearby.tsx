@@ -1,3 +1,4 @@
+import walks from "./walks.json";
 import { useState, type ReactNode } from "react";
 import { ArrowUpRight, Menu, X } from "lucide-react";
 import { copy, Logo } from "./Home";
@@ -12,193 +13,902 @@ export const nearbyPath = (lang: Language, slug?: string) =>
 
 const labels = {
   en: {
-    directory: "Places to visit around Raj Ghat", directoryIntro: "Pair the memorial with Gandhi’s museums, the lanes of Old Delhi or a separate outing to New Delhi’s gardens and monuments.",
-    home: "Raj Ghat", nearby: "Nearby attractions", map: "Open Google Maps", details: "Visitor information", manager: "Site management", aboutTitle: (name: string) => `About ${name}`, highlights: "What to look for", managementSource: "Management source", location: "Location and map",
-    address: "Address", type: "Type of attraction", duration: "Suggested time", minutes: "minutes", explore: "Explore the site", visitTips: "Plan your visit", culture: "History, architecture and things to do", etiquette: "On-site advice", timingQuestion: "How much time should I set aside?", entryQuestion: "How does entry work?", hours: "Opening hours", tickets: "Tickets and entry", travel: "Getting there",
-    route: "Suggested route", photo: "Photography", photoSource: "Photo source", sources: "Visitor information source",
-    reviews: "Visitor reviews", reviewLink: "Read recent Google Maps reviews", stay: "Where to stay",
-    faq: "Frequently asked questions", related: "Continue exploring", field: "Delhi field guide",
-    travelIntro: "Use the destination on the map for the final approach from your station or drop-off point.",
-    officialHours: "See current opening arrangements", officialTickets: "See current entry arrangements",
-    reviewTip: "Use recent reviews to check visitor reports on queues, the entrance and access.",
-    mapQuestion: "Which destination should I enter in Maps?", accessQuestion: "What should I check before leaving?",
-    routeQuestion: "Where should I start my visit?", photoQuestion: "Where can I take a photograph?",
-    nextQuestion: "What else can I visit in the area?", transitGuide: "Delhi Tourism metro guide",
+    directory: "Places to visit around Raj Ghat",
+    directoryIntro:
+      "Pair the memorial with Gandhi’s museums, the lanes of Old Delhi or a separate outing to New Delhi’s gardens and monuments.",
+    home: "Raj Ghat",
+    nearby: "Nearby attractions",
+    map: "Open Google Maps",
+    details: "Visitor information",
+    manager: "Site management",
+    aboutTitle: (name: string) => `About ${name}`,
+    highlights: "What to look for",
+    managementSource: "Management source",
+    location: "Location and map",
+    address: "Address",
+    type: "Type of attraction",
+    duration: "Suggested time",
+    minutes: "minutes",
+    explore: "Explore the site",
+    visitTips: "Plan your visit",
+    culture: "History, architecture and things to do",
+    etiquette: "On-site advice",
+    timingQuestion: "How much time should I set aside?",
+    entryQuestion: "How does entry work?",
+    hours: "Opening hours",
+    tickets: "Tickets and entry",
+    travel: "Getting there",
+    route: "Suggested route",
+    photo: "Photography",
+    photoSource: "Photo source",
+    sources: "Visitor information source",
+    reviews: "Visitor reviews",
+    reviewLink: "Read recent Google Maps reviews",
+    stay: "Where to stay",
+    faq: "Frequently asked questions",
+    related: "Continue exploring",
+    field: "Delhi field guide",
+    travelIntro:
+      "Use the destination on the map for the final approach from your station or drop-off point.",
+    officialHours: "See current opening arrangements",
+    officialTickets: "See current entry arrangements",
+    reviewTip:
+      "Use recent reviews to check visitor reports on queues, the entrance and access.",
+    mapQuestion: "Which destination should I enter in Maps?",
+    accessQuestion: "What should I check before leaving?",
+    routeQuestion: "Where should I start my visit?",
+    photoQuestion: "Where can I take a photograph?",
+    nextQuestion: "What else can I visit in the area?",
+    transitGuide: "Delhi Tourism metro guide",
   },
   hi: {
-    directory: "राजघाट के आसपास घूमने की जगहें", directoryIntro: "राजघाट के साथ गांधी के संग्रहालय और पुरानी दिल्ली की गलियाँ देखें या नई दिल्ली के उद्यानों और स्मारकों के लिए अलग समय रखें।",
-    home: "राजघाट", nearby: "आसपास के दर्शनीय स्थल", map: "गूगल मैप्स खोलें", details: "आगंतुक जानकारी", manager: "स्थल प्रबंधन", aboutTitle: (name: string) => `${name} के बारे में`, highlights: "क्या देखें", managementSource: "प्रबंधन का स्रोत", location: "स्थान और मानचित्र",
-    address: "पता", type: "स्थल का प्रकार", duration: "सुझाई गई अवधि", minutes: "मिनट", explore: "स्थल का परिचय", visitTips: "यात्रा की तैयारी", culture: "इतिहास, स्थापत्य और अनुभव", etiquette: "स्थल पर ध्यान रखने की बातें", timingQuestion: "यात्रा के लिए कितना समय रखें?", entryQuestion: "प्रवेश की व्यवस्था क्या है?", hours: "खुलने का समय", tickets: "टिकट और प्रवेश", travel: "कैसे पहुँचें",
-    route: "सुझाया गया मार्ग", photo: "फ़ोटोग्राफ़ी", photoSource: "तस्वीर का स्रोत", sources: "आगंतुक जानकारी का स्रोत",
-    reviews: "आगंतुक समीक्षाएँ", reviewLink: "गूगल मैप्स पर हाल की समीक्षाएँ पढ़ें", stay: "कहाँ ठहरें",
-    faq: "अक्सर पूछे जाने वाले सवाल", related: "आसपास और देखें", field: "दिल्ली यात्रा गाइड",
-    travelIntro: "स्टेशन या वाहन से उतरने की जगह से अंतिम पैदल रास्ते के लिए मानचित्र में दिए गए स्थल का उपयोग करें।",
-    officialHours: "वर्तमान खुलने की व्यवस्था देखें", officialTickets: "वर्तमान प्रवेश व्यवस्था देखें",
-    reviewTip: "कतार, प्रवेश द्वार और पहुँच की जानकारी के लिए आगंतुकों की हाल की समीक्षाएँ पढ़ें।",
-    mapQuestion: "मानचित्र में कौन-सा स्थल चुनें?", accessQuestion: "निकलने से पहले क्या देखें?",
-    routeQuestion: "यात्रा कहाँ से शुरू करें?", photoQuestion: "तस्वीर कहाँ से लें?",
-    nextQuestion: "इसी इलाके में और क्या देखें?", transitGuide: "दिल्ली पर्यटन मेट्रो गाइड",
+    directory: "राजघाट के आसपास घूमने की जगहें",
+    directoryIntro:
+      "राजघाट के साथ गांधी के संग्रहालय और पुरानी दिल्ली की गलियाँ देखें या नई दिल्ली के उद्यानों और स्मारकों के लिए अलग समय रखें।",
+    home: "राजघाट",
+    nearby: "आसपास के दर्शनीय स्थल",
+    map: "गूगल मैप्स खोलें",
+    details: "आगंतुक जानकारी",
+    manager: "स्थल प्रबंधन",
+    aboutTitle: (name: string) => `${name} के बारे में`,
+    highlights: "क्या देखें",
+    managementSource: "प्रबंधन का स्रोत",
+    location: "स्थान और मानचित्र",
+    address: "पता",
+    type: "स्थल का प्रकार",
+    duration: "सुझाई गई अवधि",
+    minutes: "मिनट",
+    explore: "स्थल का परिचय",
+    visitTips: "यात्रा की तैयारी",
+    culture: "इतिहास, स्थापत्य और अनुभव",
+    etiquette: "स्थल पर ध्यान रखने की बातें",
+    timingQuestion: "यात्रा के लिए कितना समय रखें?",
+    entryQuestion: "प्रवेश की व्यवस्था क्या है?",
+    hours: "खुलने का समय",
+    tickets: "टिकट और प्रवेश",
+    travel: "कैसे पहुँचें",
+    route: "सुझाया गया मार्ग",
+    photo: "फ़ोटोग्राफ़ी",
+    photoSource: "तस्वीर का स्रोत",
+    sources: "आगंतुक जानकारी का स्रोत",
+    reviews: "आगंतुक समीक्षाएँ",
+    reviewLink: "गूगल मैप्स पर हाल की समीक्षाएँ पढ़ें",
+    stay: "कहाँ ठहरें",
+    faq: "अक्सर पूछे जाने वाले सवाल",
+    related: "आसपास और देखें",
+    field: "दिल्ली यात्रा गाइड",
+    travelIntro:
+      "स्टेशन या वाहन से उतरने की जगह से अंतिम पैदल रास्ते के लिए मानचित्र में दिए गए स्थल का उपयोग करें।",
+    officialHours: "वर्तमान खुलने की व्यवस्था देखें",
+    officialTickets: "वर्तमान प्रवेश व्यवस्था देखें",
+    reviewTip:
+      "कतार, प्रवेश द्वार और पहुँच की जानकारी के लिए आगंतुकों की हाल की समीक्षाएँ पढ़ें।",
+    mapQuestion: "मानचित्र में कौन-सा स्थल चुनें?",
+    accessQuestion: "निकलने से पहले क्या देखें?",
+    routeQuestion: "यात्रा कहाँ से शुरू करें?",
+    photoQuestion: "तस्वीर कहाँ से लें?",
+    nextQuestion: "इसी इलाके में और क्या देखें?",
+    transitGuide: "दिल्ली पर्यटन मेट्रो गाइड",
   },
 };
 
-const groups: Record<string, { name: LocalText; stay: LocalText; advice: LocalText }> = {
+const groups: Record<
+  string,
+  { name: LocalText; stay: LocalText; advice: LocalText }
+> = {
   memorial: {
-    name: { en: "Gandhi and the Raj Ghat area", hi: "गांधी और राजघाट का इलाका" },
-    stay: { en: "Choose central Delhi near Mandi House for a base between Raj Ghat and New Delhi’s museums.", hi: "राजघाट और नई दिल्ली के संग्रहालयों के बीच ठहरने के लिए मंडी हाउस के पास मध्य दिल्ली चुनें।" },
-    advice: { en: "For museum and memorial days, plan each entry separately and use marked crossings on the main roads.", hi: "संग्रहालय और स्मारक की यात्रा में हर प्रवेश की अलग योजना बनाएँ और मुख्य सड़कों पर चिह्नित पारपथ लें।" },
+    name: {
+      en: "Gandhi and the Raj Ghat area",
+      hi: "गांधी और राजघाट का इलाका",
+    },
+    stay: {
+      en: "Choose central Delhi near Mandi House for a base between Raj Ghat and New Delhi’s museums.",
+      hi: "राजघाट और नई दिल्ली के संग्रहालयों के बीच ठहरने के लिए मंडी हाउस के पास मध्य दिल्ली चुनें।",
+    },
+    advice: {
+      en: "For museum and memorial days, plan each entry separately and use marked crossings on the main roads.",
+      hi: "संग्रहालय और स्मारक की यात्रा में हर प्रवेश की अलग योजना बनाएँ और मुख्य सड़कों पर चिह्नित पारपथ लें।",
+    },
   },
   old: {
-    name: { en: "Old Delhi lanes and landmarks", hi: "पुरानी दिल्ली की गलियाँ और स्थल" },
-    stay: { en: "Stay near Chandni Chowk to start on foot, or near a Yellow Line station if vehicle access matters.", hi: "पैदल शुरुआत के लिए चांदनी चौक के पास ठहरें। वाहन से आने-जाने के लिए येलो लाइन के किसी स्टेशन के पास ठहरें।" },
-    advice: { en: "Keep the last leg on foot. Carry a small bag and leave room for residents, shoppers and handcarts.", hi: "आख़िरी हिस्सा पैदल तय करें। छोटा थैला रखें और निवासियों, खरीदारों तथा हाथगाड़ियों को रास्ता दें।" },
+    name: {
+      en: "Old Delhi lanes and landmarks",
+      hi: "पुरानी दिल्ली की गलियाँ और स्थल",
+    },
+    stay: {
+      en: "Stay near Chandni Chowk to start on foot, or near a Yellow Line station if vehicle access matters.",
+      hi: "पैदल शुरुआत के लिए चांदनी चौक के पास ठहरें। वाहन से आने-जाने के लिए येलो लाइन के किसी स्टेशन के पास ठहरें।",
+    },
+    advice: {
+      en: "Keep the last leg on foot. Carry a small bag and leave room for residents, shoppers and handcarts.",
+      hi: "आख़िरी हिस्सा पैदल तय करें। छोटा थैला रखें और निवासियों, खरीदारों तथा हाथगाड़ियों को रास्ता दें।",
+    },
   },
   east: {
-    name: { en: "Mathura Road, Nizamuddin and East Delhi", hi: "मथुरा रोड, निज़ामुद्दीन और पूर्वी दिल्ली" },
-    stay: { en: "Nizamuddin and Jangpura suit a trip with several stops along Mathura Road. Use the Blue Line for the Akshardham leg.", hi: "मथुरा रोड के कई पड़ावों के लिए निज़ामुद्दीन और जंगपुरा में ठहरें। अक्षरधाम जाने के लिए ब्लू लाइन लें।" },
-    advice: { en: "Allow time between entrances on this route. Carry water for outdoor sites and check each venue’s bag policy.", hi: "इस मार्ग पर अलग-अलग प्रवेश द्वारों के बीच आने-जाने का समय रखें। खुले स्थलों के लिए पानी लें और हर स्थल के थैले संबंधी नियम देखें।" },
+    name: {
+      en: "Mathura Road, Nizamuddin and East Delhi",
+      hi: "मथुरा रोड, निज़ामुद्दीन और पूर्वी दिल्ली",
+    },
+    stay: {
+      en: "Nizamuddin and Jangpura suit a trip with several stops along Mathura Road. Use the Blue Line for the Akshardham leg.",
+      hi: "मथुरा रोड के कई पड़ावों के लिए निज़ामुद्दीन और जंगपुरा में ठहरें। अक्षरधाम जाने के लिए ब्लू लाइन लें।",
+    },
+    advice: {
+      en: "Allow time between entrances on this route. Carry water for outdoor sites and check each venue’s bag policy.",
+      hi: "इस मार्ग पर अलग-अलग प्रवेश द्वारों के बीच आने-जाने का समय रखें। खुले स्थलों के लिए पानी लें और हर स्थल के थैले संबंधी नियम देखें।",
+    },
   },
   central: {
-    name: { en: "New Delhi civic and cultural landmarks", hi: "नई दिल्ली के नागरिक और सांस्कृतिक स्थल" },
-    stay: { en: "Rajiv Chowk and Janpath make practical bases for the central circuit and onward metro trips.", hi: "मध्य दिल्ली के भ्रमण और आगे मेट्रो से जाने के लिए राजीव चौक या जनपथ के पास ठहरें।" },
-    advice: { en: "Build time for the final walk. Wide avenues and traffic crossings can make short map distances feel longer.", hi: "आख़िरी पैदल हिस्से के लिए समय रखें। चौड़ी सड़कों और पारपथों से मानचित्र की छोटी दूरी भी लंबी लग सकती है।" },
+    name: {
+      en: "New Delhi civic and cultural landmarks",
+      hi: "नई दिल्ली के नागरिक और सांस्कृतिक स्थल",
+    },
+    stay: {
+      en: "Rajiv Chowk and Janpath make practical bases for the central circuit and onward metro trips.",
+      hi: "मध्य दिल्ली के भ्रमण और आगे मेट्रो से जाने के लिए राजीव चौक या जनपथ के पास ठहरें।",
+    },
+    advice: {
+      en: "Build time for the final walk. Wide avenues and traffic crossings can make short map distances feel longer.",
+      hi: "आख़िरी पैदल हिस्से के लिए समय रखें। चौड़ी सड़कों और पारपथों से मानचित्र की छोटी दूरी भी लंबी लग सकती है।",
+    },
   },
   south: {
-    name: { en: "Lodhi Road gardens and tombs", hi: "लोदी रोड के उद्यान और मकबरे" },
-    stay: { en: "Stay around Jor Bagh or Khan Market if the Lodhi Road circuit is the first stop in your day.", hi: "अगर लोदी रोड दिन का पहला पड़ाव है तो जोर बाग़ या ख़ान मार्केट के आसपास ठहरें।" },
-    advice: { en: "Use shoes with grip around stone steps and keep to open paths in the gardens.", hi: "पत्थर की सीढ़ियों के लिए पकड़ वाले जूते पहनें और उद्यानों में खुले रास्तों पर रहें।" },
+    name: {
+      en: "South Delhi gardens, temples and tombs",
+      hi: "दक्षिण दिल्ली के उद्यान, मंदिर और मकबरे",
+    },
+    stay: {
+      en: "Stay around Jor Bagh or Khan Market if the Lodhi Road circuit is the first stop in your day.",
+      hi: "अगर लोदी रोड दिन का पहला पड़ाव है तो जोर बाग़ या ख़ान मार्केट के आसपास ठहरें।",
+    },
+    advice: {
+      en: "Use shoes with grip around stone steps and keep to open paths in the gardens.",
+      hi: "पत्थर की सीढ़ियों के लिए पकड़ वाले जूते पहनें और उद्यानों में खुले रास्तों पर रहें।",
+    },
   },
 };
 
 export const mapsLink = (place: (typeof attractions)[number]) =>
-  "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(`${place.mapQuery}, Delhi, India`);
+  "https://www.google.com/maps/search/?api=1&query=" +
+  encodeURIComponent(`${place.mapQuery}, Delhi, India`);
 
-function GuideSection({ id, title, children }: { id: string; title: string; children: ReactNode }) {
-  return <section className="section nearby-section" aria-labelledby={id}>
-    <div className="section-intro"><h2 id={id}>{title}</h2></div>
-    <div>{children}</div>
-  </section>;
+function GuideSection({
+  id,
+  title,
+  children,
+}: {
+  id: string;
+  title: string;
+  children: ReactNode;
+}) {
+  return (
+    <section className="section nearby-section" aria-labelledby={id}>
+      <div className="section-intro">
+        <h2 id={id}>{title}</h2>
+      </div>
+      <div>{children}</div>
+    </section>
+  );
 }
 
-export default function Nearby({ lang, slug }: { lang: Language; slug?: string }) {
+const passSites = new Set([
+  "qutub-minar",
+  "hauz-khas-fort",
+  "red-fort",
+  "humayuns-tomb",
+  "jantar-mantar",
+  "purana-qila",
+  "feroz-shah-kotla",
+  "safdarjungs-tomb",
+]);
+function Pass({ lang }: { lang: Language }) {
+  return (
+    <aside className="pass-note">
+      <strong>
+        {lang === "hi"
+          ? "4 दिसंबर 2026 से 21 मार्च 2027"
+          : "4 December 2026 – 21 March 2027"}
+      </strong>
+      <p>
+        {lang === "hi"
+          ? "लाल किला, क़ुतुब मीनार, हौज़ ख़ास, हुमायूँ का मकबरा, जंतर मंतर, पुराना किला, फ़िरोज़ शाह कोटला और सफ़दरजंग के मकबरे सहित 11 स्मारकों में इस अवधि में केवल इंडिया बिएनाले पास मान्य है। एक दिन ₹100, तीन दिन ₹200। सामान्य टिकट इस दौरान लागू नहीं हैं।"
+          : "For 11 monuments including Red Fort, Qutub Minar, Hauz Khas, Humayun’s Tomb, Jantar Mantar, Purana Qila, Feroz Shah Kotla and Safdarjung’s Tomb, the India Biennale Pass replaces ordinary tickets during these dates. ₹100 covers one day and ₹200 covers three days."}
+      </p>
+      <a href="https://asi.gov.in/admin/whatsnew/download/1172">
+        {lang === "hi" ? "आधिकारिक आदेश" : "ASI order"} ↗
+      </a>{" "}
+      ·{" "}
+      <a href="https://indiabiennale.culture.gov.in/booking-ticket/book">
+        {lang === "hi" ? "पास लें" : "Get a pass"} ↗
+      </a>
+    </aside>
+  );
+}
+
+function DelhiGuide({ lang }: { lang: Language }) {
+  const t = (en: string, hi: string) => (lang === "hi" ? hi : en);
+  const stops = [
+    "national-gandhi-museum",
+    "feroz-shah-kotla",
+    "red-fort",
+    "chandni-chowk",
+    "khari-baoli",
+    "national-crafts-museum",
+    "humayuns-tomb",
+    "sunder-nursery",
+    "lodhi-garden",
+    "qutub-minar",
+    "mehrauli-archaeological-park",
+    "hauz-khas-fort",
+    "lotus-temple",
+  ];
+  const questions = [
+    [
+      t("Which address should I give the driver?", "चालक को कौन सा पता बताऊँ?"),
+      t(
+        "Show the Raj Ghat memorial pin on Ring Road. Tees January Marg takes you to Gandhi Smriti, the house where Gandhi spent his last days.",
+        "रिंग रोड पर राजघाट समाधि का नक्शा दिखाएँ। तीस जनवरी मार्ग पर गांधी स्मृति है जहाँ गांधी ने अंतिम दिन बिताए थे।"
+      ),
+    ],
+    [
+      t(
+        "Can I leave the metro at Red Fort and start with the market?",
+        "क्या लाल किला मेट्रो से बाज़ार शुरू कर सकते हैं?"
+      ),
+      t(
+        "Yes. Start at the fort end of Chandni Chowk and keep walking west. For just the spice market, ask for Khari Baoli near Fatehpuri.",
+        "हाँ। चाँदनी चौक के लाल किले वाले सिरे से पश्चिम जाएँ। सिर्फ़ मसाला बाज़ार जाना हो तो फ़तेहपुरी के पास खारी बावली का पता दें।"
+      ),
+    ],
+    [
+      t("What works on a Monday?", "सोमवार को क्या देखें?"),
+      t(
+        "Choose Raj Ghat and the paths at Lodhi Garden. Move the National Gandhi Museum and Lotus Temple to Tuesday or later.",
+        "राजघाट और लोदी गार्डन की सैर चुनें। राष्ट्रीय गांधी संग्रहालय और कमल मंदिर मंगलवार या उसके बाद रखें।"
+      ),
+    ],
+    [
+      t(
+        "What if rain starts near Purana Qila?",
+        "पुराना किला के पास बारिश हो तो कहाँ जाएँ?"
+      ),
+      t(
+        "Check the National Science Centre’s last admission before crossing over. Pick one gallery if the next demonstration is already full.",
+        "राष्ट्रीय विज्ञान केंद्र जाने से पहले अंतिम प्रवेश देखें। अगला प्रदर्शन भर गया हो तो एक दीर्घा चुनें।"
+      ),
+    ],
+    [
+      t(
+        "Where can we shorten the walk with grandparents?",
+        "बुज़ुर्गों के साथ पैदल दूरी कहाँ घटाएँ?"
+      ),
+      t(
+        "Skip the spice warehouses and the stepwell descent. Arrange a pickup at the same memorial gate and visit one museum by car. Ask staff for the shortest accessible route on arrival.",
+        "मसाला गोदाम और बावली की सीढ़ियाँ छोड़ें। समाधि के उसी द्वार पर गाड़ी बुलाकर एक संग्रहालय जाएँ। पहुँचकर कर्मचारियों से सबसे छोटा सुगम रास्ता पूछें।"
+      ),
+    ],
+    [
+      t(
+        "Does the Qutub ticket cover the park?",
+        "क्या क़ुतुब के टिकट से उद्यान भी देख सकते हैं?"
+      ),
+      t(
+        "The Delhi Development Authority sells a separate pass for Mehrauli Archaeological Park. Keep proof of age handy for a child’s free entry.",
+        "महरौली पुरातात्त्विक उद्यान का पास दिल्ली विकास प्राधिकरण अलग देता है। बच्चों के निःशुल्क प्रवेश के लिए आयु प्रमाण साथ रखें।"
+      ),
+    ],
+    [
+      t("Which pair costs nothing to enter?", "कौन से दो स्थान निःशुल्क हैं?"),
+      t(
+        "Pair Raj Ghat with the National Gandhi Museum on an opening day. Budget separately for the ride back and lunch.",
+        "संग्रहालय के खुले दिन राजघाट और राष्ट्रीय गांधी संग्रहालय साथ देखें। भोजन और वापसी का किराया अलग रखें।"
+      ),
+    ],
+  ];
+  return (
+    <>
+      <GuideSection
+        id="why"
+        title={t("Why start at Raj Ghat?", "राजघाट से शुरुआत क्यों करें?")}
+      >
+        <p>
+          {t(
+            "At the memorial, a flame and a date tell a very short story. Across Mahatma Gandhi Road the story expands into handwriting, photographs and the wood of a spinning wheel. You can see both before lunch, then follow the old city wall towards the shops of Shahjahanabad.",
+            "समाधि पर एक लौ और एक तारीख़ में कहानी सिमटती है। महात्मा गांधी मार्ग के उस पार वही कहानी लिखावट, तस्वीरों और लकड़ी के चरखे में खुलती है। दोपहर से पहले दोनों देखकर पुराने शहर की दीवार के साथ शाहजहानाबाद की दुकानों की ओर बढ़ सकते हैं।"
+          )}
+        </p>
+        <a
+          className="text-link"
+          href="https://maps.app.goo.gl/b5CCohyNbxtyL6DH8"
+        >
+          {t("Raj Ghat on the map", "नक्शे पर राजघाट")} ↗
+        </a>
+      </GuideSection>
+      <GuideSection
+        id="best"
+        title={t(
+          "13 things to do in Delhi from Raj Ghat",
+          "राजघाट से दिल्ली में करने लायक 13 चीज़ें"
+        )}
+      >
+        {stops.map((slug, i) => {
+          const x = attractions.find(a => a.slug === slug)!;
+          return (
+            <article className="choice" key={slug}>
+              <h3>
+                <a href={nearbyPath(lang, slug)}>
+                  {i + 1}. {x.name[lang]} ↗
+                </a>
+              </h3>
+              <img src={x.image} alt={x.name[lang]} loading="lazy" />
+              <p>{x.about[lang]}</p>
+              <p>
+                {x.transit?.[lang] || x.route[lang][0]} {x.visitTip[lang]}
+              </p>
+              <a className="text-link" href={mapsLink(x)}>
+                {x.duration} {labels[lang].minutes} · {labels[lang].map} ↗
+              </a>
+            </article>
+          );
+        })}
+      </GuideSection>
+      <GuideSection
+        id="experiences"
+        title={t("Local experiences", "स्थानीय अनुभव")}
+      >
+        <h3>{t("Lunch in a single lane", "एक गली में दोपहर का खाना")}</h3>
+        <p>
+          {t(
+            "Turn into Gali Paranthe Wali before shopping for spices. Ask which fillings are ready, order one potato and one seasonal vegetable paratha to share, then taste the pickles separately. Return to the main street to regain your bearings.",
+            "मसाले ख़रीदने से पहले पराँठे वाली गली में मुड़ें। तैयार भरावन पूछकर एक आलू और एक मौसमी सब्ज़ी का पराँठा बाँटें। अचार अलग-अलग चखें। दिशा समझने के लिए मुख्य सड़क पर लौटें।"
+          )}
+        </p>
+        <h3>{t("Follow a thread", "धागे का सफ़र")}</h3>
+        <p>
+          {t(
+            "Look at how yarn gathers on the spindle in the Gandhi collection. Later, in the Crafts Museum, look for a woven border and trace a single colour through its repeated pattern. Children can sketch the repeat on paper.",
+            "गांधी संग्रहालय में तकली पर लिपटा सूत देखें। फिर शिल्प संग्रहालय में बुना किनारा चुनें और एक रंग को दोहराते पैटर्न में खोजें। बच्चे उस आकृति को कागज़ पर बना सकते हैं।"
+          )}
+        </p>
+      </GuideSection>
+      <GuideSection
+        id="routes"
+        title={t("Suggested itineraries", "सुझाए गए यात्रा क्रम")}
+      >
+        <h3>{t("Half a day · Gandhi’s Delhi", "आधा दिन · गांधी की दिल्ली")}</h3>
+        <p>
+          {t(
+            "Begin at Raj Ghat around 09:00. Allow time to collect shoes and use the marked crossing for the museum’s 10:00 opening from Tuesday to Sunday. Leave by 11:30 for lunch or take a car to Gandhi Smriti if the house is your priority.",
+            "लगभग 9 बजे राजघाट से शुरू करें। जूते लेने और चिह्नित पारपथ से सड़क पार करने का समय रखें। मंगलवार से रविवार संग्रहालय 10 बजे खुलता है। 11:30 बजे भोजन के लिए निकलें या गांधी का अंतिम निवास देखना हो तो गाड़ी से गांधी स्मृति जाएँ।"
+          )}
+        </p>
+        <h3>{t("One day · add Old Delhi", "एक दिन · पुरानी दिल्ली जोड़ें")}</h3>
+        <p>
+          {t(
+            "After the museum take an auto to the Red Fort visitor entrance. Give the fort two hours, then head west for a late lunch and finish at Fatehpuri. On a slow start, keep the fort exterior and use the remaining daylight in the lanes.",
+            "संग्रहालय से ऑटो लेकर लाल किले के पर्यटक प्रवेश पर जाएँ। किले को दो घंटे दें और पश्चिम की ओर जाकर खाना खाएँ। फ़तेहपुरी में सैर पूरी करें। देर हो जाए तो किला बाहर से देखकर बचा उजाला गलियों में बिताएँ।"
+          )}
+        </p>
+        <h3>
+          {t(
+            "A second day · choose one southern pair",
+            "दूसरा दिन · दक्षिण में दो पड़ाव चुनें"
+          )}
+        </h3>
+        <p>
+          {t(
+            "Pair Qutub Minar with Mehrauli for a morning on foot, changing gates by auto. For less time on uneven paths, begin at the Lotus Temple and take the Magenta Line from Kalkaji Mandir to IIT Delhi for lunch in Hauz Khas Village and an afternoon overlooking the tank.",
+            "सुबह पैदल घूमने के लिए क़ुतुब मीनार और महरौली चुनें। दोनों द्वारों के बीच ऑटो लें। ऊबड़-खाबड़ रास्तों से बचना हो तो कमल मंदिर से शुरू कर कालकाजी मंदिर से मैजेंटा लाइन पर आईआईटी दिल्ली जाएँ। हौज़ ख़ास गाँव में भोजन करके दोपहर जलाशय के पास बिताएँ।"
+          )}
+        </p>
+      </GuideSection>
+      <GuideSection
+        id="season"
+        title={t("Best time to visit", "घूमने का अच्छा समय")}
+      >
+        <p>
+          {t(
+            "October to March suits longer walks. If winter fog obscures the skyline, start with close views of the memorial and move tower photography to later in the day. In hot months put outdoor stops first and reserve midday for galleries.",
+            "अक्टूबर से मार्च लंबी सैर के लिए अच्छा है। सर्दियों में धुंध हो तो पहले समाधि को पास से देखें और मीनार की तस्वीरें बाद में लें। गर्मी में खुले पड़ाव सुबह और दीर्घाएँ दोपहर में रखें।"
+          )}
+        </p>
+      </GuideSection>
+      <GuideSection
+        id="transport"
+        title={t("Getting around Delhi", "दिल्ली में आना-जाना")}
+      >
+        <p>
+          {t(
+            "From Delhi Gate on the Violet Line, take an auto to the Raj Ghat visitor entrance. For a market-only afternoon, rejoin the Violet Line at Delhi Gate and exit at Lal Quila. For Mehrauli, change at Central Secretariat to the Yellow Line towards Gurugram.",
+            "वायलेट लाइन के दिल्ली गेट से ऑटो में राजघाट के प्रवेश तक जाएँ। दोपहर सिर्फ़ बाज़ार जाना हो तो दिल्ली गेट से वायलेट लाइन पर लाल किला उतरें। महरौली के लिए केंद्रीय सचिवालय पर गुरुग्राम की ओर येलो लाइन लें।"
+          )}
+        </p>
+      </GuideSection>
+      <GuideSection
+        id="tips"
+        title={t("Tickets and practical tips", "टिकट और काम की बातें")}
+      >
+        <Pass lang={lang} />
+        <p>
+          {t(
+            "Wear shoes you can slip off. Keep your collection token separate from metro tickets. Save the gate pin before entering a crowded lane and agree on a meeting point outside.",
+            "आसानी से उतरने वाले जूते पहनें। जूताघर की पर्ची मेट्रो टिकट से अलग रखें। भीड़ वाली गली में जाने से पहले द्वार का पता सहेजें और बाहर मिलने की जगह तय करें।"
+          )}
+        </p>
+      </GuideSection>
+      <GuideSection
+        id="duration"
+        title={t("How long do you need?", "कितना समय रखें?")}
+      >
+        <p>
+          {t(
+            "With 90 minutes stay at the memorial. Three hours leave room for a museum and the crossing. Six to eight hours allow one additional district with lunch. Leave a separate morning for the southern ruins.",
+            "90 मिनट हों तो समाधि तक रहें। तीन घंटे में सड़क पार कर संग्रहालय भी देख सकते हैं। छह से आठ घंटे में भोजन और एक दूसरा इलाका जोड़ें। दक्षिण के खंडहरों के लिए अलग सुबह रखें।"
+          )}
+        </p>
+      </GuideSection>
+      <GuideSection
+        id="worth"
+        title={t("Is the detour worth it?", "यहाँ किसे आना चाहिए?")}
+      >
+        <p>
+          {t(
+            "For families reading about independence, the museum gives everyday scale to the memorial. For architecture, spend the extra hour at Kotla or save it for the arches at Mehrauli. Travellers with an afternoon train should stay close to the first two stops.",
+            "स्वतंत्रता आंदोलन पढ़ रहे बच्चों के लिए संग्रहालय समाधि को रोज़मर्रा की चीज़ों से जोड़ता है। वास्तुकला के लिए अतिरिक्त घंटा कोटला या महरौली की मेहराबों को दें। दोपहर की ट्रेन हो तो पहले दो पड़ावों तक रहें।"
+          )}
+        </p>
+      </GuideSection>
+      <GuideSection id="questions" title={labels[lang].faq}>
+        <div className="faq-list">
+          {questions.map(([q, a]) => (
+            <details key={q}>
+              <summary>{q}</summary>
+              <p>{a}</p>
+            </details>
+          ))}
+        </div>
+      </GuideSection>
+    </>
+  );
+}
+
+export default function Nearby({
+  lang,
+  slug,
+}: {
+  lang: Language;
+  slug?: string;
+}) {
   const [menu, setMenu] = useState(false);
   const t = labels[lang];
-  const place = attractions.find((item) => item.slug === slug);
+  const place = attractions.find(item => item.slug === slug);
   const homePath = lang === "hi" ? "/" : "/en/";
   const other = lang === "hi" ? "en" : "hi";
-  const related = place ? attractions.filter((item) => item.group === place.group && item.slug !== slug).slice(0, 3) : [];
+  const walk = walks[slug as keyof typeof walks];
+  const cover = place ?? attractions[0];
+  const related = place
+    ? attractions
+        .filter(item => item.group === place.group && item.slug !== slug)
+        .slice(0, 3)
+    : [];
   const source = place?.source;
   const map = place ? mapsLink(place) : "";
-  const address = place ? `${place.displayAddress[lang]}, ${lang === "hi" ? "दिल्ली" : "Delhi"}` : "";
+  const address = place
+    ? `${place.displayAddress[lang]}, ${lang === "hi" ? "दिल्ली" : "Delhi"}`
+    : "";
   const hours = place?.hours?.[lang];
   const tickets = place?.tickets?.[lang];
   const duration = place ? `${place.duration} ${t.minutes}` : "";
 
-  return <div className="site-shell">
-    <header className="topbar">
-      <a href={homePath} aria-label={t.home}><Logo /></a>
-      <nav id="nearby-nav" className={menu ? "nav-links open" : "nav-links"} aria-label={t.field}>
-        <a href={homePath}>{t.home}</a>
-        <a href={nearbyPath(lang)}>{t.nearby}</a>
-        <a className="language" href={nearbyPath(other, slug)} lang={other}>{lang === "hi" ? "English" : "हिन्दी"} <span>↗</span></a>
-      </nav>
-      <button className="menu-button" type="button" aria-label={lang === "hi" ? "मेनू" : "Menu"} aria-expanded={menu} aria-controls="nearby-nav" onClick={() => setMenu(!menu)}>{menu ? <X size={20} /> : <Menu size={20} />}</button>
-    </header>
-    <main className="guide-page">
-      <section className={place ? "hero" : "section nearby-section"}>
-        <div className="section-intro">
-          <nav className="breadcrumb" aria-label={t.field}>
-            <a href={homePath}>{t.home}</a>
-            {place && <a href={nearbyPath(lang)}>{t.nearby}</a>}
-          </nav>
-          <h1>{place ? place.name[lang] : t.directory}</h1>
-          <p className="hero-intro">{place ? `${place.kind[lang]} · ${place.displayAddress[lang]}` : t.directoryIntro}</p>
-          {place && <div className="hero-actions"><a className="button-primary" href={map} aria-label={`${place.name[lang]} · ${t.map}`}>{t.map}<ArrowUpRight size={16} /></a>
-            {place.rating ? <a className="text-link" href={place.rating.source}>Google Maps · {place.rating.value} ({place.rating.count.toLocaleString(lang)}) · Wanderlog · {place.rating.date}</a> : <a className="text-link" href={map}>{t.reviewLink} ↗</a>}
-            <a className="text-link" href="#opening-hours">{hours ?? t.officialHours}</a>
-          </div>}
+  return (
+    <div className="site-shell">
+      <header className="topbar">
+        <a href={homePath} aria-label={t.home}>
+          <Logo />
+        </a>
+        <nav
+          id="nearby-nav"
+          className={menu ? "nav-links open" : "nav-links"}
+          aria-label={t.field}
+        >
+          <a href={homePath}>{t.home}</a>
+          <a href={nearbyPath(lang)}>{t.nearby}</a>
+          <a className="language" href={nearbyPath(other, slug)} lang={other}>
+            {lang === "hi" ? "English" : "हिन्दी"} <span>↗</span>
+          </a>
+        </nav>
+        <button
+          className="menu-button"
+          type="button"
+          aria-label={lang === "hi" ? "मेनू" : "Menu"}
+          aria-expanded={menu}
+          aria-controls="nearby-nav"
+          onClick={() => setMenu(!menu)}
+        >
+          {menu ? <X size={20} /> : <Menu size={20} />}
+        </button>
+      </header>
+      <main className="guide-page">
+        <section className="hero">
+          <div className="section-intro">
+            <nav className="breadcrumb" aria-label={t.field}>
+              <a href={homePath}>{t.home}</a>
+              {place && <a href={nearbyPath(lang)}>{t.nearby}</a>}
+            </nav>
+            <h1>{place ? place.name[lang] : t.directory}</h1>
+            <p className="hero-intro">
+              {place
+                ? `${place.kind[lang]} · ${place.displayAddress[lang]}`
+                : t.directoryIntro}
+            </p>
+            {place && (
+              <div className="hero-actions">
+                <a
+                  className="button-primary"
+                  href={map}
+                  aria-label={`${place.name[lang]} · ${t.map}`}
+                >
+                  {t.map}
+                  <ArrowUpRight size={16} />
+                </a>
+                {place.rating ? (
+                  <a className="text-link" href={place.rating.source}>
+                    Google Maps · {place.rating.value} (
+                    {place.rating.count.toLocaleString(lang)}) · Wanderlog ·{" "}
+                    {place.rating.date}
+                  </a>
+                ) : (
+                  <a className="text-link" href={map}>
+                    {t.reviewLink} ↗
+                  </a>
+                )}
+                <a className="text-link" href="#opening-hours">
+                  {hours ?? t.officialHours}
+                </a>
+              </div>
+            )}
+            {!place && (
+              <nav className="hero-actions">
+                <a className="button-primary" href="#best">
+                  {lang === "hi" ? "13 पड़ाव" : "13 highlights"}
+                </a>
+                <a className="text-link" href="#routes">
+                  {lang === "hi" ? "यात्रा क्रम" : "Itineraries"} ↓
+                </a>
+              </nav>
+            )}
+          </div>
+          <figure className="hero-visual">
+            <img
+              src={cover.image}
+              alt={cover.name[lang]}
+              fetchPriority="high"
+            />
+            <figcaption className="image-caption">
+              <a href={cover.photoSource}>{t.photoSource}</a>
+            </figcaption>
+          </figure>
+        </section>
+        {place ? (
+          <>
+            <GuideSection id="explore" title={t.explore}>
+              <p>{place.about[lang]}</p>
+            </GuideSection>
+            <GuideSection id="visit-tips" title={t.visitTips}>
+              <p>{place.visitTip[lang]}</p>
+            </GuideSection>
+            <GuideSection id="highlights" title={t.highlights}>
+              <p>{place.lookFor[lang]}</p>
+            </GuideSection>
+            <section
+              className="section nearby-section guide-about"
+              aria-labelledby="place-about"
+            >
+              <div className="section-intro">
+                <h2 id="place-about">{t.aboutTitle(place.name[lang])}</h2>
+              </div>
+              <div>
+                <h3>{t.manager}</h3>
+                <p>
+                  {place.stewardship[lang]}{" "}
+                  <a className="text-link" href={place.stewardshipSource}>
+                    {t.managementSource} ↗
+                  </a>
+                </p>
+              </div>
+            </section>
+            <section className="section nearby-section" id="details">
+              <div className="section-intro">
+                <h2 id="visitor-information">{t.details}</h2>
+              </div>
+              <table
+                className="guide-facts-table"
+                aria-labelledby="visitor-information"
+              >
+                <tbody>
+                  <tr>
+                    <th scope="row">{t.type}</th>
+                    <td>{place.kind[lang]}</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">{t.address}</th>
+                    <td>
+                      <a className="text-link" href={map}>
+                        {address}
+                      </a>
+                    </td>
+                  </tr>
+                  <tr>
+                    <th scope="row">{t.duration}</th>
+                    <td>{duration}</td>
+                  </tr>
+                  {place.manager && (
+                    <>
+                      <tr>
+                        <th scope="row">{t.manager}</th>
+                        <td>{place.manager[lang]}</td>
+                      </tr>
+                    </>
+                  )}
+                  <tr>
+                    <th scope="row">{t.hours}</th>
+                    <td>
+                      <a href="#opening-hours">{hours ?? t.officialHours}</a>
+                    </td>
+                  </tr>
+                  <tr>
+                    <th scope="row">{t.tickets}</th>
+                    <td>
+                      <a href="#entry">{tickets ?? t.officialTickets}</a>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </section>
+            <GuideSection id="opening-hours" title={t.hours}>
+              {hours && <p>{hours}</p>}
+              <a
+                className="text-link"
+                href={place.hoursSource ?? source ?? place.reference}
+              >
+                {t.officialHours} ↗
+              </a>
+            </GuideSection>
+            <GuideSection id="entry" title={t.tickets}>
+              {passSites.has(place.slug) && <Pass lang={lang} />}
+              {tickets && (
+                <p>
+                  {passSites.has(place.slug) &&
+                    (lang === "hi"
+                      ? "सामान्य व्यवस्था · "
+                      : "Regular arrangements · ")}
+                  {tickets}
+                </p>
+              )}
+              <a
+                className="text-link"
+                href={place.entrySource ?? source ?? place.reference}
+              >
+                {t.officialTickets} ↗
+              </a>
+            </GuideSection>
+            <GuideSection id="travel" title={t.travel}>
+              <p>{place.transit?.[lang] ?? t.travelIntro}</p>
+              <a
+                className="text-link"
+                href="https://www.delhitourism.gov.in/itinerary/metro_itinerary.html"
+              >
+                {t.transitGuide} ↗
+              </a>
+            </GuideSection>
+            <GuideSection id="discover" title={t.culture}>
+              <p>{place.history[lang]}</p>
+            </GuideSection>
+            <GuideSection id="walking-route" title={t.route}>
+              <ol>
+                <li>{place.transit?.[lang] ?? t.travelIntro}</li>
+                {place.route[lang].map(step => (
+                  <li key={step}>{step}</li>
+                ))}
+              </ol>
+            </GuideSection>
+            <GuideSection
+              id="pair"
+              title={
+                lang === "hi"
+                  ? "आगे कहाँ जाएँ?"
+                  : "What to pair with this visit"
+              }
+            >
+              <p>{walk[lang]}</p>
+              <a className="text-link" href={nearbyPath(lang, walk.next)}>
+                {attractions.find(a => a.slug === walk.next)!.name[lang]} ↗
+              </a>
+            </GuideSection>
+            <GuideSection id="etiquette" title={t.etiquette}>
+              <p>{groups[place.group].advice[lang]}</p>
+            </GuideSection>
+            <GuideSection id="photo-spots" title={t.photo}>
+              <p>{place.photoTip[lang]}</p>
+              <p>{place.photoExtra[lang]}</p>
+            </GuideSection>
+            <GuideSection id="stay" title={t.stay}>
+              <p>{groups[place.group].stay[lang]}</p>
+            </GuideSection>
+            <section className="section nearby-section">
+              <div className="section-intro">
+                <h2>{t.reviews}</h2>
+              </div>
+              <div>
+                {place.rating && (
+                  <p>
+                    <a href={place.rating.source}>
+                      Google Maps · {place.rating.value} (
+                      {place.rating.count.toLocaleString(lang)}) · Wanderlog ·{" "}
+                      {place.rating.date}
+                    </a>
+                  </p>
+                )}
+                <p>{t.reviewTip}</p>
+                <a className="text-link" href={map}>
+                  {t.reviewLink} ↗
+                </a>
+              </div>
+            </section>
+            <section className="section faq-section">
+              <div className="section-intro">
+                <h2>{t.faq}</h2>
+              </div>
+              <div className="faq-list">
+                <details>
+                  <summary>{place.visitorQuestion.question[lang]}</summary>
+                  <p>{place.visitorQuestion.answer[lang]}</p>
+                </details>
+                <details>
+                  <summary>{t.mapQuestion}</summary>
+                  <p>
+                    <a href={map}>
+                      {place.name[lang]} · {address} ↗
+                    </a>
+                  </p>
+                </details>
+                <details>
+                  <summary>{t.accessQuestion}</summary>
+                  <p>
+                    {place.visitTip[lang]}{" "}
+                    <a href="#opening-hours">{t.hours} ↗</a>
+                  </p>
+                </details>
+                <details>
+                  <summary>{t.routeQuestion}</summary>
+                  <p>{place.route[lang][0]}</p>
+                </details>
+                <details>
+                  <summary>{t.photoQuestion}</summary>
+                  <p>
+                    {place.photoTip[lang]} {place.photoExtra[lang]}
+                  </p>
+                </details>
+                <details>
+                  <summary>{t.timingQuestion}</summary>
+                  <p>
+                    {duration}.{" "}
+                    {place.route[lang][place.route[lang].length - 1]}
+                  </p>
+                </details>
+                <details>
+                  <summary>{t.entryQuestion}</summary>
+                  <p>
+                    {passSites.has(place.slug)
+                      ? lang === "hi"
+                        ? "बिएनाले पास की तिथियाँ देखें।"
+                        : "Check the Biennale pass dates."
+                      : tickets}{" "}
+                    <a href="#entry">{t.officialTickets} ↗</a>
+                  </p>
+                </details>
+                <details>
+                  <summary>{t.nextQuestion}</summary>
+                  <p>
+                    {related.map(item => (
+                      <a
+                        key={item.slug}
+                        className="text-link"
+                        href={nearbyPath(lang, item.slug)}
+                      >
+                        {item.name[lang]} ↗
+                      </a>
+                    ))}
+                  </p>
+                </details>
+              </div>
+            </section>
+            <section className="section nearby-section">
+              <div className="section-intro">
+                <h2>{t.location}</h2>
+                <p>{address}</p>
+                <a className="text-link" href={map}>
+                  {t.map} ↗
+                </a>
+              </div>
+              <div className="nearby-list">
+                <h3>{t.related}</h3>
+                {related.map(item => (
+                  <article key={item.slug}>
+                    <a className="text-link" href={nearbyPath(lang, item.slug)}>
+                      {item.name[lang]} <ArrowUpRight size={16} />
+                    </a>
+                  </article>
+                ))}
+                <article>
+                  <a className="text-link" href={source ?? place.reference}>
+                    {t.sources} ↗
+                  </a>
+                </article>
+              </div>
+            </section>
+          </>
+        ) : (
+          <>
+            <DelhiGuide lang={lang} />
+            {Object.entries(groups).map(([key, group]) => (
+              <section className="section nearby-section" key={key}>
+                <div className="section-intro">
+                  <h2>{group.name[lang]}</h2>
+                </div>
+                <div className="nearby-list">
+                  {attractions
+                    .filter(item => item.group === key)
+                    .map(item => (
+                      <article key={item.slug}>
+                        <div>
+                          <h3>
+                            <a href={nearbyPath(lang, item.slug)}>
+                              {item.name[lang]} ↗
+                            </a>
+                          </h3>
+                          <p>{item.about[lang]}</p>
+                        </div>
+                      </article>
+                    ))}
+                </div>
+              </section>
+            ))}
+          </>
+        )}
+      </main>
+      <footer>
+        <div className="footer-brand">
+          <Logo small />
+          <p>{copy[lang].footer}</p>
         </div>
-        {place && <figure className="hero-visual">
-          <img src={place.image} alt={place.name[lang]} fetchPriority="high" />
-          <figcaption className="image-caption"><a href={place.photoSource}>{t.photoSource}</a></figcaption>
-        </figure>}
-      </section>
-      {place ? <>
-        <GuideSection id="explore" title={t.explore}><p>{place.about[lang]}</p></GuideSection>
-        <GuideSection id="visit-tips" title={t.visitTips}><p>{place.visitTip[lang]}</p></GuideSection>
-        <GuideSection id="highlights" title={t.highlights}><p>{place.lookFor[lang]}</p></GuideSection>
-        <section className="section nearby-section guide-about" aria-labelledby="place-about">
-          <div className="section-intro"><h2 id="place-about">{t.aboutTitle(place.name[lang])}</h2></div>
-          <div>
-            <h3>{t.manager}</h3>
-            <p>{place.stewardship[lang]} <a className="text-link" href={place.stewardshipSource}>{t.managementSource} ↗</a></p>
-          </div>
-        </section>
-        <section className="section nearby-section" id="details">
-          <div className="section-intro"><h2 id="visitor-information">{t.details}</h2></div>
-          <table className="guide-facts-table" aria-labelledby="visitor-information"><tbody>
-            <tr><th scope="row">{t.type}</th><td>{place.kind[lang]}</td></tr>
-            <tr><th scope="row">{t.address}</th><td><a className="text-link" href={map}>{address}</a></td></tr>
-            <tr><th scope="row">{t.duration}</th><td>{duration}</td></tr>
-            {place.manager && <><tr><th scope="row">{t.manager}</th><td>{place.manager[lang]}</td></tr></>}
-            <tr><th scope="row">{t.hours}</th><td><a href="#opening-hours">{hours ?? t.officialHours}</a></td></tr>
-            <tr><th scope="row">{t.tickets}</th><td><a href="#entry">{tickets ?? t.officialTickets}</a></td></tr>
-          </tbody></table>
-        </section>
-        <GuideSection id="opening-hours" title={t.hours}>
-          {hours && <p>{hours}</p>}
-          <a className="text-link" href={place.hoursSource ?? source ?? place.reference}>{t.officialHours} ↗</a>
-        </GuideSection>
-        <GuideSection id="entry" title={t.tickets}>
-          {tickets && <p>{tickets}</p>}
-          <a className="text-link" href={place.entrySource ?? source ?? place.reference}>{t.officialTickets} ↗</a>
-        </GuideSection>
-        <GuideSection id="travel" title={t.travel}>
-          <p>{place.transit?.[lang] ?? t.travelIntro}</p>
-          <a className="text-link" href="https://www.delhitourism.gov.in/itinerary/metro_itinerary.html">{t.transitGuide} ↗</a>
-        </GuideSection>
-        <GuideSection id="discover" title={t.culture}><p>{place.history[lang]}</p></GuideSection>
-        <GuideSection id="walking-route" title={t.route}>
-          <ol><li>{place.transit?.[lang] ?? t.travelIntro}</li>{place.route[lang].map((step) => <li key={step}>{step}</li>)}</ol>
-        </GuideSection>
-        <GuideSection id="etiquette" title={t.etiquette}><p>{groups[place.group].advice[lang]}</p></GuideSection>
-        <GuideSection id="photo-spots" title={t.photo}><p>{place.photoTip[lang]}</p><p>{place.photoExtra[lang]}</p></GuideSection>
-        <GuideSection id="stay" title={t.stay}><p>{groups[place.group].stay[lang]}</p></GuideSection>
-        <section className="section nearby-section">
-          <div className="section-intro"><h2>{t.reviews}</h2></div>
-          <div>
-            {place.rating && <p><a href={place.rating.source}>Google Maps · {place.rating.value} ({place.rating.count.toLocaleString(lang)}) · Wanderlog · {place.rating.date}</a></p>}
-            <p>{t.reviewTip}</p><a className="text-link" href={map}>{t.reviewLink} ↗</a>
-          </div>
-        </section>
-        <section className="section faq-section">
-          <div className="section-intro"><h2>{t.faq}</h2></div>
-          <div className="faq-list">
-            <details><summary>{place.visitorQuestion.question[lang]}</summary><p>{place.visitorQuestion.answer[lang]}</p></details>
-            <details><summary>{t.mapQuestion}</summary><p><a href={map}>{place.name[lang]} · {address} ↗</a></p></details>
-            <details><summary>{t.accessQuestion}</summary><p>{place.visitTip[lang]} <a href="#opening-hours">{t.hours} ↗</a></p></details>
-            <details><summary>{t.routeQuestion}</summary><p>{place.route[lang][0]}</p></details>
-            <details><summary>{t.photoQuestion}</summary><p>{place.photoTip[lang]} {place.photoExtra[lang]}</p></details>
-            <details><summary>{t.timingQuestion}</summary><p>{duration}. {place.route[lang][place.route[lang].length - 1]}</p></details>
-            <details><summary>{t.entryQuestion}</summary><p>{tickets} <a href="#entry">{t.officialTickets} ↗</a></p></details>
-            <details><summary>{t.nextQuestion}</summary><p>{related.map(item => <a key={item.slug} className="text-link" href={nearbyPath(lang, item.slug)}>{item.name[lang]} ↗</a>)}</p></details>
-          </div>
-        </section>
-        <section className="section nearby-section">
-          <div className="section-intro"><h2>{t.location}</h2><p>{address}</p><a className="text-link" href={map}>{t.map} ↗</a></div>
-          <div className="nearby-list"><h3>{t.related}</h3>
-            {related.map(item => <article key={item.slug}><a className="text-link" href={nearbyPath(lang, item.slug)}>{item.name[lang]} <ArrowUpRight size={16} /></a></article>)}
-            <article><a className="text-link" href={source ?? place.reference}>{t.sources} ↗</a></article>
-          </div>
-        </section>
-      </> : Object.entries(groups).map(([key, group]) => <section className="section nearby-section" key={key}>
-        <div className="section-intro"><h2>{group.name[lang]}</h2></div>
-        <div className="nearby-list">{attractions.filter(item => item.group === key).map(item => <article key={item.slug}>
-          <div><h3><a href={nearbyPath(lang, item.slug)}>{item.name[lang]} ↗</a></h3><p>{item.about[lang]}</p></div>
-        </article>)}</div>
-      </section>)}
-    </main>
-    <footer><div className="footer-brand"><Logo small /><p>{copy[lang].footer}</p></div>
-      <div className="footer-links"><a href="/privacy/">{lang === "hi" ? "गोपनीयता" : "Privacy"}</a><a href="/terms/">{lang === "hi" ? "शर्तें" : "Terms"}</a><a href="/cookies/">{lang === "hi" ? "कुकीज़" : "Cookies"}</a><span>© 2026 Raj Ghat Field Guide</span></div>
-    </footer>
-  </div>;
+        <div className="footer-links">
+          <a href="/privacy/">{lang === "hi" ? "गोपनीयता" : "Privacy"}</a>
+          <a href="/terms/">{lang === "hi" ? "शर्तें" : "Terms"}</a>
+          <a href="/cookies/">{lang === "hi" ? "कुकीज़" : "Cookies"}</a>
+          <span>© 2026 Raj Ghat Field Guide</span>
+        </div>
+      </footer>
+    </div>
+  );
 }

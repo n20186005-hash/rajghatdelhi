@@ -1,5 +1,5 @@
 /* Raj Ghat Field Guide — service worker (offline cache, stale-while-revalidate) */
-const CACHE = "raj-ghat-field-guide-v5";
+const CACHE = "raj-ghat-field-guide-v6";
 const CORE = [
   "/",
   "/en/",

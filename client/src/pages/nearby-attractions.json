@@ -2894,5 +2894,373 @@
     },
     "hoursSource": null,
     "entrySource": null
+  },
+  {
+    "slug": "qutub-minar",
+    "group": "south",
+    "image": "/assets/nearby/qutub-minar.webp",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Qutb_Minar_2022.jpg",
+    "source": "https://asi.gov.in/pages/WorldHeritageQutbMinar",
+    "reference": "https://asi.gov.in/pages/WorldHeritageQutbMinar",
+    "stewardshipSource": "https://asi.gov.in/pages/WorldHeritageQutbMinar",
+    "duration": "75–105",
+    "hoursSource": null,
+    "entrySource": null,
+    "name": {
+      "en": "Qutub Minar",
+      "hi": "क़ुतुब मीनार"
+    },
+    "displayAddress": {
+      "en": "Seth Sarai, Mehrauli",
+      "hi": "सेठ सराय, महरौली"
+    },
+    "kind": {
+      "en": "World Heritage monument complex",
+      "hi": "विश्व धरोहर स्मारक समूह"
+    },
+    "about": {
+      "en": "Look up from the red sandstone base, then step back until you can count five storeys. The balconies mark changes in the way the tower was built.",
+      "hi": "लाल बलुआ पत्थर के आधार से ऊपर देखें। फिर इतना पीछे जाएँ कि पाँचों मंज़िलें गिन सकें। हर छज्जे के ऊपर चिनाई का बदलता अंदाज़ दिखता है।"
+    },
+    "history": {
+      "en": "Qutb al-Din Aibak began the tower in the late twelfth century. Iltutmish added storeys and Firuz Shah Tughlaq rebuilt the upper section. Pale stone at the top breaks the long sweep of red below.",
+      "hi": "बारहवीं सदी के अंत में क़ुतुबुद्दीन ऐबक ने मीनार बनवानी शुरू की। इल्तुतमिश ने मंज़िलें जोड़ीं और फ़िरोज़ शाह तुग़लक़ ने ऊपरी भाग फिर बनवाया। नीचे के गहरे लाल पत्थर के ऊपर हल्का पत्थर साफ़ उभरता है।"
+    },
+    "lookFor": {
+      "en": "Follow one rounded flute up to the first balcony. Beside it an angular ridge catches the light differently. Compare these vertical lines with the bands of lettering that wrap around the shaft.",
+      "hi": "एक गोल उभार को पहले छज्जे तक नज़र से नापें। बगल की कोणदार धार पर रोशनी अलग पड़ती है। इन खड़ी रेखाओं की तुलना मीनार पर घूमती लिखावट की पट्टियों से करें।"
+    },
+    "visitTip": {
+      "en": "Plan for a ground-level circuit. Save a few minutes for the unfinished Alai Minar to see how wide a second tower was meant to be.",
+      "hi": "परिसर को ज़मीन से ही देखने की योजना बनाएँ। अधूरी अलाई मीनार के लिए कुछ मिनट बचाएँ ताकि दूसरी मीनार की प्रस्तावित चौड़ाई का अंदाज़ हो।"
+    },
+    "manager": {
+      "en": "Archaeological Survey of India",
+      "hi": "भारतीय पुरातत्त्व सर्वेक्षण"
+    },
+    "stewardship": {
+      "en": "The Archaeological Survey of India manages the protected complex. The adjoining archaeological park has a separate gate and pass.",
+      "hi": "संरक्षित परिसर भारतीय पुरातत्त्व सर्वेक्षण के अधीन है। पास के पुरातात्त्विक उद्यान का प्रवेश और पास अलग है।"
+    },
+    "hours": {
+      "en": "Sunrise to 20:00. Choose a morning slot for the outdoor circuit.",
+      "hi": "सूर्योदय से 20:00 बजे तक। खुले परिसर के लिए सुबह का समय चुनें।"
+    },
+    "tickets": {
+      "en": "Paid complex. Select Qutub Minar on the ticket portal.",
+      "hi": "परिसर में प्रवेश सशुल्क है। टिकट पोर्टल पर क़ुतुब मीनार चुनें।"
+    },
+    "transit": {
+      "en": "Take the Yellow Line to Qutab Minar and continue by auto to the monument ticket gate. The station and gate are separate stops.",
+      "hi": "येलो लाइन से क़ुतुब मीनार स्टेशन उतरें और स्मारक के टिकट द्वार तक ऑटो लें। स्टेशन और प्रवेश द्वार अलग जगह हैं।"
+    },
+    "photoTip": {
+      "en": "Use the open lawn edge for a full-height portrait.",
+      "hi": "पूरी मीनार की खड़ी तस्वीर के लिए लॉन के किनारे खड़े हों।"
+    },
+    "photoExtra": {
+      "en": "From the mosque courtyard, frame a slice of the tower between two pillars.",
+      "hi": "मस्जिद के आँगन से दो खंभों के बीच मीनार का एक हिस्सा लें।"
+    },
+    "address": "Seth Sarai, Mehrauli",
+    "mapQuery": "Qutub Minar, Seth Sarai, Mehrauli",
+    "visitorQuestion": {
+      "question": {
+        "en": "Where is the iron pillar?",
+        "hi": "लौह स्तंभ कहाँ है?"
+      },
+      "answer": {
+        "en": "Walk into the Quwwat-ul-Islam mosque courtyard. The freestanding metal column is much shorter than the stone minaret.",
+        "hi": "क़ुव्वत-उल-इस्लाम मस्जिद के आँगन में जाएँ। वहाँ अलग खड़ा धातु का स्तंभ पत्थर की मीनार से बहुत छोटा है।"
+      }
+    },
+    "route": {
+      "en": [
+        "Start at the base and compare the first two balconies.",
+        "Turn into the mosque courtyard for the iron pillar and carved columns.",
+        "End at Alai Darwaza, where white inlay outlines the red arch."
+      ],
+      "hi": [
+        "आधार के पास से पहले दो छज्जों की तुलना करें।",
+        "लौह स्तंभ और नक्काशीदार खंभों के लिए मस्जिद के आँगन में मुड़ें।",
+        "अलाई दरवाज़े की लाल मेहराब पर सफ़ेद जड़ाई देखते हुए भ्रमण पूरा करें।"
+      ]
+    }
+  },
+  {
+    "slug": "mehrauli-archaeological-park",
+    "group": "south",
+    "image": "/assets/nearby/mehrauli-archaeological-park.webp",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Ruins_of_Sir_Thomas_Metcalfe%27s_Dilkusha_with_Qutub_Minar_in_the_background_02.jpg",
+    "source": "https://dda.gov.in/sites/default/files/2025-05/revised_entry_fee_rates_for_mehrauli_archaeological_park.pdf",
+    "reference": "https://dda.gov.in/sites/default/files/2025-05/revised_entry_fee_rates_for_mehrauli_archaeological_park.pdf",
+    "stewardshipSource": "https://dda.gov.in/sites/default/files/2025-05/revised_entry_fee_rates_for_mehrauli_archaeological_park.pdf",
+    "duration": "90–120",
+    "hoursSource": null,
+    "entrySource": null,
+    "name": {
+      "en": "Mehrauli Archaeological Park",
+      "hi": "महरौली पुरातात्त्विक उद्यान"
+    },
+    "displayAddress": {
+      "en": "Anuvrat Marg, Mehrauli",
+      "hi": "अणुव्रत मार्ग, महरौली"
+    },
+    "kind": {
+      "en": "Archaeological landscape",
+      "hi": "पुरातात्त्विक उद्यान"
+    },
+    "about": {
+      "en": "A stepwell, a mosque and a tomb adapted into a country retreat sit along woodland tracks. Pick two landmarks before you enter so the return walk fits your morning.",
+      "hi": "पेड़ों के बीच रास्ते एक बावली, मस्जिद और बाद में बनी विश्रामस्थली तक जाते हैं। प्रवेश से पहले दो पड़ाव चुनें ताकि सुबह ही वापस लौट सकें।"
+    },
+    "history": {
+      "en": "At Dilkusha, Thomas Metcalfe incorporated the tomb of Muhammad Quli Khan into a nineteenth-century retreat. Stand back to see how the raised octagon uses the slope to look out towards the Qutub Minar.",
+      "hi": "दिलकुशा में थॉमस मेटकाफ़ ने उन्नीसवीं सदी में मुहम्मद क़ुली ख़ाँ के मकबरे को अपनी आरामगाह में शामिल किया। थोड़ा पीछे से देखें कि ढलान पर बने ऊँचे अष्टकोण से क़ुतुब मीनार कैसे दिखती है।"
+    },
+    "lookFor": {
+      "en": "At Rajon ki Baoli, count the levels of arches from the upper landing. The shaded galleries continue along the sides of the descending staircase.",
+      "hi": "राजों की बावली में ऊपर के चबूतरे से मेहराबों की मंज़िलें गिनें। नीचे उतरती सीढ़ियों के दोनों ओर छायादार बरामदे चलते हैं।"
+    },
+    "visitTip": {
+      "en": "Save your entry gate on the map. A pin for the stepwell can lead towards the settlement on the other side of the park.",
+      "hi": "प्रवेश द्वार को नक्शे पर सहेज लें। सिर्फ़ बावली का पता डालने से रास्ता उद्यान की दूसरी तरफ़ बस्ती में जा सकता है।"
+    },
+    "manager": {
+      "en": "Delhi Development Authority",
+      "hi": "दिल्ली विकास प्राधिकरण"
+    },
+    "stewardship": {
+      "en": "The Delhi Development Authority issues park passes. Access to individual historic interiors follows the notices at each monument.",
+      "hi": "दिल्ली विकास प्राधिकरण उद्यान के पास जारी करता है। अलग-अलग स्मारकों के भीतर जाने के लिए वहीं लगी सूचना देखें।"
+    },
+    "hours": {
+      "en": "Suggested visit 08:00–10:00. Check the closing time at your return gate on arrival.",
+      "hi": "सुझाया समय 08:00–10:00 है और पहुँचते ही वापसी वाले द्वार के बंद होने का समय देख लें।"
+    },
+    "tickets": {
+      "en": "DDA daily pass ₹50, foreign nationals ₹200, over 60 with ID ₹25. Children through age 13 enter free with proof of age.",
+      "hi": "दिन का पास ₹50, विदेशी नागरिक ₹200 और पहचान पत्र के साथ 60 वर्ष से ऊपर ₹25। आयु प्रमाण के साथ 13 वर्ष तक के बच्चों का प्रवेश निःशुल्क है।"
+    },
+    "transit": {
+      "en": "From Qutab Minar metro ask for the archaeological park gate on Anuvrat Marg near Jamali Kamali.",
+      "hi": "क़ुतुब मीनार मेट्रो से जमाली कमाली के पास अणुव्रत मार्ग पर पुरातात्त्विक उद्यान के द्वार तक जाएँ।"
+    },
+    "photoTip": {
+      "en": "At Dilkusha, leave space beside the dome for the distant minaret.",
+      "hi": "दिलकुशा के गुम्बद के बगल में दूर की मीनार के लिए जगह छोड़ें।"
+    },
+    "photoExtra": {
+      "en": "At the stepwell, centre the far arch from the top of the stairs.",
+      "hi": "बावली की सबसे ऊपरी सीढ़ी से दूर की मेहराब को बीच में रखें।"
+    },
+    "address": "Anuvrat Marg, Mehrauli",
+    "mapQuery": "Mehrauli Archaeological Park, Anuvrat Marg, Mehrauli",
+    "visitorQuestion": {
+      "question": {
+        "en": "Which walk avoids the long descent?",
+        "hi": "लंबी सीढ़ियों से कैसे बचें?"
+      },
+      "answer": {
+        "en": "Stay on the upper paths around Jamali Kamali and look into the stepwell from above. Allow for uneven ground even on this shorter walk.",
+        "hi": "जमाली कमाली के ऊपरी रास्तों पर रहें और बावली ऊपर से देखें। छोटे रास्ते में भी ज़मीन ऊबड़-खाबड़ है।"
+      }
+    },
+    "route": {
+      "en": [
+        "Find the Jamali Kamali mosque on the site plan.",
+        "Follow signs towards Rajon ki Baoli, turning back at the upper landing.",
+        "Add Dilkusha only if you have time to retrace the route to your gate."
+      ],
+      "hi": [
+        "परिसर के नक्शे पर जमाली कमाली मस्जिद देखें।",
+        "राजों की बावली के संकेतों पर चलें और ऊपरी चबूतरे से लौटें।",
+        "दिलकुशा तभी जोड़ें जब उसी द्वार तक लौटने का समय हो।"
+      ]
+    }
+  },
+  {
+    "slug": "hauz-khas-fort",
+    "group": "south",
+    "image": "/assets/nearby/hauz-khas-fort.webp",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Ferozesha_tomb_at_the_left_end_with_Northern_limb_of_the_Madrasa.JPG",
+    "source": "https://delhitourism.gov.in/dt/explore_the_city/hauz_khas_fort.html",
+    "reference": "https://delhitourism.gov.in/dt/explore_the_city/hauz_khas_fort.html",
+    "stewardshipSource": "https://delhitourism.gov.in/dt/explore_the_city/hauz_khas_fort.html",
+    "duration": "45–75",
+    "hoursSource": null,
+    "entrySource": null,
+    "name": {
+      "en": "Hauz Khas Fort",
+      "hi": "हौज़ ख़ास किला"
+    },
+    "displayAddress": {
+      "en": "Hauz Khas Village",
+      "hi": "हौज़ ख़ास गाँव"
+    },
+    "kind": {
+      "en": "Reservoir, madrasa and tomb",
+      "hi": "जलाशय, मदरसा और मकबरा"
+    },
+    "about": {
+      "en": "The best view of the old reservoir is through a row of stone openings. Follow the two arms of the medieval college to the domed tomb at their meeting point.",
+      "hi": "पुराना जलाशय पत्थर के झरोखों की कतार से ख़ूब दिखता है। मध्यकालीन मदरसे की दोनों शाखाएँ जिस जगह मिलती हैं वहाँ गुम्बद वाला मकबरा है।"
+    },
+    "history": {
+      "en": "The tank supplied water to Siri under Alauddin Khalji. In the fourteenth century Firuz Shah Tughlaq restored it and built a madrasa above the bank. His own tomb anchors the corner of the school.",
+      "hi": "अलाउद्दीन खिलजी के समय इस हौज़ से सीरी को पानी मिलता था। चौदहवीं सदी में फ़िरोज़ शाह तुग़लक़ ने इसे बहाल करवाकर किनारे पर मदरसा बनवाया। उनका अपना मकबरा मदरसे के कोने में है।"
+    },
+    "lookFor": {
+      "en": "Compare the lawn side with the water side. On the slope the same building reveals another tier of rooms beneath the walkway.",
+      "hi": "लॉन और पानी की ओर से इमारत की तुलना करें। ढलान पर रास्ते के नीचे कमरों की दूसरी मंज़िल दिखाई देती है।"
+    },
+    "visitTip": {
+      "en": "Finish the ruins before stopping in the village for food. The shops keep their own hours and the lake circuit adds a separate walk.",
+      "hi": "गाँव में खाने के लिए रुकने से पहले खंडहर देख लें। दुकानों के समय अलग हैं और झील का चक्कर अलग सैर है।"
+    },
+    "manager": {
+      "en": "Archaeological Survey of India",
+      "hi": "भारतीय पुरातत्त्व सर्वेक्षण"
+    },
+    "stewardship": {
+      "en": "ASI oversees the protected ruins. Ticket checks apply at the historic enclosure reached through the village.",
+      "hi": "संरक्षित खंडहर भारतीय पुरातत्त्व सर्वेक्षण के अधीन हैं। गाँव से होकर पहुँचने वाले ऐतिहासिक परिसर में टिकट जाँचे जाते हैं।"
+    },
+    "hours": {
+      "en": "Delhi Tourism lists daily visits from 10:30 to 19:00. Reach the gate well before dusk for the lake view.",
+      "hi": "दिल्ली पर्यटन के अनुसार रोज़ 10:30 से 19:00 बजे तक। झील देखने के लिए अँधेरा होने से काफ़ी पहले पहुँचें।"
+    },
+    "tickets": {
+      "en": "Paid entry to the ruins. The village lanes are outside the ticketed area.",
+      "hi": "खंडहरों में सशुल्क प्रवेश है। गाँव की गलियाँ टिकट क्षेत्र के बाहर हैं।"
+    },
+    "transit": {
+      "en": "Use IIT Delhi on the Magenta Line, then take an auto to Hauz Khas Village and follow the lane to the fort.",
+      "hi": "मैजेंटा लाइन पर आईआईटी दिल्ली से हौज़ ख़ास गाँव तक ऑटो लें और गली से किले तक जाएँ।"
+    },
+    "photoTip": {
+      "en": "Frame the lake through one opening from inside the gallery.",
+      "hi": "बरामदे के भीतर से एक झरोखे में झील को समेटें।"
+    },
+    "photoExtra": {
+      "en": "Step back onto the lawn to show the tomb joining the two wings.",
+      "hi": "लॉन से मकबरे और उससे जुड़ती दोनों शाखाओं को साथ लें।"
+    },
+    "address": "Hauz Khas Village",
+    "mapQuery": "Hauz Khas Fort, Hauz Khas Village",
+    "visitorQuestion": {
+      "question": {
+        "en": "Do I need to walk around the lake to see the tomb?",
+        "hi": "मकबरे के लिए झील का चक्कर लगाना होगा?"
+      },
+      "answer": {
+        "en": "Enter from the village and stay on the upper level. The tomb sits between the two teaching wings above the water.",
+        "hi": "गाँव से प्रवेश कर ऊपरी तल पर रहें। मकबरा पानी के ऊपर मदरसे की दोनों शाखाओं के बीच है।"
+      }
+    },
+    "route": {
+      "en": [
+        "Cross the grass towards the domed pavilions.",
+        "Trace the madrasa wall to the tomb of Firuz Shah.",
+        "Return along the open gallery, pausing for a view across the tank."
+      ],
+      "hi": [
+        "लॉन से गुम्बददार मंडपों की ओर बढ़ें।",
+        "मदरसे की दीवार के साथ फ़िरोज़ शाह के मकबरे तक जाएँ।",
+        "खुले बरामदे से हौज़ के पार का दृश्य देखते हुए लौटें।"
+      ]
+    }
+  },
+  {
+    "slug": "lotus-temple",
+    "group": "south",
+    "image": "/assets/nearby/lotus-temple.webp",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:LotusDelhi.jpg",
+    "source": "https://bahaihouseofworship.in/plan-a-visit/",
+    "reference": "https://bahaihouseofworship.in/plan-a-visit/",
+    "stewardshipSource": "https://bahaihouseofworship.in/plan-a-visit/",
+    "duration": "45–75",
+    "hoursSource": null,
+    "entrySource": null,
+    "name": {
+      "en": "Lotus Temple",
+      "hi": "कमल मंदिर"
+    },
+    "displayAddress": {
+      "en": "Bahapur, Kalkaji",
+      "hi": "बहापुर, कालकाजी"
+    },
+    "kind": {
+      "en": "Bahá’í House of Worship",
+      "hi": "बहाई उपासना मंदिर"
+    },
+    "about": {
+      "en": "The white petals change shape as you walk past the pools. Inside, the focus shifts to a shared silence beneath the high roof.",
+      "hi": "कुंडों के पास चलते हुए सफ़ेद पंखुड़ियों का आकार बदलता दिखता है। भीतर ऊँची छत के नीचे सभी लोग साथ मौन बैठते हैं।"
+    },
+    "history": {
+      "en": "Opened in 1986, the temple was designed by Fariborz Sahba. Twenty-seven marble-clad petals form nine groups around a single hall open to people of every faith.",
+      "hi": "1986 में खुले मंदिर के वास्तुकार फ़रीबर्ज़ सहबा थे। संगमरमर से ढकी सत्ताईस पंखुड़ियाँ नौ समूहों में एक सभागार को घेरती हैं जहाँ हर धर्म के लोग आ सकते हैं।"
+    },
+    "lookFor": {
+      "en": "Look for the lower petals that shelter the entrances. Once seated, follow the daylight between the taller inner shells.",
+      "hi": "प्रवेश को छाया देने वाली निचली पंखुड़ियाँ देखें। बैठने पर ऊँची भीतरी पंखुड़ियों के बीच से आती रोशनी पर ध्यान दें।"
+    },
+    "visitTip": {
+      "en": "Leave shoes in the shoe room. During a prayer service the exit stays closed for about 10–15 minutes, so decide whether to join before entering.",
+      "hi": "जूते जूताघर में रखें। प्रार्थना के दौरान निकास लगभग 10–15 मिनट बंद रहता है। भीतर जाने से पहले तय करें कि पूरे समय बैठ सकते हैं या नहीं।"
+    },
+    "manager": {
+      "en": "Bahá’í House of Worship, New Delhi",
+      "hi": "बहाई उपासना मंदिर, नई दिल्ली"
+    },
+    "stewardship": {
+      "en": "The temple team schedules prayers and group appointments. Rain or heavy crowds can interrupt hall access.",
+      "hi": "मंदिर प्रबंधन प्रार्थना और समूहों का समय तय करता है। बारिश या अधिक भीड़ में सभागार में प्रवेश रुक सकता है।"
+    },
+    "hours": {
+      "en": "Tuesday to Sunday 08:30–17:00. Closed Monday. Prayer services at 10:00, 12:00, 15:00 and 17:00.",
+      "hi": "मंगलवार से रविवार 08:30–17:00। सोमवार बंद। प्रार्थना 10:00, 12:00, 15:00 और 17:00 बजे।"
+    },
+    "tickets": {
+      "en": "Free admission. For groups of ten or more, request a weekday appointment at least three days ahead. Appointments exclude public holidays.",
+      "hi": "प्रवेश निःशुल्क। दस या अधिक लोगों के लिए कम से कम तीन दिन पहले कार्यदिवस का समय माँगें। सार्वजनिक अवकाश पर नियुक्ति नहीं होती।"
+    },
+    "transit": {
+      "en": "From Kalkaji Mandir on the Violet or Magenta Line, follow signs for the temple for roughly 500 metres. Okhla NSIC is another approach.",
+      "hi": "वायलेट या मैजेंटा लाइन के कालकाजी मंदिर स्टेशन से संकेतों के साथ लगभग 500 मीटर चलें। ओखला एनएसआईसी से भी पहुँच सकते हैं।"
+    },
+    "photoTip": {
+      "en": "Use the approach path for a symmetrical view of the petals.",
+      "hi": "रास्ते के बीच से पंखुड़ियों की सममित तस्वीर लें।"
+    },
+    "photoExtra": {
+      "en": "Take reflection shots outside. Photography stops at the prayer hall and information centre.",
+      "hi": "प्रतिबिंब की तस्वीर बाहर लें। प्रार्थना कक्ष और सूचना केंद्र में फ़ोटो लेना मना है।"
+    },
+    "address": "Bahapur, Kalkaji",
+    "mapQuery": "Lotus Temple, Bahapur, Kalkaji",
+    "visitorQuestion": {
+      "question": {
+        "en": "Can I sit quietly between services?",
+        "hi": "क्या दो प्रार्थनाओं के बीच मौन बैठ सकते हैं?"
+      },
+      "answer": {
+        "en": "Yes. Follow the ushers to a seat and save conversation for the gardens outside.",
+        "hi": "हाँ। सेवकों के संकेत पर बैठें और बातचीत बाहर बगीचे में करें।"
+      }
+    },
+    "route": {
+      "en": [
+        "Pause on the garden approach before joining the queue.",
+        "Deposit footwear and silence your phone before entering.",
+        "Collect shoes and look back across the pools on your way out."
+      ],
+      "hi": [
+        "कतार में लगने से पहले बगीचे के रास्ते पर रुकें।",
+        "जूते जमा करके फ़ोन की आवाज़ बंद करें।",
+        "जूते लेकर लौटते समय कुंडों के पार मंदिर को फिर देखें।"
+      ]
+    }
   }
 ]
