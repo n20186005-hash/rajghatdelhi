@@ -178,5 +178,35 @@
     "next": "hauz-khas-fort",
     "en": "After the quiet hall, take the Magenta Line towards IIT Delhi. Reach the village in time to see the old reservoir before sunset.",
     "hi": "शांत सभागार से निकलकर मैजेंटा लाइन से आईआईटी दिल्ली जाएँ। सूर्यास्त से पहले पुराना जलाशय देखने के लिए गाँव पहुँचें।"
+  },
+  "national-rail-museum": {
+    "next": "sarojini-nagar-market",
+    "en": "Take an auto to Sarojini Nagar after the museum. Leave clothing purchases to the end so you have both hands free in the yard.",
+    "hi": "संग्रहालय से सरोजिनी नगर तक ऑटो लें। कपड़ों की ख़रीदारी अंत में रखने से रेल प्रांगण में दोनों हाथ खाली रहेंगे।"
+  },
+  "dilli-haat-ina": {
+    "next": "sarojini-nagar-market",
+    "en": "For a two-market day, use the Pink Line between INA and Sarojini Nagar. Buy fragile crafts at the final stop and keep them apart from food containers.",
+    "hi": "दोनों बाज़ारों के बीच पिंक लाइन लें। नाज़ुक शिल्प आख़िरी पड़ाव पर खरीदें और खाने के डिब्बों से अलग रखें।"
+  },
+  "nehru-planetarium": {
+    "next": "pradhanmantri-sangrahalaya",
+    "en": "Use the gap before your show for a short look at Teen Murti Bhavan only if you already have museum access. Otherwise start the museum after the screening.",
+    "hi": "संग्रहालय में प्रवेश पहले से मिला हो तभी प्रदर्शन से पहले तीन मूर्ति भवन की छोटी सैर करें। वरना प्रदर्शन के बाद संग्रहालय जाएँ।"
+  },
+  "pradhanmantri-sangrahalaya": {
+    "next": "nehru-planetarium",
+    "en": "For an afternoon sky show, leave the last gallery half an hour before it starts. Follow the planetarium signs within the grounds and confirm seats at its counter.",
+    "hi": "दोपहर के आकाश प्रदर्शन से आधा घंटा पहले आख़िरी दीर्घा छोड़ें। परिसर में तारामंडल के संकेतों पर चलकर उसकी खिड़की पर सीट की पुष्टि करें।"
+  },
+  "khan-market": {
+    "next": "lodhi-garden",
+    "en": "Take an auto to the Lodhi Garden entrance on Lodhi Road after lunch. If daylight is short, visit the tombs first and return here for dinner.",
+    "hi": "भोजन के बाद लोदी रोड पर लोदी गार्डन के द्वार तक ऑटो लें। उजाला कम हो तो पहले मकबरे देखें और रात के खाने पर यहाँ लौटें।"
+  },
+  "sarojini-nagar-market": {
+    "next": "dilli-haat-ina",
+    "en": "Ride one stop on the Pink Line to Dilli Haat–INA for regional food. Finish buying clothes first so you can compare them in daylight.",
+    "hi": "क्षेत्रीय भोजन के लिए पिंक लाइन पर एक स्टेशन आगे दिल्ली हाट–आईएनए जाएँ। कपड़े पहले ख़रीदें ताकि दिन के उजाले में तुलना कर सकें।"
   }
 }

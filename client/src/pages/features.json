@@ -1,0 +1,346 @@
+{
+  "national-rail-museum": {
+    "stops": [
+      {
+        "title": {
+          "en": "Follow a steam engine’s wheels",
+          "hi": "भाप के इंजन के पहिए देखें"
+        },
+        "body": {
+          "en": "From the path trace the long coupling rod between the large wheels. Compare their diameter with the smaller wheels under a carriage.",
+          "hi": "रास्ते से बड़े पहियों को जोड़ती लंबी छड़ देखें। इनका व्यास सवारी डिब्बे के नीचे के छोटे पहियों से मिलाएँ।"
+        }
+      },
+      {
+        "title": {
+          "en": "Find the Patiala monorail",
+          "hi": "पटियाला मोनोरेल खोजें"
+        },
+        "body": {
+          "en": "Look low down for the broad wheel set to one side. It kept the vehicle balanced while the main wheels followed a single rail.",
+          "hi": "नीचे एक तरफ़ लगा चौड़ा पहिया देखें। मुख्य पहिए एक पटरी पर चलते थे और बगल का पहिया संतुलन बनाए रखता था।"
+        }
+      },
+      {
+        "title": {
+          "en": "Read the windows of a saloon",
+          "hi": "सैलून की खिड़कियों पर ध्यान दें"
+        },
+        "body": {
+          "en": "Follow the changes in window spacing along a royal carriage. Use its label to work out where private rooms and shared spaces were divided.",
+          "hi": "शाही डिब्बे के साथ चलते हुए खिड़कियों के बीच बदलती दूरी देखें। परिचय पट्ट से निजी कमरों और साझा हिस्सों की जगह पहचानें।"
+        }
+      }
+    ],
+    "when": {
+      "en": "Arrive near 10:00 on a weekday for the lower fare and a cooler yard. In summer put the indoor displays last. The 16:30 cutoff leaves just half an hour before closing.",
+      "hi": "कम किराए और ठंडे प्रांगण के लिए कार्यदिवस में 10 बजे पहुँचें। गर्मियों में भीतर की दीर्घाएँ अंत में रखें। 16:30 के अंतिम प्रवेश पर सिर्फ़ आधा घंटा मिलता है।"
+    },
+    "budget": {
+      "en": "With an hour, keep the engines and monorail. A second hour gives you room for the galleries or a ride. Reserve another half hour for both.",
+      "hi": "एक घंटे में इंजन और मोनोरेल रखें। दूसरे घंटे में दीर्घाएँ या सवारी जोड़ें। दोनों के लिए आधा घंटा और रखें।"
+    },
+    "worth": {
+      "en": "Children who enjoy moving trains will get most from a booked ride. For industrial design, the stationary exhibits reward more time than the simulator.",
+      "hi": "चलती रेल पसंद करने वाले बच्चों के लिए सवारी चुनें। औद्योगिक डिज़ाइन में रुचि हो तो सिम्युलेटर से अधिक समय खड़े वाहनों को दें।"
+    },
+    "extra": {
+      "question": {
+        "en": "Can I expect the historic monorail to run?",
+        "hi": "क्या ऐतिहासिक मोनोरेल की सवारी मिलती है?"
+      },
+      "answer": {
+        "en": "Plan to see it as an exhibit. For a ride, ask specifically for the Joy Train at the ticket office.",
+        "hi": "इसे प्रदर्शनी में देखने की योजना बनाएँ। सवारी के लिए टिकट कक्ष में छोटी आनंद रेल के बारे में पूछें।"
+      }
+    },
+    "photo": "/assets/nearby/patiala-monorail.webp",
+    "credit": "https://commons.wikimedia.org/wiki/File:Patiala_State_Monorail_System.jpg",
+    "fares": {
+      "en": "The Joy Train costs the same as a second entry ticket for your category. The diesel simulator is ₹200 on weekdays and ₹300 on weekends or holidays for domestic visitors, ₹300 and ₹400 respectively for international visitors. For two Indian adults and one child aged 3–12, weekday admission plus the train totals ₹260.",
+      "hi": "छोटी रेल का किराया आपकी श्रेणी के प्रवेश टिकट के बराबर है। डीज़ल सिम्युलेटर के लिए भारतीय आगंतुक कार्यदिवस पर ₹200 और सप्ताहांत या छुट्टी पर ₹300 देते हैं। विदेशी आगंतुकों के लिए क्रमशः ₹300 और ₹400 हैं। दो भारतीय वयस्कों और 3–12 वर्ष के एक बच्चे का कार्यदिवस में प्रवेश और छोटी रेल का कुल खर्च ₹260 है।"
+    }
+  },
+  "dilli-haat-ina": {
+    "stops": [
+      {
+        "title": {
+          "en": "Compare two textiles",
+          "hi": "दो कपड़ों का अंतर पहचानें"
+        },
+        "body": {
+          "en": "Ask to see the reverse of a patterned cloth. Trace a repeated motif to find where the weave changes or the printed block begins again.",
+          "hi": "बूटेदार कपड़े का पिछला भाग दिखाने को कहें। दोहराते बूटे से बुनाई का बदलाव या छापे की अगली शुरुआत पहचानें।"
+        }
+      },
+      {
+        "title": {
+          "en": "Pause at the small objects",
+          "hi": "छोटी कृतियों के पास रुकें"
+        },
+        "body": {
+          "en": "Compare the underside of two clay figures or carved boxes. Ask which parts were shaped by hand and how the surface was finished.",
+          "hi": "मिट्टी की दो मूर्तियों या नक्काशीदार डिब्बों का निचला भाग देखें। पूछें कि कौन से हिस्से हाथ से गढ़े गए और सतह कैसे सँवारी गई।"
+        }
+      },
+      {
+        "title": {
+          "en": "Read the regional menus",
+          "hi": "क्षेत्रीय व्यंजनों की सूची पढ़ें"
+        },
+        "body": {
+          "en": "Walk past several counters before ordering. Pick a main course from one region and a shared snack from another, checking portions first.",
+          "hi": "ऑर्डर देने से पहले कई काउंटर देखें। मात्रा पूछकर एक क्षेत्र से मुख्य भोजन और दूसरे से बाँटकर खाने के लिए नाश्ता चुनें।"
+        }
+      }
+    ],
+    "when": {
+      "en": "Come at opening for conversations with sellers or around 17:00 for an early dinner. Most of the walk is outside, so a wet evening changes how long you can browse.",
+      "hi": "विक्रेताओं से बातचीत के लिए खुलते समय आएँ या जल्दी भोजन के लिए 17 बजे। अधिकतर सैर बाहर है इसलिए बारिश में कम समय रखें।"
+    },
+    "budget": {
+      "en": "Allow 45 minutes for one craft category, 75 minutes for a full browse and two hours with a meal and time to compare prices.",
+      "hi": "एक शिल्प के लिए 45 मिनट, पूरी सैर के लिए 75 मिनट और भोजन व दाम मिलाने के लिए दो घंटे रखें।"
+    },
+    "worth": {
+      "en": "Choose this market for gifts with a story and regional cooking. For everyday clothing on a tight budget, make Sarojini Nagar your longer stop.",
+      "hi": "शिल्प की कहानी वाले उपहार और क्षेत्रीय भोजन के लिए यह हाट चुनें। कम बजट में रोज़मर्रा के कपड़ों के लिए सरोजिनी नगर में अधिक समय रखें।"
+    },
+    "extra": {
+      "question": {
+        "en": "Is this the Pitampura venue?",
+        "hi": "क्या यह पीतमपुरा वाला हाट है?"
+      },
+      "answer": {
+        "en": "Choose INA on Sri Aurobindo Marg when booking transport. Pitampura and Janakpuri have separate grounds.",
+        "hi": "सवारी बुक करते समय श्री अरविंद मार्ग वाला आईएनए चुनें। पीतमपुरा और जनकपुरी के परिसर अलग हैं।"
+      }
+    },
+    "photo": "/assets/nearby/dilli-haat-crafts.webp",
+    "credit": "https://commons.wikimedia.org/wiki/File:Dilli_Haat.jpg"
+  },
+  "nehru-planetarium": {
+    "stops": [
+      {
+        "title": {
+          "en": "Read the entrance mural",
+          "hi": "प्रवेश का भित्तिचित्र पढ़ें"
+        },
+        "body": {
+          "en": "Look at the painted instruments around the door. Ask children which shapes they associate with observing the sky and which with travelling through space.",
+          "hi": "दरवाज़े के आसपास बने यंत्र देखें। बच्चों से पूछें कि कौन सी आकृति आकाश देखने और कौन सी अंतरिक्ष यात्रा से जुड़ी लगती है।"
+        }
+      },
+      {
+        "title": {
+          "en": "Find a fixed point",
+          "hi": "एक स्थिर बिंदु खोजें"
+        },
+        "body": {
+          "en": "As the dome fills, choose one point near the horizon and another overhead. Notice how much of the projected sky you can follow without turning around.",
+          "hi": "गुम्बद पर आकाश उभरते समय क्षितिज के पास एक बिंदु और सिर के ऊपर दूसरा चुनें। देखें कि बिना मुड़े कितना आकाश देख सकते हैं।"
+        }
+      },
+      {
+        "title": {
+          "en": "Take a question outside",
+          "hi": "एक सवाल बाहर ले जाएँ"
+        },
+        "body": {
+          "en": "Before leaving, draw one star pattern from memory and compare it with a companion’s sketch. Use a dated sky chart to see when it rises over Delhi.",
+          "hi": "जाने से पहले याद से तारों की आकृति बनाएँ और साथी के चित्र से मिलाएँ। तारीख़ वाला आकाश मानचित्र देखकर पता करें कि वह दिल्ली में कब उगती है।"
+        }
+      }
+    ],
+    "when": {
+      "en": "Choose 11:30 for an English visit before lunch or 13:30 for Hindi after an early meal. Check special programmes before committing to a return taxi.",
+      "hi": "भोजन से पहले अंग्रेज़ी के लिए 11:30 या जल्दी खाना खाकर हिंदी के लिए 13:30 चुनें। वापसी की टैक्सी तय करने से पहले विशेष कार्यक्रम देखें।"
+    },
+    "budget": {
+      "en": "Reserve an hour if you already have seats. Allow 90 minutes with children and more if you wait for the next language slot.",
+      "hi": "सीट तय हो तो एक घंटा रखें। बच्चों के साथ 90 मिनट और अगली भाषा के प्रदर्शन की प्रतीक्षा हो तो अधिक समय रखें।"
+    },
+    "worth": {
+      "en": "A good choice for children who can follow a narrated programme in darkness. If your group prefers to move at its own pace, the railway exhibits offer more freedom.",
+      "hi": "अँधेरे में वर्णन सुन सकने वाले बच्चों के लिए अच्छा विकल्प है। अपनी गति से घूमने वाले समूह को रेल प्रदर्शनी में अधिक आज़ादी मिलेगी।"
+    },
+    "extra": {
+      "question": {
+        "en": "Do I need a clear sky?",
+        "hi": "क्या आसमान साफ़ होना ज़रूरी है?"
+      },
+      "answer": {
+        "en": "The main show is projected indoors. Outdoor telescope events have their own weather requirements.",
+        "hi": "मुख्य प्रदर्शन भीतर गुम्बद पर होता है। बाहर दूरबीन से देखने के कार्यक्रम मौसम पर निर्भर हैं।"
+      }
+    }
+  },
+  "pradhanmantri-sangrahalaya": {
+    "stops": [
+      {
+        "title": {
+          "en": "Begin in the residence",
+          "hi": "निवास से शुरू करें"
+        },
+        "body": {
+          "en": "Look at the relationship between rooms for work and rooms for receiving visitors. Pick an object that shows how the building served both public and personal purposes.",
+          "hi": "काम के कमरों और आगंतुकों से मिलने की जगहों का संबंध देखें। ऐसी वस्तु चुनें जो भवन का सार्वजनिक और निजी उपयोग दिखाए।"
+        }
+      },
+      {
+        "title": {
+          "en": "Follow the constitutional story",
+          "hi": "संविधान की कहानी देखें"
+        },
+        "body": {
+          "en": "Read the dates on the early independence displays before moving into the individual galleries. This gives a reference point for later elections and changes of leadership.",
+          "hi": "अलग-अलग दीर्घाओं से पहले स्वतंत्रता के आरंभिक वर्षों की तारीख़ें पढ़ें। आगे चुनाव और नेतृत्व में बदलाव समझना आसान होगा।"
+        }
+      },
+      {
+        "title": {
+          "en": "Compare two administrations",
+          "hi": "दो कार्यकालों की तुलना करें"
+        },
+        "body": {
+          "en": "Choose a question about schools, agriculture or transport. Look for one speech and one photograph from different decades that address it.",
+          "hi": "विद्यालय, खेती या परिवहन पर एक प्रश्न चुनें। अलग दशकों का एक भाषण और एक तस्वीर खोजें जो उस प्रश्न से जुड़ते हों।"
+        }
+      }
+    ],
+    "when": {
+      "en": "Start at 10:00 for a quiet reading pace. For an afternoon arrival aim for 15:00 or earlier to leave three hours before closing.",
+      "hi": "आराम से पढ़ने के लिए 10 बजे शुरू करें। दोपहर में 15 बजे तक पहुँचें ताकि बंद होने में तीन घंटे बचें।"
+    },
+    "budget": {
+      "en": "Two hours cover the older rooms and a selection of galleries. Three hours suit visitors who want to hear speeches or compare several periods.",
+      "hi": "दो घंटे में पुराने कमरे और चुनी हुई दीर्घाएँ देख सकते हैं। भाषण सुनने या कई कालखंड मिलाने के लिए तीन घंटे रखें।"
+    },
+    "worth": {
+      "en": "This is a useful follow-up to Raj Ghat for the years after independence. For a closer look at Gandhi’s own writing and possessions, prioritise the museum opposite the memorial.",
+      "hi": "स्वतंत्रता के बाद के वर्ष समझने के लिए राजघाट के बाद यहाँ आएँ। गांधी की लिखावट और निजी वस्तुओं के लिए समाधि के सामने के संग्रहालय को प्राथमिकता दें।"
+    },
+    "extra": {
+      "question": {
+        "en": "Is the evening programme part of the gallery walk?",
+        "hi": "क्या शाम का कार्यक्रम दीर्घाओं की सैर में शामिल है?"
+      },
+      "answer": {
+        "en": "It takes place after daytime hours. Check the language, entry arrangements and start time separately before planning to stay.",
+        "hi": "यह दिन की सैर के बाद होता है। रुकने से पहले भाषा, प्रवेश और शुरुआत का समय अलग देखें।"
+      }
+    }
+  },
+  "khan-market": {
+    "stops": [
+      {
+        "title": {
+          "en": "Trace the outside row",
+          "hi": "बाहरी कतार देखें"
+        },
+        "body": {
+          "en": "Start at one end and note the shop numbers at the bend. They are easier to recognise on the way back than a restaurant sign seen from behind.",
+          "hi": "एक सिरे से चलकर मोड़ पर दुकानों के अंक लिखें। लौटते समय पीछे की ओर लगे रेस्तराँ के बोर्ड से इन्हें पहचानना आसान है।"
+        }
+      },
+      {
+        "title": {
+          "en": "Find a Delhi book",
+          "hi": "दिल्ली पर एक किताब खोजें"
+        },
+        "body": {
+          "en": "Ask a bookseller for a city history or illustrated map. Find Raj Ghat and compare its riverside position with the planned avenues near the market.",
+          "hi": "किताब विक्रेता से शहर का इतिहास या चित्रित नक्शा माँगें। राजघाट की नदी किनारे की स्थिति और बाज़ार के आसपास नियोजित सड़कों को मिलाएँ।"
+        }
+      },
+      {
+        "title": {
+          "en": "Walk the middle lane",
+          "hi": "बीच की गली में चलें"
+        },
+        "body": {
+          "en": "Look for narrow stairs between shops and read the menus at street level. Check which entrance serves your table before the group disperses.",
+          "hi": "दुकानों के बीच सँकरी सीढ़ियाँ पहचानें और नीचे ही भोजन सूची देखें। समूह अलग होने से पहले अपनी मेज़ का प्रवेश पता कर लें।"
+        }
+      }
+    ],
+    "when": {
+      "en": "Late morning works well for browsing before lunch. For an evening meal book a table first, then see which retailers are still open nearby.",
+      "hi": "दोपहर के खाने से पहले देर सुबह ख़रीदारी करें। शाम को पहले मेज़ बुक करें और फिर पास की खुली दुकानें देखें।"
+    },
+    "budget": {
+      "en": "An hour covers the shops and coffee. For a sit-down lunch allow another 40 minutes, especially with a group.",
+      "hi": "दुकानों और कॉफ़ी के लिए एक घंटा रखें। समूह के साथ बैठकर भोजन करना हो तो 40 मिनट और दें।"
+    },
+    "worth": {
+      "en": "Choose Khan Market for book browsing and a planned meal. For bargaining over clothing and a wider range of street stalls, head to Sarojini Nagar.",
+      "hi": "किताबों और तय भोजन के लिए ख़ान मार्केट चुनें। कपड़ों पर मोलभाव और सड़क की अधिक दुकानों के लिए सरोजिनी नगर जाएँ।"
+    },
+    "extra": {
+      "question": {
+        "en": "How do I find a friend in the parallel lanes?",
+        "hi": "समानांतर गलियों में साथी से कैसे मिलें?"
+      },
+      "answer": {
+        "en": "Agree on a ground-floor storefront and say whether it faces the road or the inner lane. Share a photograph of its number.",
+        "hi": "भूतल की दुकान तय करें और बताएँ कि वह सड़क पर है या अंदर की गली में। उसके अंक की तस्वीर भेजें।"
+      }
+    }
+  },
+  "sarojini-nagar-market": {
+    "stops": [
+      {
+        "title": {
+          "en": "Compare the first two racks",
+          "hi": "पहली दो कतारें मिलाएँ"
+        },
+        "body": {
+          "en": "Note the fabric and asking price for a similar piece at two stalls before bargaining. Hold the cloth up to daylight to reveal thin patches.",
+          "hi": "मोलभाव से पहले दो दुकानों पर मिलते-जुलते कपड़े की सामग्री और दाम देखें। दिन की रोशनी में कपड़ा उठाकर पतले हिस्से पहचानें।"
+        }
+      },
+      {
+        "title": {
+          "en": "Inspect the finishing",
+          "hi": "सिलाई और किनारे जाँचें"
+        },
+        "body": {
+          "en": "Turn the piece inside out. Check the underarm seams, zipper and buttonholes, then lay it flat to see whether the side seams twist.",
+          "hi": "कपड़ा उलटकर बगल की सिलाई, ज़िप और बटन के काज देखें। समतल रखकर जाँचें कि किनारों की सिलाई घूम तो नहीं रही।"
+        }
+      },
+      {
+        "title": {
+          "en": "Leave room for Babu Market",
+          "hi": "बाबू मार्केट के लिए समय बचाएँ"
+        },
+        "body": {
+          "en": "Follow the fixed shopfronts to the sweet sellers. A short stop here gives you a chance to check your purchases before leaving the neighbourhood.",
+          "hi": "पक्की दुकानों के साथ मिठाई वालों तक चलें। यहाँ रुककर इलाक़ा छोड़ने से पहले ख़रीदा सामान जाँच सकते हैं।"
+        }
+      }
+    ],
+    "when": {
+      "en": "Try late morning Tuesday to Friday. Daylight makes fabric flaws easier to see. Save the busiest weekend hours for a short visit with a clear list.",
+      "hi": "मंगलवार से शुक्रवार देर सुबह आएँ। दिन के उजाले में कपड़े के दोष आसानी से दिखते हैं। सप्ताहांत की भीड़ में छोटी सूची लेकर आएँ।"
+    },
+    "budget": {
+      "en": "For a single item allow 45 minutes. A relaxed comparison across several lanes takes 75–120 minutes including a snack.",
+      "hi": "एक चीज़ के लिए 45 मिनट रखें। कई गलियों में आराम से तुलना और नाश्ते के लिए 75–120 मिनट दें।"
+    },
+    "worth": {
+      "en": "Best for shoppers happy to inspect every seam. For a gift whose materials and maker matter more than price, keep more time for Dilli Haat.",
+      "hi": "हर सिलाई जाँचने में रुचि रखने वालों के लिए अच्छा है। उपहार में दाम से अधिक सामग्री और शिल्पकार महत्वपूर्ण हों तो दिल्ली हाट के लिए अधिक समय रखें।"
+    },
+    "extra": {
+      "question": {
+        "en": "Can I exchange a purchase later?",
+        "hi": "क्या बाद में सामान बदल सकते हैं?"
+      },
+      "answer": {
+        "en": "Agree on the deadline and condition with the seller, ask for a receipt and note the stall number before leaving.",
+        "hi": "विक्रेता से समयसीमा और शर्त तय करें। रसीद माँगें और जाने से पहले दुकान का अंक लिखें।"
+      }
+    }
+  }
+}

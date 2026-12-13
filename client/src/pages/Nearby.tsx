@@ -1,3 +1,4 @@
+import features from "./features.json";
 import walks from "./walks.json";
 import { useState, type ReactNode } from "react";
 import { ArrowUpRight, Menu, X } from "lucide-react";
@@ -116,6 +117,20 @@ const groups: Record<
   string,
   { name: LocalText; stay: LocalText; advice: LocalText }
 > = {
+  circuit: {
+    name: {
+      en: "Teen Murti, Chanakyapuri and the markets of South Delhi",
+      hi: "तीन मूर्ति, चाणक्यपुरी और दक्षिण दिल्ली के बाज़ार",
+    },
+    stay: {
+      en: "For an early museum visit, stay near Teen Murti or Chanakyapuri. For shopping days, a base near the Yellow Line gives easy access to INA and the Pink Line interchange.",
+      hi: "सुबह संग्रहालय जाना हो तो तीन मूर्ति या चाणक्यपुरी के पास ठहरें। ख़रीदारी के लिए येलो लाइन के पास रहने से आईएनए और पिंक लाइन तक पहुँचना आसान है।",
+    },
+    advice: {
+      en: "Save the entrance pin for your return.",
+      hi: "वापसी के लिए द्वार का पता सहेजें।",
+    },
+  },
   memorial: {
     name: {
       en: "Gandhi and the Raj Ghat area",
@@ -235,11 +250,21 @@ function Pass({ lang }: { lang: Language }) {
           : "For 11 monuments including Red Fort, Qutub Minar, Hauz Khas, Humayun’s Tomb, Jantar Mantar, Purana Qila, Feroz Shah Kotla and Safdarjung’s Tomb, the India Biennale Pass replaces ordinary tickets during these dates. ₹100 covers one day and ₹200 covers three days."}
       </p>
       <a href="https://asi.gov.in/admin/whatsnew/download/1172">
-        {lang === "hi" ? "आधिकारिक आदेश" : "ASI order"} ↗
+        {lang === "hi" ? "आधिकारिक आदेश" : "ASI order"}{" "}
+        <ArrowUpRight
+          aria-hidden="true"
+          size={15}
+          style={{ display: "inline-block", verticalAlign: "middle" }}
+        />
       </a>{" "}
       ·{" "}
       <a href="https://indiabiennale.culture.gov.in/booking-ticket/book">
-        {lang === "hi" ? "पास लें" : "Get a pass"} ↗
+        {lang === "hi" ? "पास लें" : "Get a pass"}{" "}
+        <ArrowUpRight
+          aria-hidden="true"
+          size={15}
+          style={{ display: "inline-block", verticalAlign: "middle" }}
+        />
       </a>
     </aside>
   );
@@ -261,6 +286,7 @@ function DelhiGuide({ lang }: { lang: Language }) {
     "mehrauli-archaeological-park",
     "hauz-khas-fort",
     "lotus-temple",
+    ...Object.keys(features),
   ];
   const questions = [
     [
@@ -341,14 +367,19 @@ function DelhiGuide({ lang }: { lang: Language }) {
           className="text-link"
           href="https://maps.app.goo.gl/b5CCohyNbxtyL6DH8"
         >
-          {t("Raj Ghat on the map", "नक्शे पर राजघाट")} ↗
+          {t("Raj Ghat on the map", "नक्शे पर राजघाट")}{" "}
+          <ArrowUpRight
+            aria-hidden="true"
+            size={15}
+            style={{ display: "inline-block", verticalAlign: "middle" }}
+          />
         </a>
       </GuideSection>
       <GuideSection
         id="best"
         title={t(
-          "13 things to do in Delhi from Raj Ghat",
-          "राजघाट से दिल्ली में करने लायक 13 चीज़ें"
+          "19 things to do in Delhi from Raj Ghat",
+          "राजघाट से दिल्ली में करने लायक 19 चीज़ें"
         )}
       >
         {stops.map((slug, i) => {
@@ -357,7 +388,12 @@ function DelhiGuide({ lang }: { lang: Language }) {
             <article className="choice" key={slug}>
               <h3>
                 <a href={nearbyPath(lang, slug)}>
-                  {i + 1}. {x.name[lang]} ↗
+                  {i + 1}. {x.name[lang]}{" "}
+                  <ArrowUpRight
+                    aria-hidden="true"
+                    size={15}
+                    style={{ display: "inline-block", verticalAlign: "middle" }}
+                  />
                 </a>
               </h3>
               <img src={x.image} alt={x.name[lang]} loading="lazy" />
@@ -366,7 +402,12 @@ function DelhiGuide({ lang }: { lang: Language }) {
                 {x.transit?.[lang] || x.route[lang][0]} {x.visitTip[lang]}
               </p>
               <a className="text-link" href={mapsLink(x)}>
-                {x.duration} {labels[lang].minutes} · {labels[lang].map} ↗
+                {x.duration} {labels[lang].minutes} · {labels[lang].map}{" "}
+                <ArrowUpRight
+                  aria-hidden="true"
+                  size={15}
+                  style={{ display: "inline-block", verticalAlign: "middle" }}
+                />
               </a>
             </article>
           );
@@ -419,6 +460,30 @@ function DelhiGuide({ lang }: { lang: Language }) {
           {t(
             "Pair Qutub Minar with Mehrauli for a morning on foot, changing gates by auto. For less time on uneven paths, begin at the Lotus Temple and take the Magenta Line from Kalkaji Mandir to IIT Delhi for lunch in Hauz Khas Village and an afternoon overlooking the tank.",
             "सुबह पैदल घूमने के लिए क़ुतुब मीनार और महरौली चुनें। दोनों द्वारों के बीच ऑटो लें। ऊबड़-खाबड़ रास्तों से बचना हो तो कमल मंदिर से शुरू कर कालकाजी मंदिर से मैजेंटा लाइन पर आईआईटी दिल्ली जाएँ। हौज़ ख़ास गाँव में भोजन करके दोपहर जलाशय के पास बिताएँ।"
+          )}
+        </p>
+        <h3>
+          {t(
+            "A museum morning and two markets",
+            "सुबह संग्रहालय और फिर दो बाज़ार"
+          )}
+        </h3>
+        <p>
+          {t(
+            "Start at the National Rail Museum at 10:00, then take an auto to Sarojini Nagar. After shopping, travel one stop on the Pink Line to Dilli Haat–INA for lunch. On Monday, skip the closed rail museum and Sarojini Nagar and go straight to the craft stalls at 11:00.",
+            "सुबह 10 बजे राष्ट्रीय रेल संग्रहालय से शुरू करें। ऑटो से सरोजिनी नगर जाकर ख़रीदारी करें और पिंक लाइन पर एक स्टेशन आगे दिल्ली हाट–आईएनए में भोजन करें। सोमवार को रेल संग्रहालय और सरोजिनी नगर बंद रहते हैं इसलिए सीधे 11 बजे शिल्प बाज़ार जाएँ।"
+          )}
+        </p>
+        <h3>
+          {t(
+            "Teen Murti with a fixed show time",
+            "तय प्रदर्शन के साथ तीन मूर्ति"
+          )}
+        </h3>
+        <p>
+          {t(
+            "For the 13:30 Hindi sky show, reach the museum at opening and leave the galleries by 13:00. For English, choose the 15:00 screening and allow time to eat first. Continue to Khan Market for books and an early dinner.",
+            "13:30 के हिंदी प्रदर्शन के लिए संग्रहालय खुलते ही पहुँचें और 13 बजे तक दीर्घाओं से निकलें। अंग्रेज़ी के लिए 15 बजे का प्रदर्शन चुनें और पहले भोजन का समय रखें। फिर किताबों और जल्दी रात के खाने के लिए ख़ान मार्केट जाएँ।"
           )}
         </p>
       </GuideSection>
@@ -505,10 +570,15 @@ export default function Nearby({
   const homePath = lang === "hi" ? "/" : "/en/";
   const other = lang === "hi" ? "en" : "hi";
   const walk = walks[slug as keyof typeof walks];
+  const feature = features[slug as keyof typeof features];
+  const label = (en: string, hi: string) => (lang === "hi" ? hi : en);
   const cover = place ?? attractions[0];
   const related = place
     ? attractions
         .filter(item => item.group === place.group && item.slug !== slug)
+        .sort(
+          (a, b) => Number(b.slug === walk.next) - Number(a.slug === walk.next)
+        )
         .slice(0, 3)
     : [];
   const source = place?.source;
@@ -534,7 +604,14 @@ export default function Nearby({
           <a href={homePath}>{t.home}</a>
           <a href={nearbyPath(lang)}>{t.nearby}</a>
           <a className="language" href={nearbyPath(other, slug)} lang={other}>
-            {lang === "hi" ? "English" : "हिन्दी"} <span>↗</span>
+            {lang === "hi" ? "English" : "हिन्दी"}{" "}
+            <span>
+              <ArrowUpRight
+                aria-hidden="true"
+                size={15}
+                style={{ display: "inline-block", verticalAlign: "middle" }}
+              />
+            </span>
           </a>
         </nav>
         <button
@@ -573,13 +650,21 @@ export default function Nearby({
                 </a>
                 {place.rating ? (
                   <a className="text-link" href={place.rating.source}>
-                    Google Maps · {place.rating.value} (
-                    {place.rating.count.toLocaleString(lang)}) · Wanderlog ·{" "}
-                    {place.rating.date}
+                    {label("Google Maps", "गूगल मैप्स")} · {place.rating.value}{" "}
+                    ({place.rating.count.toLocaleString(lang)}) ·{" "}
+                    {label("Wanderlog", "वांडरलॉग")} · {place.rating.date}
                   </a>
                 ) : (
                   <a className="text-link" href={map}>
-                    {t.reviewLink} ↗
+                    {t.reviewLink}{" "}
+                    <ArrowUpRight
+                      aria-hidden="true"
+                      size={15}
+                      style={{
+                        display: "inline-block",
+                        verticalAlign: "middle",
+                      }}
+                    />
                   </a>
                 )}
                 <a className="text-link" href="#opening-hours">
@@ -590,7 +675,7 @@ export default function Nearby({
             {!place && (
               <nav className="hero-actions">
                 <a className="button-primary" href="#best">
-                  {lang === "hi" ? "13 पड़ाव" : "13 highlights"}
+                  {lang === "hi" ? "19 पड़ाव" : "19 highlights"}
                 </a>
                 <a className="text-link" href="#routes">
                   {lang === "hi" ? "यात्रा क्रम" : "Itineraries"} ↓
@@ -611,14 +696,15 @@ export default function Nearby({
         </section>
         {place ? (
           <>
-            <GuideSection id="explore" title={t.explore}>
+            <GuideSection
+              id="explore"
+              title={label(
+                "Why visit " + place.name.en + "?",
+                place.name.hi + " क्यों जाएँ?"
+              )}
+            >
               <p>{place.about[lang]}</p>
-            </GuideSection>
-            <GuideSection id="visit-tips" title={t.visitTips}>
-              <p>{place.visitTip[lang]}</p>
-            </GuideSection>
-            <GuideSection id="highlights" title={t.highlights}>
-              <p>{place.lookFor[lang]}</p>
+              <p id="discover">{place.history[lang]}</p>
             </GuideSection>
             <section
               className="section nearby-section guide-about"
@@ -632,7 +718,15 @@ export default function Nearby({
                 <p>
                   {place.stewardship[lang]}{" "}
                   <a className="text-link" href={place.stewardshipSource}>
-                    {t.managementSource} ↗
+                    {t.managementSource}{" "}
+                    <ArrowUpRight
+                      aria-hidden="true"
+                      size={15}
+                      style={{
+                        display: "inline-block",
+                        verticalAlign: "middle",
+                      }}
+                    />
                   </a>
                 </p>
               </div>
@@ -679,19 +773,132 @@ export default function Nearby({
                   <tr>
                     <th scope="row">{t.tickets}</th>
                     <td>
-                      <a href="#entry">{tickets ?? t.officialTickets}</a>
+                      <a href="#entry">
+                        {passSites.has(place.slug)
+                          ? label(
+                              "See pass dates and regular entry",
+                              "पास की तिथियाँ और सामान्य प्रवेश देखें"
+                            )
+                          : (tickets ?? t.officialTickets)}
+                      </a>
                     </td>
                   </tr>
                 </tbody>
               </table>
             </section>
-            <GuideSection id="opening-hours" title={t.hours}>
+
+            {feature && (
+              <GuideSection
+                id="best"
+                title={label("Three things to look for", "तीन ख़ास आकर्षण")}
+              >
+                {feature.stops.map((v, i) => (
+                  <article className="choice" key={v.title.en}>
+                    <h3>
+                      {i + 1}. {v.title[lang]}
+                    </h3>
+                    <p>{v.body[lang]}</p>
+                    {i === 1 && "photo" in feature && feature.photo && (
+                      <figure style={{ margin: 0 }}>
+                        <img
+                          loading="lazy"
+                          src={feature.photo}
+                          alt={v.title[lang]}
+                        />
+                        <figcaption>
+                          <a href={feature.credit}>
+                            {t.photoSource}{" "}
+                            <ArrowUpRight
+                              aria-hidden="true"
+                              size={15}
+                              style={{
+                                display: "inline-block",
+                                verticalAlign: "middle",
+                              }}
+                            />
+                          </a>
+                        </figcaption>
+                      </figure>
+                    )}
+                  </article>
+                ))}
+              </GuideSection>
+            )}
+            <GuideSection
+              id="highlights"
+              title={
+                feature
+                  ? label("An experience to try", "एक ख़ास अनुभव")
+                  : t.highlights
+              }
+            >
+              <p>{place.lookFor[lang]}</p>
+            </GuideSection>
+            <GuideSection id="walking-route" title={t.route}>
+              {place.route[lang].map((step, i) => (
+                <article key={step}>
+                  <h3>
+                    {label("Step", "चरण")} {i + 1}
+                  </h3>
+                  <p>{step}</p>
+                </article>
+              ))}
+            </GuideSection>
+            <GuideSection
+              id="pair"
+              title={
+                lang === "hi"
+                  ? "आगे कहाँ जाएँ?"
+                  : "What to pair with this visit"
+              }
+            >
+              <p>{walk[lang]}</p>
+              <a className="text-link" href={nearbyPath(lang, walk.next)}>
+                {attractions.find(a => a.slug === walk.next)!.name[lang]}{" "}
+                <ArrowUpRight
+                  aria-hidden="true"
+                  size={15}
+                  style={{ display: "inline-block", verticalAlign: "middle" }}
+                />
+              </a>
+            </GuideSection>
+            <GuideSection
+              id="opening-hours"
+              title={
+                feature
+                  ? label(
+                      "Best time and opening hours",
+                      "आने का सही समय और खुलने के घंटे"
+                    )
+                  : t.hours
+              }
+            >
+              {feature && <p>{feature.when[lang]}</p>}
               {hours && <p>{hours}</p>}
               <a
                 className="text-link"
                 href={place.hoursSource ?? source ?? place.reference}
               >
-                {t.officialHours} ↗
+                {t.officialHours}{" "}
+                <ArrowUpRight
+                  aria-hidden="true"
+                  size={15}
+                  style={{ display: "inline-block", verticalAlign: "middle" }}
+                />
+              </a>
+            </GuideSection>
+            <GuideSection id="travel" title={t.travel}>
+              <p>{place.transit?.[lang] ?? t.travelIntro}</p>
+              <a
+                className="text-link"
+                href="https://www.delhitourism.gov.in/itinerary/metro_itinerary.html"
+              >
+                {t.transitGuide}{" "}
+                <ArrowUpRight
+                  aria-hidden="true"
+                  size={15}
+                  style={{ display: "inline-block", verticalAlign: "middle" }}
+                />
               </a>
             </GuideSection>
             <GuideSection id="entry" title={t.tickets}>
@@ -705,53 +912,46 @@ export default function Nearby({
                   {tickets}
                 </p>
               )}
+              {feature && "fares" in feature && feature.fares && (
+                <p>{feature.fares[lang]}</p>
+              )}
               <a
                 className="text-link"
                 href={place.entrySource ?? source ?? place.reference}
               >
-                {t.officialTickets} ↗
+                {t.officialTickets}{" "}
+                <ArrowUpRight
+                  aria-hidden="true"
+                  size={15}
+                  style={{ display: "inline-block", verticalAlign: "middle" }}
+                />
               </a>
             </GuideSection>
-            <GuideSection id="travel" title={t.travel}>
-              <p>{place.transit?.[lang] ?? t.travelIntro}</p>
-              <a
-                className="text-link"
-                href="https://www.delhitourism.gov.in/itinerary/metro_itinerary.html"
-              >
-                {t.transitGuide} ↗
-              </a>
-            </GuideSection>
-            <GuideSection id="discover" title={t.culture}>
-              <p>{place.history[lang]}</p>
-            </GuideSection>
-            <GuideSection id="walking-route" title={t.route}>
-              <ol>
-                <li>{place.transit?.[lang] ?? t.travelIntro}</li>
-                {place.route[lang].map(step => (
-                  <li key={step}>{step}</li>
-                ))}
-              </ol>
-            </GuideSection>
-            <GuideSection
-              id="pair"
-              title={
-                lang === "hi"
-                  ? "आगे कहाँ जाएँ?"
-                  : "What to pair with this visit"
-              }
-            >
-              <p>{walk[lang]}</p>
-              <a className="text-link" href={nearbyPath(lang, walk.next)}>
-                {attractions.find(a => a.slug === walk.next)!.name[lang]} ↗
-              </a>
-            </GuideSection>
-            <GuideSection id="etiquette" title={t.etiquette}>
-              <p>{groups[place.group].advice[lang]}</p>
+
+            <GuideSection id="visit-tips" title={t.visitTips}>
+              <p>{place.visitTip[lang]}</p>
+              <p id="etiquette">{groups[place.group].advice[lang]}</p>
             </GuideSection>
             <GuideSection id="photo-spots" title={t.photo}>
               <p>{place.photoTip[lang]}</p>
               <p>{place.photoExtra[lang]}</p>
             </GuideSection>
+            {feature && (
+              <>
+                <GuideSection id="time-budget" title={t.timingQuestion}>
+                  <p>{feature.budget[lang]}</p>
+                </GuideSection>
+                <GuideSection
+                  id="worth"
+                  title={label(
+                    "Is it worth the trip?",
+                    "किसके लिए यह यात्रा फ़ायदेमंद है?"
+                  )}
+                >
+                  <p>{feature.worth[lang]}</p>
+                </GuideSection>
+              </>
+            )}
             <GuideSection id="stay" title={t.stay}>
               <p>{groups[place.group].stay[lang]}</p>
             </GuideSection>
@@ -763,15 +963,21 @@ export default function Nearby({
                 {place.rating && (
                   <p>
                     <a href={place.rating.source}>
-                      Google Maps · {place.rating.value} (
-                      {place.rating.count.toLocaleString(lang)}) · Wanderlog ·{" "}
-                      {place.rating.date}
+                      {label("Google Maps", "गूगल मैप्स")} ·{" "}
+                      {place.rating.value} (
+                      {place.rating.count.toLocaleString(lang)}) ·{" "}
+                      {label("Wanderlog", "वांडरलॉग")} · {place.rating.date}
                     </a>
                   </p>
                 )}
                 <p>{t.reviewTip}</p>
                 <a className="text-link" href={map}>
-                  {t.reviewLink} ↗
+                  {t.reviewLink}{" "}
+                  <ArrowUpRight
+                    aria-hidden="true"
+                    size={15}
+                    style={{ display: "inline-block", verticalAlign: "middle" }}
+                  />
                 </a>
               </div>
             </section>
@@ -784,11 +990,25 @@ export default function Nearby({
                   <summary>{place.visitorQuestion.question[lang]}</summary>
                   <p>{place.visitorQuestion.answer[lang]}</p>
                 </details>
+                {feature && (
+                  <details>
+                    <summary>{feature.extra.question[lang]}</summary>
+                    <p>{feature.extra.answer[lang]}</p>
+                  </details>
+                )}
                 <details>
                   <summary>{t.mapQuestion}</summary>
                   <p>
                     <a href={map}>
-                      {place.name[lang]} · {address} ↗
+                      {place.name[lang]} · {address}{" "}
+                      <ArrowUpRight
+                        aria-hidden="true"
+                        size={15}
+                        style={{
+                          display: "inline-block",
+                          verticalAlign: "middle",
+                        }}
+                      />
                     </a>
                   </p>
                 </details>
@@ -796,7 +1016,17 @@ export default function Nearby({
                   <summary>{t.accessQuestion}</summary>
                   <p>
                     {place.visitTip[lang]}{" "}
-                    <a href="#opening-hours">{t.hours} ↗</a>
+                    <a href="#opening-hours">
+                      {t.hours}{" "}
+                      <ArrowUpRight
+                        aria-hidden="true"
+                        size={15}
+                        style={{
+                          display: "inline-block",
+                          verticalAlign: "middle",
+                        }}
+                      />
+                    </a>
                   </p>
                 </details>
                 <details>
@@ -824,7 +1054,17 @@ export default function Nearby({
                         ? "बिएनाले पास की तिथियाँ देखें।"
                         : "Check the Biennale pass dates."
                       : tickets}{" "}
-                    <a href="#entry">{t.officialTickets} ↗</a>
+                    <a href="#entry">
+                      {t.officialTickets}{" "}
+                      <ArrowUpRight
+                        aria-hidden="true"
+                        size={15}
+                        style={{
+                          display: "inline-block",
+                          verticalAlign: "middle",
+                        }}
+                      />
+                    </a>
                   </p>
                 </details>
                 <details>
@@ -836,7 +1076,15 @@ export default function Nearby({
                         className="text-link"
                         href={nearbyPath(lang, item.slug)}
                       >
-                        {item.name[lang]} ↗
+                        {item.name[lang]}{" "}
+                        <ArrowUpRight
+                          aria-hidden="true"
+                          size={15}
+                          style={{
+                            display: "inline-block",
+                            verticalAlign: "middle",
+                          }}
+                        />
                       </a>
                     ))}
                   </p>
@@ -848,7 +1096,12 @@ export default function Nearby({
                 <h2>{t.location}</h2>
                 <p>{address}</p>
                 <a className="text-link" href={map}>
-                  {t.map} ↗
+                  {t.map}{" "}
+                  <ArrowUpRight
+                    aria-hidden="true"
+                    size={15}
+                    style={{ display: "inline-block", verticalAlign: "middle" }}
+                  />
                 </a>
               </div>
               <div className="nearby-list">
@@ -862,7 +1115,15 @@ export default function Nearby({
                 ))}
                 <article>
                   <a className="text-link" href={source ?? place.reference}>
-                    {t.sources} ↗
+                    {t.sources}{" "}
+                    <ArrowUpRight
+                      aria-hidden="true"
+                      size={15}
+                      style={{
+                        display: "inline-block",
+                        verticalAlign: "middle",
+                      }}
+                    />
                   </a>
                 </article>
               </div>
@@ -884,7 +1145,15 @@ export default function Nearby({
                         <div>
                           <h3>
                             <a href={nearbyPath(lang, item.slug)}>
-                              {item.name[lang]} ↗
+                              {item.name[lang]}{" "}
+                              <ArrowUpRight
+                                aria-hidden="true"
+                                size={15}
+                                style={{
+                                  display: "inline-block",
+                                  verticalAlign: "middle",
+                                }}
+                              />
                             </a>
                           </h3>
                           <p>{item.about[lang]}</p>

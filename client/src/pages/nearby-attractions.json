@@ -3262,5 +3262,557 @@
         "जूते लेकर लौटते समय कुंडों के पार मंदिर को फिर देखें।"
       ]
     }
+  },
+  {
+    "slug": "national-rail-museum",
+    "group": "circuit",
+    "duration": "90–150",
+    "image": "/assets/nearby/national-rail-museum.webp",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:MNR-Delhi-Mini-Train.JPG",
+    "source": "https://www.nrmindia.org/whereWhen",
+    "reference": "https://www.nrmindia.org/whereWhen",
+    "stewardshipSource": "https://www.nrmindia.org/whereWhen",
+    "hoursSource": null,
+    "entrySource": null,
+    "name": {
+      "en": "National Rail Museum",
+      "hi": "राष्ट्रीय रेल संग्रहालय"
+    },
+    "displayAddress": {
+      "en": "Chandra Gupta Marg, Chanakyapuri",
+      "hi": "चंद्रगुप्त मार्ग, चाणक्यपुरी"
+    },
+    "kind": {
+      "en": "Railway heritage museum",
+      "hi": "रेल विरासत संग्रहालय"
+    },
+    "manager": {
+      "en": "Indian Railways",
+      "hi": "भारतीय रेल"
+    },
+    "stewardship": {
+      "en": "Indian Railways preserves the historic vehicles here. The museum publishes separate fares for admission, the miniature train and simulators.",
+      "hi": "भारतीय रेल यहाँ ऐतिहासिक रेल वाहनों का संरक्षण करती है। संग्रहालय प्रवेश, छोटी रेल और सिम्युलेटर के किराए अलग प्रकाशित करता है।"
+    },
+    "hours": {
+      "en": "Tuesday–Sunday 10:00–17:00. Admission ends at 16:30. Check the holiday list before travelling.",
+      "hi": "मंगलवार से रविवार 10:00–17:00। अंतिम प्रवेश 16:30 बजे। निकलने से पहले छुट्टियों की सूची देखें।"
+    },
+    "tickets": {
+      "en": "Tuesday–Friday ₹50 for adults and ₹30 for ages 3–12. Weekends and open holidays ₹100 and ₹50. Foreign visitors pay ₹200 on weekdays or ₹400 on weekends and holidays. Rides cost extra.",
+      "hi": "मंगलवार से शुक्रवार वयस्क ₹50, 3–12 वर्ष के बच्चे ₹30। सप्ताहांत और खुले अवकाश के दिन क्रमशः ₹100 और ₹50। विदेशी आगंतुकों के लिए कार्यदिवस पर ₹200 और सप्ताहांत या छुट्टी पर ₹400। सवारी का शुल्क अलग है।"
+    },
+    "transit": {
+      "en": "From Raj Ghat take a cab to the gate beside the Bhutanese Embassy. By metro, travel to Sir M. Vishweshwaraiah Moti Bagh on the Pink Line and take an auto for the last leg.",
+      "hi": "राजघाट से भूटान दूतावास के पास वाले द्वार तक टैक्सी लें। मेट्रो से पिंक लाइन के सर एम. विश्वेश्वरैया मोती बाग़ स्टेशन तक आकर आगे ऑटो लें।"
+    },
+    "about": {
+      "en": "A royal saloon, a steam engine and a train balanced on a single running rail tell three different stories about travel in India. Start outdoors while the metalwork is easy to see in soft light.",
+      "hi": "शाही सैलून, भाप का इंजन और एक पटरी पर चलने वाली रेल भारत के सफ़र की तीन अलग कहानियाँ कहते हैं। सुबह की हल्की रोशनी में धातु के बारीक हिस्से देखने के लिए खुले प्रांगण से शुरू करें।"
+    },
+    "history": {
+      "en": "The museum opened in 1977. Its outdoor collection preserves vehicles at their original scale, while models indoors show how track gauges and operating systems varied across regional railways.",
+      "hi": "संग्रहालय 1977 में खुला। बाहर असली रेल वाहन हैं और भीतर मॉडल दिखाते हैं कि अलग क्षेत्रों में पटरियों की चौड़ाई और रेल संचालन के तरीके कैसे बदलते थे।"
+    },
+    "address": "Chandra Gupta Marg, Chanakyapuri",
+    "mapQuery": "National Rail Museum, Chandra Gupta Marg, Chanakyapuri",
+    "lookFor": {
+      "en": "Give each child a railway detective task. Find a builder’s plate, note its city and year, then hunt for a second engine from a different decade. Compare the names before looking at the model railway.",
+      "hi": "हर बच्चे को एक खोज सौंपें। निर्माता की पट्टिका से शहर और वर्ष लिखें और दूसरे दशक का इंजन खोजें। मॉडल रेल देखने से पहले दोनों नाम मिलाएँ।"
+    },
+    "route": {
+      "hi": [
+        "टिकट खिड़की पर छोटी रेल की अगली रवानगी पूछकर सवारी तय करें।",
+        "इंजनों की कतार से मोनोरेल तक चलें। सवारी वाले प्लेटफ़ॉर्म पर पहुँचने का समय बचाएँ।",
+        "अंत में अंदर की दीर्घा में उस वाहन का मॉडल खोजें जिसे बाहर देखा था।"
+      ],
+      "en": [
+        "At the ticket window decide whether to add the Joy Train and note its next departure.",
+        "Walk the outdoor line of engines towards the monorail, leaving time to reach the ride platform.",
+        "Finish in the indoor gallery by matching a model to a vehicle you saw outside."
+      ]
+    },
+    "visitTip": {
+      "en": "Photograph the departure board before walking away from the ticket desk. If the ride queue is long, have one adult check the return time before the family crosses the yard.",
+      "hi": "टिकट कक्ष छोड़ने से पहले समयपट की तस्वीर लें। लंबी कतार हो तो पूरे परिवार के प्रांगण पार करने से पहले एक वयस्क वापसी का समय पूछ ले।"
+    },
+    "photoTip": {
+      "en": "Stand level with a driving wheel from the visitor path and include the connecting rod.",
+      "hi": "दर्शक पथ से बड़े पहिए की ऊँचाई पर तस्वीर लें और जोड़ने वाली छड़ भी रखें।"
+    },
+    "photoExtra": {
+      "en": "On a bend, wait for the miniature train to enter the frame. Stay behind the marked boundary.",
+      "hi": "मोड़ पर छोटी रेल के दृश्य में आने की प्रतीक्षा करें। चिह्नित सीमा के पीछे रहें।"
+    },
+    "visitorQuestion": {
+      "question": {
+        "en": "Does a child under three need a ticket?",
+        "hi": "क्या तीन साल से छोटे बच्चे का टिकट लगेगा?"
+      },
+      "answer": {
+        "en": "Individual family visits are free for children under three. School and institutional groups have separate rules.",
+        "hi": "परिवार के साथ आए तीन वर्ष से छोटे बच्चे का प्रवेश निःशुल्क है। विद्यालय और संस्थागत समूहों के नियम अलग हैं।"
+      }
+    }
+  },
+  {
+    "slug": "dilli-haat-ina",
+    "group": "circuit",
+    "duration": "75–120",
+    "image": "/assets/nearby/dilli-haat-ina.webp",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Dilli_Haat_-_INA.jpg",
+    "source": "https://delhitourism.gov.in/tourist_place/dilli_haat_INA.html",
+    "reference": "https://delhitourism.gov.in/tourist_place/dilli_haat_INA.html",
+    "stewardshipSource": "https://delhitourism.gov.in/tourist_place/dilli_haat_INA.html",
+    "hoursSource": null,
+    "entrySource": null,
+    "name": {
+      "en": "Dilli Haat INA",
+      "hi": "दिल्ली हाट आईएनए"
+    },
+    "displayAddress": {
+      "en": "Sri Aurobindo Marg, opposite INA Market",
+      "hi": "श्री अरविंद मार्ग, आईएनए मार्केट के सामने"
+    },
+    "kind": {
+      "en": "Open-air crafts and food market",
+      "hi": "खुला शिल्प और व्यंजन बाज़ार"
+    },
+    "manager": {
+      "en": "Delhi Tourism and Transportation Development Corporation",
+      "hi": "दिल्ली पर्यटन और परिवहन विकास निगम"
+    },
+    "stewardship": {
+      "en": "Delhi Tourism runs the INA grounds and entry counter. Craftspeople and food sellers handle their own prices and orders.",
+      "hi": "दिल्ली पर्यटन आईएनए परिसर और प्रवेश खिड़की चलाता है। शिल्पकार और भोजन विक्रेता अपने दाम और ऑर्डर खुद सँभालते हैं।"
+    },
+    "hours": {
+      "en": "Daily 11:00–20:00 according to Delhi Tourism.",
+      "hi": "दिल्ली पर्यटन के अनुसार प्रतिदिन 11:00–20:00।"
+    },
+    "tickets": {
+      "en": "Gate tickets cost ₹30 for adults, ₹20 for children and ₹100 for foreign visitors. Meals and purchases are separate.",
+      "hi": "द्वार पर वयस्क ₹30, बच्चे ₹20 और विदेशी आगंतुक ₹100। भोजन और सामान का खर्च अलग है।"
+    },
+    "transit": {
+      "en": "Use the Yellow or Pink Line to Dilli Haat–INA. Follow signs for Dilli Haat before leaving the station. The grocery market across the road has a similar name.",
+      "hi": "येलो या पिंक लाइन से दिल्ली हाट–आईएनए उतरें। स्टेशन से बाहर निकलने से पहले दिल्ली हाट के संकेत देखें। सड़क पार किराना बाज़ार का नाम मिलता-जुलता है।"
+    },
+    "about": {
+      "en": "Spend the first circuit looking at hands, tools and materials. On the second, come back for one piece whose maker can tell you how it was made. Leave time for lunch at a regional food counter.",
+      "hi": "पहले चक्कर में हाथों के काम, औज़ारों और सामग्री को देखें। दूसरे चक्कर में उस कृति के पास लौटें जिसका शिल्पकार बनाने की कहानी बता सके। क्षेत्रीय व्यंजन के लिए समय बचाएँ।"
+    },
+    "history": {
+      "en": "Opened in 1994, the INA market brought the format of a periodic village haat into a permanent city setting. The brick paths stay in place while visiting makers change, so a favourite stall can have a new occupant on a later visit.",
+      "hi": "1994 में खुले इस बाज़ार ने साप्ताहिक ग्रामीण हाट को शहर में स्थायी जगह दी। ईंटों के रास्ते वही रहते हैं लेकिन आने वाले कारीगर बदलते हैं। अगली यात्रा में उसी दुकान पर नया शिल्पकार मिल सकता है।"
+    },
+    "address": "Sri Aurobindo Marg, opposite INA Market",
+    "mapQuery": "Dilli Haat INA, Sri Aurobindo Marg, opposite INA Market",
+    "lookFor": {
+      "en": "Ask a weaver how a colour was fixed and whether the cloth needs a separate first wash. Write the answer on the receipt. It is often more useful at home than a photo of the price tag.",
+      "hi": "बुनकर से पूछें कि रंग कैसे पक्का किया और क्या पहली धुलाई अलग करनी है। जवाब रसीद पर लिख लें। घर पर यह दाम की तस्वीर से अधिक काम आएगा।"
+    },
+    "route": {
+      "hi": [
+        "जाते हुए धीरे चलें और दुकान के अंक तथा बताए दाम लिखें।",
+        "भारी सामान लेने से पहले खाना खाएँ।",
+        "दूसरी ओर से लौटें और नाज़ुक चीज़ों का भुगतान करने से पहले पैकिंग पूछें।"
+      ],
+      "en": [
+        "Take a slow outward walk, noting stall numbers and quoted prices.",
+        "Break for a meal before committing to anything bulky.",
+        "Return on the opposite side and ask for wrapping before paying for delicate pieces."
+      ]
+    },
+    "visitTip": {
+      "en": "Keep the stall number with the receipt. For a gift, confirm dimensions, care instructions and whether the maker can supply a matching second piece today.",
+      "hi": "रसीद के साथ दुकान का अंक रखें। उपहार के लिए माप, देखभाल और उसी दिन दूसरा मेल खाता टुकड़ा मिलने की बात तय करें।"
+    },
+    "photoTip": {
+      "en": "Use the brick path as a leading line towards a row of stalls.",
+      "hi": "दुकानों की कतार तक जाती ईंटों की पगडंडी को चित्र में रखें।"
+    },
+    "photoExtra": {
+      "en": "Ask the artisan before photographing a demonstration or a design close up.",
+      "hi": "काम करते शिल्पकार या डिज़ाइन की पास से तस्वीर लेने से पहले अनुमति लें।"
+    },
+    "visitorQuestion": {
+      "question": {
+        "en": "Will the same craftsperson be here next week?",
+        "hi": "क्या अगले सप्ताह यही कारीगर मिलेंगे?"
+      },
+      "answer": {
+        "en": "Stalls rotate. Ask the maker for the last day of their stay and a business card before leaving.",
+        "hi": "दुकानों के आवंटन बदलते हैं। जाने से पहले कारीगर से अंतिम दिन और संपर्क कार्ड माँगें।"
+      }
+    }
+  },
+  {
+    "slug": "nehru-planetarium",
+    "group": "circuit",
+    "duration": "60–90",
+    "image": "/assets/nearby/nehru-planetarium.webp",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Nehru_Planetarium_Entrance_Section.jpg",
+    "source": "https://nehruplanetarium.org/",
+    "reference": "https://nehruplanetarium.org/",
+    "stewardshipSource": "https://nehruplanetarium.org/",
+    "hoursSource": null,
+    "entrySource": null,
+    "name": {
+      "en": "Nehru Planetarium",
+      "hi": "नेहरू तारामंडल"
+    },
+    "displayAddress": {
+      "en": "Teen Murti House, Teen Murti Marg",
+      "hi": "तीन मूर्ति भवन, तीन मूर्ति मार्ग"
+    },
+    "kind": {
+      "en": "Astronomy centre and dome theatre",
+      "hi": "खगोल विज्ञान केंद्र और गुम्बदाकार रंगशाला"
+    },
+    "manager": {
+      "en": "Prime Ministers Museum and Library",
+      "hi": "प्रधानमंत्री संग्रहालय एवं पुस्तकालय"
+    },
+    "stewardship": {
+      "en": "The planetarium runs astronomy programmes on the Teen Murti campus. Its own programme board sets the language and start of each public show.",
+      "hi": "तीन मूर्ति परिसर में तारामंडल खगोल विज्ञान के कार्यक्रम चलाता है। हर सार्वजनिक प्रदर्शन की भाषा और शुरुआत उसके अपने सूचना पट्ट पर देखें।"
+    },
+    "hours": {
+      "en": "Regular shows Tuesday–Sunday in English at 11:30 and 15:00, in Hindi at 13:30 and 16:00. Closed Monday.",
+      "hi": "मंगलवार से रविवार नियमित प्रदर्शन अंग्रेज़ी में 11:30 और 15:00 बजे, हिंदी में 13:30 और 16:00 बजे। सोमवार बंद।"
+    },
+    "tickets": {
+      "en": "Buy a ticket for a specific sky show. Check the day’s price and remaining seats at the planetarium before paying for other activities.",
+      "hi": "चुने हुए आकाश प्रदर्शन का टिकट लें। दूसरी गतिविधियों का भुगतान करने से पहले तारामंडल में आज की दर और बची सीटें पूछें।"
+    },
+    "transit": {
+      "en": "From Central Secretariat metro take an auto to Teen Murti House. Ask for the planetarium on arrival and follow the astronomy signs rather than joining a museum queue.",
+      "hi": "केंद्रीय सचिवालय मेट्रो से तीन मूर्ति भवन तक ऑटो लें। पहुँचकर तारामंडल पूछें और संग्रहालय की कतार में लगने से पहले खगोल विज्ञान के संकेत देखें।"
+    },
+    "about": {
+      "en": "The best reason to come is the moment the lights fall and the sky extends beyond your field of vision. Pick a show in a language everyone understands, especially on a first family visit.",
+      "hi": "यहाँ सबसे यादगार पल वह है जब रोशनी बुझती है और आकाश नज़र की सीमा से आगे फैल जाता है। परिवार की पहली यात्रा के लिए ऐसी भाषा चुनें जिसे सभी समझते हों।"
+    },
+    "history": {
+      "en": "The first public show took place in 1984. The planetarium grew from an effort to make observational astronomy accessible to students, on the grounds of Jawaharlal Nehru’s former residence.",
+      "hi": "पहला सार्वजनिक प्रदर्शन 1984 में हुआ। जवाहरलाल नेहरू के पूर्व निवास के परिसर में विद्यार्थियों को आकाश के अवलोकन से जोड़ने के लिए इस तारामंडल का विकास हुआ।"
+    },
+    "address": "Teen Murti House, Teen Murti Marg",
+    "mapQuery": "Nehru Planetarium, Teen Murti House, Teen Murti Marg",
+    "lookFor": {
+      "en": "Try a same-evening observation from your accommodation. Choose a patch of sky clear of buildings and give your eyes time away from phone screens. Start with the Moon if it is visible.",
+      "hi": "शाम को ठहरने की जगह से भी आकाश देखें। इमारतों से खुला हिस्सा चुनकर कुछ देर फ़ोन की रोशनी से दूर रहें। चाँद दिखे तो उससे शुरुआत करें।"
+    },
+    "route": {
+      "hi": [
+        "चुने हुए प्रदर्शन से 25 मिनट पहले कार्यक्रम पट्ट तक पहुँचें।",
+        "भाषा की पुष्टि करें, शौचालय हो आएँ और कर्मचारियों के संकेत पर बैठें।",
+        "प्रदर्शन के बाद चित्र बनाने और परिसर के मोड़ तक लौटने के लिए दस मिनट रखें।"
+      ],
+      "en": [
+        "Reach the programme board 25 minutes before your preferred show.",
+        "Confirm the language, use the facilities and enter when staff begin seating.",
+        "After the show allow ten minutes for drawings and the walk back to the campus junction."
+      ]
+    },
+    "visitTip": {
+      "en": "Explain the darkening room to small children in advance. Put phones away before the show so bright screens do not distract nearby viewers.",
+      "hi": "छोटे बच्चों को पहले ही बता दें कि कक्ष में अँधेरा होगा। प्रदर्शन से पहले फ़ोन रख दें ताकि पास बैठे लोगों को रोशनी से परेशानी न हो।"
+    },
+    "photoTip": {
+      "en": "Photograph the entrance artwork straight on before the queue builds.",
+      "hi": "कतार बढ़ने से पहले प्रवेश के चित्र को सामने से लें।"
+    },
+    "photoExtra": {
+      "en": "Keep the camera away during projection and follow the staff’s instructions in the lobby.",
+      "hi": "प्रदर्शन के दौरान कैमरा बंद रखें और प्रवेश कक्ष में कर्मचारियों के निर्देश मानें।"
+    },
+    "visitorQuestion": {
+      "question": {
+        "en": "Can I change the narration with headphones?",
+        "hi": "क्या हेडफ़ोन से भाषा बदल सकते हैं?"
+      },
+      "answer": {
+        "en": "Plan around the advertised language of the shared screening. Ask about alternatives before buying if your group speaks different languages.",
+        "hi": "साझा प्रदर्शन की घोषित भाषा देखकर आएँ। समूह में अलग भाषाएँ हों तो टिकट से पहले विकल्प पूछें।"
+      }
+    }
+  },
+  {
+    "slug": "pradhanmantri-sangrahalaya",
+    "group": "circuit",
+    "duration": "120–180",
+    "image": "/assets/nearby/pradhanmantri-sangrahalaya.webp",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Nehru_museum_and_library_in_Delhi_03.jpg",
+    "source": "https://www.pmsangrahalaya.gov.in/",
+    "reference": "https://www.pmsangrahalaya.gov.in/",
+    "stewardshipSource": "https://www.pmsangrahalaya.gov.in/",
+    "hoursSource": null,
+    "entrySource": null,
+    "name": {
+      "en": "Pradhanmantri Sangrahalaya",
+      "hi": "प्रधानमंत्री संग्रहालय"
+    },
+    "displayAddress": {
+      "en": "Teen Murti Marg, New Delhi",
+      "hi": "तीन मूर्ति मार्ग, नई दिल्ली"
+    },
+    "kind": {
+      "en": "Museum of modern Indian history",
+      "hi": "आधुनिक भारतीय इतिहास का संग्रहालय"
+    },
+    "manager": {
+      "en": "Prime Ministers Museum and Library",
+      "hi": "प्रधानमंत्री संग्रहालय एवं पुस्तकालय"
+    },
+    "stewardship": {
+      "en": "The museum and library oversee the exhibitions across the former residence and the newer building. The evening programme follows a separate timetable.",
+      "hi": "संग्रहालय एवं पुस्तकालय पूर्व निवास और नए भवन की प्रदर्शनियों की देखरेख करते हैं। शाम के कार्यक्रम की समयसूची अलग है।"
+    },
+    "hours": {
+      "en": "10:00–18:00, closed on Mondays and gazetted holidays.",
+      "hi": "10:00–18:00, सोमवार और राजपत्रित अवकाश पर बंद।"
+    },
+    "tickets": {
+      "en": "Choose daytime museum admission on the official site. Check the total for any interactive extras and evening performance before checkout.",
+      "hi": "आधिकारिक वेबसाइट पर दिन का संग्रहालय प्रवेश चुनें। भुगतान से पहले अतिरिक्त गतिविधियों और शाम के कार्यक्रम का कुल शुल्क देखें।"
+    },
+    "transit": {
+      "en": "From Raj Ghat take a cab to the museum entrance on Teen Murti Marg. From Udyog Bhawan metro continue by auto and show the driver the museum name.",
+      "hi": "राजघाट से तीन मूर्ति मार्ग के संग्रहालय प्रवेश तक टैक्सी लें। उद्योग भवन मेट्रो से आगे ऑटो लेकर चालक को संग्रहालय का नाम दिखाएँ।"
+    },
+    "about": {
+      "en": "Walk from the domestic scale of Teen Murti Bhavan to galleries about decisions that affected an entire country. Follow a single theme such as education to make the large collection manageable.",
+      "hi": "तीन मूर्ति भवन के घरेलू कमरों से उन दीर्घाओं तक चलें जहाँ पूरे देश पर असर डालने वाले फ़ैसलों की कहानियाँ हैं। बड़े संग्रह को समझने के लिए शिक्षा जैसा एक विषय चुनें।"
+    },
+    "history": {
+      "en": "The museum inaugurated in 2022 brought the earlier Nehru museum and a purpose-built exhibition building into one narrative. The contrast between a preserved home and digital interpretation is part of the visit.",
+      "hi": "2022 में उद्घाटित संग्रहालय ने पुराने नेहरू संग्रहालय और नए प्रदर्शनी भवन को एक कथा में जोड़ा। संरक्षित घर और डिजिटल प्रस्तुति का अंतर स्वयं एक अनुभव है।"
+    },
+    "address": "Teen Murti Marg, New Delhi",
+    "mapQuery": "Pradhanmantri Sangrahalaya, Teen Murti Marg, New Delhi",
+    "lookFor": {
+      "en": "Let two generations choose a year each. Compare a family memory with the public events displayed for that year, then note what each person remembers differently.",
+      "hi": "दो पीढ़ियों को एक-एक वर्ष चुनने दें। उस साल की पारिवारिक याद को प्रदर्शित सार्वजनिक घटनाओं से मिलाएँ और देखें कि दोनों को क्या अलग याद है।"
+    },
+    "route": {
+      "hi": [
+        "पुराने भवन और घरेलू कमरों को 35 मिनट दें।",
+        "नई दीर्घाओं में एक घंटा दें और पसंद के दो कालखंडों पर रुकें।",
+        "बचा समय एक संवादात्मक प्रदर्शनी और बाहर लौटने के लिए रखें।"
+      ],
+      "en": [
+        "Allow 35 minutes for the older building and its domestic rooms.",
+        "Spend an hour in the newer galleries, stopping at two periods of particular interest.",
+        "Keep the remaining time for one interactive installation and the walk out."
+      ]
+    },
+    "visitTip": {
+      "en": "Choose a meeting point between buildings. If an interactive station has a line, visit the adjacent display first and come back before changing floors.",
+      "hi": "भवनों के बीच मिलने की जगह तय करें। किसी गतिविधि पर कतार हो तो पहले पास की प्रदर्शनी देख लें और मंज़िल बदलने से पहले लौटें।"
+    },
+    "photoTip": {
+      "en": "From the public approach frame the paired entrance pillars with a little space above them.",
+      "hi": "सार्वजनिक मार्ग से प्रवेश के दोनों स्तंभों के ऊपर थोड़ी जगह छोड़कर तस्वीर लें।"
+    },
+    "photoExtra": {
+      "en": "Ask about indoor photography before using a camera near documents or screens.",
+      "hi": "दस्तावेज़ों या स्क्रीन के पास कैमरा इस्तेमाल करने से पहले अनुमति पूछें।"
+    },
+    "visitorQuestion": {
+      "question": {
+        "en": "Can I see only the older rooms on a short visit?",
+        "hi": "क्या कम समय में केवल पुराने कमरे देख सकते हैं?"
+      },
+      "answer": {
+        "en": "Ask the reception team for the route to Teen Murti Bhavan and set a return time. Confirm the current admission option before paying.",
+        "hi": "स्वागत कक्ष से तीन मूर्ति भवन का रास्ता पूछें और वापसी का समय तय करें। भुगतान से पहले प्रवेश विकल्प जाँचें।"
+      }
+    }
+  },
+  {
+    "slug": "khan-market",
+    "group": "circuit",
+    "duration": "60–100",
+    "image": "/assets/nearby/khan-market.webp",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Middle_lane%2C_Khan_Market%2C_New_Delhi.jpg",
+    "source": "https://delhitourism.gov.in/dt/delhi_delicacies/khan_market.html",
+    "reference": "https://delhitourism.gov.in/dt/delhi_delicacies/khan_market.html",
+    "stewardshipSource": "https://delhitourism.gov.in/dt/delhi_delicacies/khan_market.html",
+    "hoursSource": null,
+    "entrySource": null,
+    "name": {
+      "en": "Khan Market",
+      "hi": "ख़ान मार्केट"
+    },
+    "displayAddress": {
+      "en": "Khan Market, near Sujan Singh Park",
+      "hi": "ख़ान मार्केट, सुजान सिंह पार्क के पास"
+    },
+    "kind": {
+      "en": "Shopping streets, bookshops and restaurants",
+      "hi": "ख़रीदारी की गलियाँ, किताबों की दुकानें और रेस्तराँ"
+    },
+    "manager": {
+      "en": "Individual shops and restaurants",
+      "hi": "अलग-अलग दुकान और रेस्तराँ संचालक"
+    },
+    "stewardship": {
+      "en": "Each business handles its own reservations, weekly break and access to upper floors. Delhi Tourism lists the district’s general hours.",
+      "hi": "हर प्रतिष्ठान अपना आरक्षण, साप्ताहिक अवकाश और ऊपरी मंज़िल की पहुँच तय करता है। दिल्ली पर्यटन पूरे इलाक़े का सामान्य समय देता है।"
+    },
+    "hours": {
+      "en": "Delhi Tourism gives an approximate daily window of 10:00 to midnight. Retailers often finish before restaurants. Confirm Sunday shopping directly.",
+      "hi": "दिल्ली पर्यटन के अनुसार सामान्य समय रोज़ 10 बजे से आधी रात तक है। दुकानें अक्सर रेस्तराँ से पहले बंद होती हैं। रविवार की ख़रीदारी के लिए दुकान से सीधे पूछें।"
+    },
+    "tickets": {
+      "en": "Free to walk through. Budget separately for food, books and purchases.",
+      "hi": "गलियों में घूमना निःशुल्क है। भोजन, किताब और सामान का खर्च अलग रखें।"
+    },
+    "transit": {
+      "en": "From Delhi Gate take the Violet Line towards Raja Nahar Singh and get off at Khan Market. Follow the market signs and find the outer shopfronts first.",
+      "hi": "दिल्ली गेट से राजा नाहर सिंह की ओर वायलेट लाइन लेकर ख़ान मार्केट उतरें। बाज़ार के संकेतों से पहले बाहरी दुकानों की कतार तक पहुँचें।"
+    },
+    "about": {
+      "en": "Look at the market from both sides of the same block. A broad row of shop windows gives way to a narrow inner lane where small signs at eye level point to dining rooms upstairs.",
+      "hi": "एक ही खंड को दोनों ओर से देखें। चौड़ी दुकानों की कतार के पीछे तंग गली में आँख की ऊँचाई पर छोटे बोर्ड ऊपर के भोजन कक्षों का रास्ता बताते हैं।"
+    },
+    "history": {
+      "en": "Built in 1951, this two-storey U-shaped complex takes its name from Khan Abdul Ghaffar Khan. The compact plan puts booksellers, cafés and specialist shops within a short walk of one another.",
+      "hi": "1951 में बने इस दोमंज़िला, घोड़े की नाल जैसे परिसर का नाम ख़ान अब्दुल ग़फ़्फ़ार ख़ान पर है। पास-पास बनी दुकानों में किताबें, कॉफ़ी और विशेष सामान थोड़ी पैदल दूरी में मिलते हैं।"
+    },
+    "address": "Khan Market, near Sujan Singh Park",
+    "mapQuery": "Khan Market, Khan Market, near Sujan Singh Park",
+    "lookFor": {
+      "en": "Make a late breakfast into a reading stop. Pick a short passage about Lodi-era Delhi, mark one tomb on the map and look for the same outline on the garden walk afterwards.",
+      "hi": "देर से नाश्ता करते समय लोदी काल की दिल्ली पर छोटा अंश पढ़ें। नक्शे पर एक मकबरा चिह्नित करें और बाद में बाग़ में वही आकृति ढूँढें।"
+    },
+    "route": {
+      "hi": [
+        "एक किताब की दुकान सहित बाहरी कतार में 20 मिनट दें।",
+        "बीच की गली से लौटते समय भोजन सूची और सीढ़ियाँ देखें।",
+        "कैफ़े को 40 मिनट दें और उसी तय दुकान के सामने मिलें।"
+      ],
+      "en": [
+        "Spend 20 minutes on the outer row, including one bookshop.",
+        "Return through the inner lane, checking menus and step access.",
+        "Allow 40 minutes for a café stop and meet again at the same numbered shop."
+      ]
+    },
+    "visitTip": {
+      "en": "If someone avoids stairs, check for ground-floor seating before confirming a booking. Share the shop number and lane with anyone arriving separately.",
+      "hi": "सीढ़ियाँ कठिन हों तो आरक्षण से पहले भूतल पर बैठने की जगह पूछें। अलग से आने वालों को दुकान का अंक और गली भेजें।"
+    },
+    "photoTip": {
+      "en": "From the end of the middle lane frame the projecting signs on both sides.",
+      "hi": "बीच की गली के सिरे से दोनों तरफ़ निकले बोर्ड साथ लें।"
+    },
+    "photoExtra": {
+      "en": "Move out of the delivery route and avoid photographing diners through windows.",
+      "hi": "सामान पहुँचाने के रास्ते से हटें और खिड़की से भोजन करते लोगों की तस्वीर न लें।"
+    },
+    "visitorQuestion": {
+      "question": {
+        "en": "Can I use restaurant hours to plan book shopping?",
+        "hi": "क्या रेस्तराँ के समय पर किताबें खरीद सकते हैं?"
+      },
+      "answer": {
+        "en": "Check the bookseller separately and shop before dinner. A late kitchen can operate long after the adjacent shops close.",
+        "hi": "किताब की दुकान से समय पूछकर रात के खाने से पहले खरीदें। रसोई पास की दुकानों के बाद भी खुली रह सकती है।"
+      }
+    }
+  },
+  {
+    "slug": "sarojini-nagar-market",
+    "group": "circuit",
+    "duration": "75–120",
+    "image": "/assets/nearby/sarojini-nagar-market.webp",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Sarojini_Nagar_Market.jpg",
+    "source": "https://www.delhitourism.gov.in/shopping/sarojini_nagar.html",
+    "reference": "https://www.delhitourism.gov.in/shopping/sarojini_nagar.html",
+    "stewardshipSource": "https://www.delhitourism.gov.in/shopping/sarojini_nagar.html",
+    "hoursSource": null,
+    "entrySource": null,
+    "name": {
+      "en": "Sarojini Nagar Market",
+      "hi": "सरोजिनी नगर बाज़ार"
+    },
+    "displayAddress": {
+      "en": "Sarojini Nagar, near Babu Market",
+      "hi": "सरोजिनी नगर, बाबू मार्केट के पास"
+    },
+    "kind": {
+      "en": "Clothing and neighbourhood market",
+      "hi": "कपड़ों और रोज़मर्रा के सामान का बाज़ार"
+    },
+    "manager": {
+      "en": "Individual traders and shopkeepers",
+      "hi": "स्थानीय व्यापारी और दुकानदार"
+    },
+    "stewardship": {
+      "en": "Traders set their prices and exchange terms. Ask at the stall before paying, particularly for pieces sold as surplus.",
+      "hi": "दाम और बदलाव की शर्तें दुकानदार तय करते हैं। खासकर अतिरिक्त स्टॉक के सामान के लिए भुगतान से पहले पूछें।"
+    },
+    "hours": {
+      "en": "Tuesday–Sunday. Monday is the weekly closure. Individual stalls set up at different times. Aim for 11:00 onwards.",
+      "hi": "मंगलवार से रविवार। सोमवार साप्ताहिक बंदी है। दुकानें अलग समय पर लगती हैं। 11 बजे के बाद पहुँचना सुविधाजनक है।"
+    },
+    "tickets": {
+      "en": "No admission charge. Ask whether a quoted price is per piece or for the whole set.",
+      "hi": "प्रवेश निःशुल्क। पूछें कि दाम एक कपड़े का है या पूरे सेट का।"
+    },
+    "transit": {
+      "en": "Take the Pink Line to Sarojini Nagar. Follow the market exit, then pick a fixed shop as your meeting point before walking between the clothing racks.",
+      "hi": "पिंक लाइन से सरोजिनी नगर उतरें। बाज़ार वाले निकास से जाकर कपड़ों के बीच जाने से पहले मिलने के लिए एक पक्की दुकान चुनें।"
+    },
+    "about": {
+      "en": "Give yourself a specific shopping brief, such as a cotton shirt or a pair of sandals. The pleasure here is finding the right cut among changing racks, then stepping into the quieter food lanes for a break.",
+      "hi": "सूती कमीज़ या सैंडल जैसी एक चीज़ तय करके आएँ। बदलती कतारों में सही नाप और कट खोजना और फिर खाने की गलियों में विश्राम करना इस बाज़ार का आनंद है।"
+    },
+    "history": {
+      "en": "The market’s reputation comes from export surplus and garments that missed quality checks. Permanent shops, fresh produce and sweet sellers still serve the surrounding neighbourhood alongside fashion stalls.",
+      "hi": "निर्यात से बचे और गुणवत्ता जाँच में छँटे कपड़ों से इस बाज़ार की पहचान बनी। फ़ैशन दुकानों के साथ पक्की दुकानें, फल-सब्ज़ी और मिठाई विक्रेता आज भी आसपास के लोगों की ज़रूरत पूरी करते हैं।"
+    },
+    "address": "Sarojini Nagar, near Babu Market",
+    "mapQuery": "Sarojini Nagar Market, Sarojini Nagar, near Babu Market",
+    "lookFor": {
+      "en": "Ask the price of one piece first, then the price for two. Compare the saving against what you actually came to buy. A polite thank-you is enough if the sizes do not work.",
+      "hi": "पहले एक कपड़े का दाम और फिर दो का पूछें। बचत की तुलना अपनी ज़रूरत से करें। नाप सही न हो तो धन्यवाद कहकर आगे बढ़ें।"
+    },
+    "route": {
+      "hi": [
+        "मिलने की जगह की तस्वीर लें और पहले एक गली बिना ख़रीदारी के देखें।",
+        "नाप और अंतिम दाम के लिए दो पसंदीदा दुकानों पर लौटें।",
+        "बाबू मार्केट में सैर पूरी कर मेट्रो से पहले रसीदें सँभालें।"
+      ],
+      "en": [
+        "Photograph your meeting point and walk one lane without buying.",
+        "Return to the two best stalls for measurements and the final price.",
+        "Finish at Babu Market and sort receipts before heading to the metro."
+      ]
+    },
+    "visitTip": {
+      "en": "Measure a well-fitting garment flat at home. Bring the width across the chest or waist and a small tape because street stalls rarely have changing rooms.",
+      "hi": "घर पर सही नाप का कपड़ा समतल रखकर छाती या कमर की चौड़ाई लिखें। छोटा फ़ीता लाएँ क्योंकि सड़क की दुकानों पर कपड़े बदलने के कमरे कम हैं।"
+    },
+    "photoTip": {
+      "en": "Frame the yellow market gateway from one side of the approach.",
+      "hi": "पीले बाज़ार द्वार को रास्ते के एक किनारे से चित्र में लें।"
+    },
+    "photoExtra": {
+      "en": "Ask before photographing merchandise. A close view of a tag helps match the right piece after comparing sizes.",
+      "hi": "सामान की तस्वीर लेने से पहले पूछें। लेबल की तस्वीर अलग नाप मिलाने के बाद सही कपड़ा पहचानने में मदद करती है।"
+    },
+    "visitorQuestion": {
+      "question": {
+        "en": "Are brand labels a reliable guide to size?",
+        "hi": "क्या ब्रांड का लेबल नाप के लिए भरोसेमंद है?"
+      },
+      "answer": {
+        "en": "Surplus pieces can vary. Compare the garment flat with your own measurements even if the label is familiar.",
+        "hi": "अतिरिक्त स्टॉक का नाप बदल सकता है। जाना-पहचाना लेबल हो तब भी कपड़ा समतल रखकर अपने माप से मिलाएँ।"
+      }
+    }
   }
 ]
