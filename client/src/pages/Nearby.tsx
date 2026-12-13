@@ -204,8 +204,10 @@ const groups: Record<
 };
 
 export const mapsLink = (place: (typeof attractions)[number]) =>
-  "https://www.google.com/maps/search/?api=1&query=" +
-  encodeURIComponent(`${place.mapQuery}, Delhi, India`);
+  place.slug === "sunehri-masjid-chandni-chowk"
+    ? "https://maps.app.goo.gl/QL7PJV6D9bsZWbtt9"
+    : "https://www.google.com/maps/search/?api=1&query=" +
+      encodeURIComponent(`${place.mapQuery}, Delhi, India`);
 
 function GuideSection({
   id,
@@ -227,6 +229,9 @@ function GuideSection({
 }
 
 const passSites = new Set([
+  "rahim-tomb",
+  "isa-khan-tomb",
+  "nila-gumbad",
   "qutub-minar",
   "hauz-khas-fort",
   "red-fort",
@@ -246,8 +251,8 @@ function Pass({ lang }: { lang: Language }) {
       </strong>
       <p>
         {lang === "hi"
-          ? "लाल किला, क़ुतुब मीनार, हौज़ ख़ास, हुमायूँ का मकबरा, जंतर मंतर, पुराना किला, फ़िरोज़ शाह कोटला और सफ़दरजंग के मकबरे सहित 11 स्मारकों में इस अवधि में केवल इंडिया बिएनाले पास मान्य है। एक दिन ₹100, तीन दिन ₹200। सामान्य टिकट इस दौरान लागू नहीं हैं।"
-          : "For 11 monuments including Red Fort, Qutub Minar, Hauz Khas, Humayun’s Tomb, Jantar Mantar, Purana Qila, Feroz Shah Kotla and Safdarjung’s Tomb, the India Biennale Pass replaces ordinary tickets during these dates. ₹100 covers one day and ₹200 covers three days."}
+          ? "लाल किला, क़ुतुब मीनार, हौज़ ख़ास, रहीम का मकबरा, हुमायूँ का मकबरा, जंतर मंतर, पुराना किला, फ़िरोज़ शाह कोटला और सफ़दरजंग के मकबरे सहित 11 स्मारकों में इस अवधि में केवल इंडिया बिएनाले पास मान्य है। एक दिन ₹100, तीन दिन ₹200। सामान्य टिकट इस दौरान लागू नहीं हैं।"
+          : "For 11 monuments including Red Fort, Qutub Minar, Hauz Khas, Rahim’s Tomb, Humayun’s Tomb, Jantar Mantar, Purana Qila, Feroz Shah Kotla and Safdarjung’s Tomb, the India Biennale Pass replaces ordinary tickets during these dates. ₹100 covers one day and ₹200 covers three days."}
       </p>
       <a href="https://asi.gov.in/admin/whatsnew/download/1172">
         {lang === "hi" ? "आधिकारिक आदेश" : "ASI order"}{" "}
@@ -270,7 +275,7 @@ function Pass({ lang }: { lang: Language }) {
   );
 }
 
-const oldCityRoutes = [
+const delhiRoutes = [
   {
     id: "chandni-walk",
     en: "Chandni Chowk from east to west",
@@ -299,6 +304,31 @@ const oldCityRoutes = [
       hi: "राजघाट से ऑटो लेकर दरियागंज की पत्थर की मेहराब तक आएँ। आसफ़ अली रोड से पश्चिम बढ़ें और द्वारों के बीच ऑटो लें। सवारी सहित डेढ़ से दो घंटे रखें। अंत में नई दिल्ली स्टेशन के पास येलो लाइन लें। केवल 45 मिनट हों तो दिल्ली गेट देखें और बाकी दो द्वार दूसरी सुबह के लिए रखें।",
     },
   },
+  {
+    id: "nizamuddin-gardens",
+    en: "Nizamuddin · two gardens and the blue dome",
+    hi: "निज़ामुद्दीन · दो बाग़ और नीला गुम्बद",
+    stops: ["sabz-burj", "isa-khan-tomb", "humayuns-tomb", "nila-gumbad"],
+    note: {
+      en: "Take a cab from Raj Ghat to the Humayun’s Tomb visitor entrance. Look back at Sabz Burj from the pavement, then enter the complex. Start at Isa Khan’s octagonal garden, continue to the imperial terrace and ask about the eastern path to Nila Gumbad before leaving. Allow two and a half to three hours. With only 90 minutes, keep the two main garden tombs.",
+      hi: "राजघाट से हुमायूँ के मकबरे के आगंतुक प्रवेश तक टैक्सी लें। फुटपाथ से पीछे सब्ज़ बुर्ज देखें और परिसर में जाएँ। ईसा ख़ाँ के अष्टकोणीय बाग़ से शुरू कर शाही चबूतरे तक जाएँ। बाहर निकलने से पहले नीला गुम्बद का पूर्वी रास्ता पूछें। ढाई से तीन घंटे दें। 90 मिनट में केवल दोनों मुख्य बाग़ वाले मकबरे रखें।",
+    },
+  },
+  {
+    id: "nizamuddin-basti",
+    en: "Nizamuddin · twelve pillars, sixty-four columns and a poet",
+    hi: "निज़ामुद्दीन · बारह खंभे, चौंसठ स्तंभ और एक कवि",
+    stops: [
+      "barah-khamba-nizamuddin",
+      "chausath-khamba",
+      "nizamuddin-dargah",
+      "rahim-tomb",
+    ],
+    note: {
+      en: "Start on Lodhi Road and look through the open arches of Barah Khamba. Walk into the basti for the marble screens of Chausath Khamba. Add the dargah if you have time for the shoe counter and crowds. Return to a main road for an auto to Rahim’s Tomb in Nizamuddin East. Give the route three hours and check the last admission at Rahim’s Tomb before lingering in the lanes.",
+      hi: "लोदी रोड से शुरू करके बारह खंभा की खुली मेहराबें देखें। बस्ती में पैदल जाकर चौंसठ खंभा की संगमरमर की जालियाँ देखें। जूते जमा करने और भीड़ का समय हो तो दरगाह जाएँ। मुख्य सड़क पर लौटकर निज़ामुद्दीन पूर्व में रहीम के मकबरे तक ऑटो लें। तीन घंटे रखें और गलियों में रुकने से पहले रहीम के मकबरे का अंतिम प्रवेश पूछें।",
+    },
+  },
 ];
 function RouteLinks({
   lang,
@@ -306,7 +336,7 @@ function RouteLinks({
   current,
 }: {
   lang: Language;
-  route: (typeof oldCityRoutes)[number];
+  route: (typeof delhiRoutes)[number];
   current?: string;
 }) {
   return (
@@ -334,7 +364,7 @@ function DelhiGuide({ lang }: { lang: Language }) {
   const stops = [
     "national-gandhi-museum",
     "feroz-shah-kotla",
-    ...oldCityRoutes[1].stops,
+    ...delhiRoutes[1].stops,
     "red-fort",
     "digambar-jain-lal-mandir",
     "chandni-chowk",
@@ -342,7 +372,8 @@ function DelhiGuide({ lang }: { lang: Language }) {
     "st-stephens-church",
     "khari-baoli",
     "national-crafts-museum",
-    "humayuns-tomb",
+    ...delhiRoutes[2].stops,
+    ...delhiRoutes[3].stops.filter(s => s !== "nizamuddin-dargah"),
     "sunder-nursery",
     "lodhi-garden",
     "qutub-minar",
@@ -350,7 +381,7 @@ function DelhiGuide({ lang }: { lang: Language }) {
     "hauz-khas-fort",
     "lotus-temple",
     ...Object.keys(features).filter(
-      slug => !oldCityRoutes.some(r => r.stops.includes(slug))
+      slug => !delhiRoutes.some(r => r.stops.includes(slug))
     ),
   ];
   const questions = [
@@ -443,8 +474,8 @@ function DelhiGuide({ lang }: { lang: Language }) {
       <GuideSection
         id="best"
         title={t(
-          "25 things to do in Delhi from Raj Ghat",
-          "राजघाट से दिल्ली में करने लायक 25 चीज़ें"
+          "31 things to do in Delhi from Raj Ghat",
+          "राजघाट से दिल्ली में करने लायक 31 चीज़ें"
         )}
       >
         {stops.map((slug, i) => {
@@ -461,7 +492,13 @@ function DelhiGuide({ lang }: { lang: Language }) {
                   />
                 </a>
               </h3>
-              <img src={x.image} width={x.width} height={x.height} alt={x.name[lang]} loading="lazy" />
+              <img
+                src={x.image}
+                width={x.width}
+                height={x.height}
+                alt={x.name[lang]}
+                loading="lazy"
+              />
               <p>{x.about[lang]}</p>
               <p>
                 {x.transit?.[lang] || x.route[lang][0]} {x.visitTip[lang]}
@@ -501,7 +538,7 @@ function DelhiGuide({ lang }: { lang: Language }) {
         id="routes"
         title={t("Suggested itineraries", "सुझाए गए यात्रा क्रम")}
       >
-        {oldCityRoutes.map(route => (
+        {delhiRoutes.map(route => (
           <article id={route.id} key={route.id}>
             <h3>{route[lang]}</h3>
             <p>{route.note[lang]}</p>
@@ -644,7 +681,7 @@ export default function Nearby({
   const walk = walks[slug as keyof typeof walks];
   const feature = features[slug as keyof typeof features];
   const label = (en: string, hi: string) => (lang === "hi" ? hi : en);
-  const circuit = oldCityRoutes.find(r => r.stops.includes(slug ?? ""));
+  const circuit = delhiRoutes.find(r => r.stops.includes(slug ?? ""));
   const cover = place ?? attractions[0];
   const related = place
     ? attractions
@@ -665,10 +702,26 @@ export default function Nearby({
 
   return (
     <div className="site-shell">
-      <header className="topbar">
-        <a href={homePath} aria-label={t.home}>
-          <Logo />
-        </a>
+      <header className={place ? "topbar place-header" : "topbar"}>
+        {place ? (
+          <a
+            className="place-identity"
+            href={nearbyPath(lang, place.slug)}
+            aria-current="page"
+          >
+            <img
+              src="/assets/raj-ghat-mark.svg"
+              alt=""
+              width="34"
+              height="34"
+            />
+            <span>{place.name[lang]}</span>
+          </a>
+        ) : (
+          <a href={homePath} aria-label={t.home}>
+            <Logo />
+          </a>
+        )}
         <nav
           id="nearby-nav"
           className={menu ? "nav-links open" : "nav-links"}
@@ -748,7 +801,10 @@ export default function Nearby({
             {!place && (
               <nav className="hero-actions">
                 <a className="button-primary" href="#best">
-                  {lang === "hi" ? "25 पड़ाव" : "25 highlights"}
+                  {lang === "hi" ? "31 पड़ाव" : "31 highlights"}
+                </a>
+                <a className="text-link" href="#nizamuddin-gardens">
+                  {label("Nizamuddin walks", "निज़ामुद्दीन की सैर")}
                 </a>
                 <a className="text-link" href="#chandni-walk">
                   {lang === "hi" ? "पुरानी दिल्ली की सैर" : "Old Delhi walks"}

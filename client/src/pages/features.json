@@ -678,5 +678,341 @@
         "hi": "यहाँ लगातार दीवार नहीं बची है। वर्तमान सड़क और पैदल पारपथ लें या स्मारकों के बीच ऑटो करें।"
       }
     }
+  },
+  "rahim-tomb": {
+    "stops": [
+      {
+        "title": {
+          "en": "Read the base",
+          "hi": "आधार की बनावट देखें"
+        },
+        "body": {
+          "en": "Follow the lower arcade to a corner. Compare the repeated small openings with the much taller arch in the middle of the upper façade.",
+          "hi": "निचली मेहराबों के साथ कोने तक चलें। छोटे खुले हिस्सों की तुलना ऊपर बीच की ऊँची मेहराब से करें।"
+        }
+      },
+      {
+        "title": {
+          "en": "Look into the recesses",
+          "hi": "मेहराब के भीतर झाँकें"
+        },
+        "body": {
+          "en": "White plaster and patterns stand out best in the shade. Look for changes in the motifs between neighbouring arches.",
+          "hi": "छाया में सफ़ेद पलस्तर और आकृतियाँ साफ़ दिखती हैं। पास की दो मेहराबों के नमूनों में अंतर खोजें।"
+        }
+      },
+      {
+        "title": {
+          "en": "Find an earlier photograph",
+          "hi": "पुरानी तस्वीर खोजें"
+        },
+        "body": {
+          "en": "Use a restoration photograph in the exhibition to locate an area of missing stone, then find the same corner on the building today.",
+          "hi": "प्रदर्शनी की पुरानी तस्वीर में उखड़े पत्थर की जगह पहचानें और आज इमारत का वही कोना देखें।"
+        }
+      }
+    ],
+    "when": {
+      "en": "Side light in the morning or late afternoon gives the recessed arches depth. Leave enough daylight to see the exhibition and the garden before the gate closes.",
+      "hi": "सुबह या ढलती दोपहर की तिरछी रोशनी में मेहराबों की गहराई दिखती है। द्वार बंद होने से पहले प्रदर्शनी और बाग़ के लिए उजाला बचाएँ।"
+    },
+    "budget": {
+      "en": "Allow 30 minutes for the garden and exterior. With an hour, add the exhibition and compare the decorative work on two sides.",
+      "hi": "बाग़ और बाहरी हिस्से को 30 मिनट दें। एक घंटा हो तो प्रदर्शनी और दोनों ओर की सजावट देखें।"
+    },
+    "worth": {
+      "en": "A rewarding stop for readers of Hindi poetry and anyone interested in how a monument is repaired. On a first short visit to the district, choose this for detail or Humayun’s Tomb for scale.",
+      "hi": "हिंदी कविता और स्मारक की मरम्मत में रुचि हो तो यहाँ रुकें। कम समय में बारीकियों के लिए यह मकबरा या विशाल बाग़ के लिए हुमायूँ का मकबरा चुनें।"
+    },
+    "extra": {
+      "question": {
+        "en": "Can I enter directly from Humayun’s garden?",
+        "hi": "क्या हुमायूँ के बाग़ से सीधे यहाँ आ सकते हैं?"
+      },
+      "answer": {
+        "en": "Leave the garden complex and travel to the separate Mathura Road entrance. Keep your pass ready for a new check.",
+        "hi": "बाग़ परिसर से बाहर निकलकर मथुरा रोड के अलग प्रवेश पर जाएँ। दोबारा जाँच के लिए पास तैयार रखें।"
+      }
+    }
+  },
+  "isa-khan-tomb": {
+    "stops": [
+      {
+        "title": {
+          "en": "Count the sides",
+          "hi": "आठ भुजाएँ गिनें"
+        },
+        "body": {
+          "en": "Start at a corner of the veranda and follow the roof edge around. Notice how the garden boundary echoes the same geometry.",
+          "hi": "बरामदे के कोने से छत का किनारा देखते हुए घूमें। बाग़ की सीमा में भी यही ज्यामिति पहचानें।"
+        }
+      },
+      {
+        "title": {
+          "en": "Find the glazed tiles",
+          "hi": "चमकदार टाइलें खोजें"
+        },
+        "body": {
+          "en": "Look above the arches and around the little domed pavilions. Surviving patches of colour show how much brighter the roofline once was.",
+          "hi": "मेहराबों के ऊपर और छोटी छतरियों के आसपास रंगीन टाइलें देखें। बचे रंग पुरानी छत की चमक दिखाते हैं।"
+        }
+      },
+      {
+        "title": {
+          "en": "Turn towards the mosque",
+          "hi": "मस्जिद की ओर मुड़ें"
+        },
+        "body": {
+          "en": "From the garden compare the mosque’s straight front with the angled faces of the tomb. Look for the change in ground level between them.",
+          "hi": "बाग़ से मस्जिद की सीधी सामने की दीवार और मकबरे के कोणदार फलक मिलाएँ। बीच की ज़मीन का बदलता स्तर देखें।"
+        }
+      }
+    ],
+    "when": {
+      "en": "Early light brings out the tile colours before the central paths become busy. In hotter weather use the veranda shade where access is open.",
+      "hi": "सुबह रास्तों पर भीड़ से पहले टाइलों के रंग अच्छे दिखते हैं। गर्मी में खुले बरामदे की छाया लें।"
+    },
+    "budget": {
+      "en": "Fifteen minutes give you the courtyard view. Allow 30–45 for the outer path, the mosque façade and a close look at the veranda.",
+      "hi": "15 मिनट में आँगन देख सकते हैं। बाहरी रास्ते, मस्जिद के मुख और बरामदे के लिए 30–45 मिनट रखें।"
+    },
+    "worth": {
+      "en": "Prioritise this enclosure if you enjoy decorative details or want to compare Afghan and Mughal garden design without another drive.",
+      "hi": "सजावट या अफ़ग़ान और मुग़ल बाग़ों की तुलना में रुचि हो तो बिना दूसरी सवारी लिए यहाँ रुकें।"
+    },
+    "extra": {
+      "question": {
+        "en": "Can I see the mosque without going inside?",
+        "hi": "क्या मस्जिद भीतर गए बिना देख सकते हैं?"
+      },
+      "answer": {
+        "en": "Yes. Its arches and relationship to the tomb are clear from the garden path.",
+        "hi": "हाँ। बाग़ के रास्ते से मेहराबें और मकबरे के सामने उनकी स्थिति साफ़ दिखती है।"
+      }
+    }
+  },
+  "sabz-burj": {
+    "stops": [
+      {
+        "title": {
+          "en": "Follow the drum",
+          "hi": "गोल आधार देखें"
+        },
+        "body": {
+          "en": "Trace the contrast between the patterned tile band and the plain curve above it.",
+          "hi": "टाइलों की नमूनेदार पट्टी और उसके ऊपर सादे घुमाव का अंतर देखें।"
+        }
+      },
+      {
+        "title": {
+          "en": "Compare the arches",
+          "hi": "मेहराबें मिलाएँ"
+        },
+        "body": {
+          "en": "Notice how the deep central recess catches shadow while the narrower side faces remain bright.",
+          "hi": "बीच की गहरी मेहराब में छाया और किनारे के सँकरे फलकों पर उजाला देखें।"
+        }
+      },
+      {
+        "title": {
+          "en": "Find the angled corners",
+          "hi": "तिरछे कोने पहचानें"
+        },
+        "body": {
+          "en": "Move a few paces along the same pavement to see a narrow corner face appear between the broad fronts.",
+          "hi": "उसी फुटपाथ पर कुछ कदम चलें। चौड़े हिस्सों के बीच पतला कोणदार फलक उभरता है।"
+        }
+      }
+    ],
+    "when": {
+      "en": "In morning light the blue band separates well from the stone. At dusk a silhouette is easier to capture than the fine pattern.",
+      "hi": "सुबह नीली पट्टी पत्थर से अलग दिखती है। साँझ में बारीक नमूने से अधिक साफ़ बाहरी रूपरेखा आती है।"
+    },
+    "budget": {
+      "en": "Ten minutes suit a quick view. Allow twenty to compare two angles and return to the garden approach.",
+      "hi": "एक नज़र के लिए दस मिनट और दो कोण देखकर बाग़ के रास्ते पर लौटने के लिए बीस मिनट रखें।"
+    },
+    "worth": {
+      "en": "An easy introduction to Delhi’s tiled tombs on a garden day. For a longer quiet visit continue into the gardens.",
+      "hi": "बाग़ की सैर में दिल्ली की टाइलदार कब्रों का अच्छा परिचय है। लंबी शांत सैर के लिए बाग़ में आगे जाएँ।"
+    },
+    "extra": {
+      "question": {
+        "en": "Can I meet my driver under the dome?",
+        "hi": "क्या गुम्बद के नीचे चालक से मिल सकता हूँ?"
+      },
+      "answer": {
+        "en": "Share a roadside pickup on the garden approach. The monument occupies the centre of the junction.",
+        "hi": "बाग़ की ओर जाने वाली सड़क पर मिलने का स्थान भेजें। स्मारक चौराहे के बीच है।"
+      }
+    }
+  },
+  "chausath-khamba": {
+    "stops": [
+      {
+        "title": {
+          "en": "Count the openings",
+          "hi": "खुले हिस्से गिनें"
+        },
+        "body": {
+          "en": "Count the arches along a single face first. The number in the name includes columns inside the building.",
+          "hi": "पहले एक तरफ़ की मेहराबें गिनें। नाम की संख्या में भीतर के स्तंभ भी आते हैं।"
+        }
+      },
+      {
+        "title": {
+          "en": "Follow the lattice",
+          "hi": "जाली का क्रम देखें"
+        },
+        "body": {
+          "en": "Look for the way light breaks into small shapes across the lower panels. Move sideways to see the pattern change.",
+          "hi": "निचले फलकों पर रोशनी की छोटी आकृतियाँ देखें। बगल में चलने पर नमूना बदलता दिखेगा।"
+        }
+      },
+      {
+        "title": {
+          "en": "Look above the capitals",
+          "hi": "खंभों के सिरों के ऊपर देखें"
+        },
+        "body": {
+          "en": "Where the interior is visible, follow a column up to the arches that support the shallow domes.",
+          "hi": "जहाँ भीतर दिखे वहाँ स्तंभ से ऊपर उठती मेहराबें देखें जो छोटे गुम्बदों को सँभालती हैं।"
+        }
+      }
+    ],
+    "when": {
+      "en": "Soft light in the first half of the day helps retain detail in the white marble. Allow extra walking time on busy evenings in the basti.",
+      "hi": "दिन के पहले हिस्से की हल्की रोशनी में सफ़ेद संगमरमर की बारीकी दिखती है। बस्ती में व्यस्त शाम को चलने का अतिरिक्त समय दें।"
+    },
+    "budget": {
+      "en": "Allow 25 minutes for the courtyard or 40 for an unhurried study of the lattice. Add the walk through the lanes separately.",
+      "hi": "आँगन के लिए 25 मिनट या जालियाँ आराम से देखने के लिए 40 मिनट दें। गलियों में चलने का समय अलग रखें।"
+    },
+    "worth": {
+      "en": "Choose this stop for geometry and marble carving. Visitors who prefer open gardens may enjoy the larger enclosures across Mathura Road more.",
+      "hi": "ज्यामिति और संगमरमर की नक्काशी के लिए यहाँ आएँ। खुले बाग़ पसंद हों तो मथुरा रोड के पार बड़े परिसर अच्छे रहेंगे।"
+    },
+    "extra": {
+      "question": {
+        "en": "Is this where the poet Ghalib is buried?",
+        "hi": "क्या यही ग़ालिब की कब्र है?"
+      },
+      "answer": {
+        "en": "Ghalib has a separate grave nearby. The marble hall belongs to Mirza Aziz Koka.",
+        "hi": "ग़ालिब की कब्र पास में अलग है। संगमरमर का मंडप मिर्ज़ा अज़ीज़ कोका का है।"
+      }
+    }
+  },
+  "barah-khamba-nizamuddin": {
+    "stops": [
+      {
+        "title": {
+          "en": "Find the shared corners",
+          "hi": "साझे कोने खोजें"
+        },
+        "body": {
+          "en": "Count the supports on adjacent sides. Remember that a corner belongs to both faces when working out the total.",
+          "hi": "पास की दो ओर के सहारे गिनें। कुल जोड़ते समय ध्यान रखें कि कोने का खंभा दोनों तरफ़ से दिखता है।"
+        }
+      },
+      {
+        "title": {
+          "en": "Look through the veranda",
+          "hi": "बरामदे के पार देखें"
+        },
+        "body": {
+          "en": "Choose an opening with a tree beyond and move to one side until an inner arch frames the trunk.",
+          "hi": "पीछे पेड़ वाली मेहराब चुनें और बगल में चलें जहाँ भीतरी मेहराब तने को घेरती है।"
+        }
+      },
+      {
+        "title": {
+          "en": "Compare the roof and base",
+          "hi": "छत और आधार मिलाएँ"
+        },
+        "body": {
+          "en": "Follow the curve of the dome down to the square outline beneath it. Notice the band of small decorative forms along the parapet.",
+          "hi": "गुम्बद की वक्र रेखा से नीचे चौकोर आधार देखें। मुंडेर पर छोटी सजावटी आकृतियों की कतार पहचानें।"
+        }
+      }
+    ],
+    "when": {
+      "en": "Use the softer light before midday. The contrast between sunlit stone and shadowed openings grows strong around noon.",
+      "hi": "दोपहर से पहले हल्की रोशनी चुनें। दोपहर में धूप वाले पत्थर और अँधेरी मेहराबों का अंतर तेज़ होता है।"
+    },
+    "budget": {
+      "en": "Fifteen minutes cover the road view. Allow half an hour if the paths are open and you want to draw the plan.",
+      "hi": "सड़क से देखने को पंद्रह मिनट दें। रास्ते खुले हों और नक्शा बनाना हो तो आधा घंटा रखें।"
+    },
+    "worth": {
+      "en": "Especially useful before a walk through the basti. If you only have time for one carved interior, prioritise the marble work at Chausath Khamba.",
+      "hi": "बस्ती की सैर से पहले अच्छा पड़ाव है। सिर्फ़ एक नक्काशीदार जगह का समय हो तो चौंसठ खंभा का संगमरमर चुनें।"
+    },
+    "extra": {
+      "question": {
+        "en": "Can children see the pillars without entering the tomb?",
+        "hi": "क्या बच्चे मकबरे में गए बिना खंभे देख सकते हैं?"
+      },
+      "answer": {
+        "en": "Yes. The outer row is visible from the approach. Count the arches from a fixed point together.",
+        "hi": "हाँ। बाहरी कतार रास्ते से दिखती है। एक जगह रुककर साथ में मेहराबें गिनें।"
+      }
+    }
+  },
+  "nila-gumbad": {
+    "stops": [
+      {
+        "title": {
+          "en": "Follow the blue surface",
+          "hi": "नीली सतह देखें"
+        },
+        "body": {
+          "en": "Look for the change in colour where the dome turns away from the sun. The glaze appears different from two points on the path.",
+          "hi": "गुम्बद की धूप से दूर मुड़ती सतह का रंग देखें। रास्ते में दो जगह से टाइलों की चमक अलग दिखती है।"
+        }
+      },
+      {
+        "title": {
+          "en": "Trace the corners",
+          "hi": "कोने पहचानें"
+        },
+        "body": {
+          "en": "Find the narrow angled faces between taller openings and trace how they form an octagonal outline.",
+          "hi": "ऊँची मेहराबों के बीच पतले तिरछे फलक देखें। उनसे बनी अष्टकोणीय रूपरेखा पहचानें।"
+        }
+      },
+      {
+        "title": {
+          "en": "Study the ceiling pattern",
+          "hi": "छत का नमूना देखें"
+        },
+        "body": {
+          "en": "If the chamber is open, follow the ribs towards the central medallion. Otherwise use the conservation photographs linked below to study the design.",
+          "hi": "कक्ष खुला हो तो उभरी रेखाओं को बीच के गोल फूल तक देखें। बंद हो तो नीचे जुड़े संरक्षण चित्रों में बनावट देखें।"
+        }
+      }
+    ],
+    "when": {
+      "en": "Choose a clear morning to see the blue glaze. Leave this branch out if you arrive close to the last entry at the main garden.",
+      "hi": "नीली चमक के लिए साफ़ सुबह चुनें। मुख्य बाग़ के अंतिम प्रवेश के पास पहुँचें तो यह चक्कर छोड़ दें।"
+    },
+    "budget": {
+      "en": "Add 25–45 minutes to your main garden visit, including the walk back. Keep more time if stopping to sketch the drum.",
+      "hi": "मुख्य बाग़ की सैर में वापसी सहित 25–45 मिनट जोड़ें। आधार का चित्र बनाना हो तो अधिक समय रखें।"
+    },
+    "worth": {
+      "en": "For visitors interested in tiles and conservation this is a satisfying extension. With tired children, prioritise the central water channels and the return walk.",
+      "hi": "टाइलों और संरक्षण में रुचि हो तो यह चक्कर अच्छा है। थके बच्चों के साथ बीच की नहरों और वापसी को प्राथमिकता दें।"
+    },
+    "extra": {
+      "question": {
+        "en": "Can I finish at the railway station through this garden?",
+        "hi": "क्या इस बाग़ से सीधे रेलवे स्टेशन निकल सकते हैं?"
+      },
+      "answer": {
+        "en": "Plan to return to the designated visitor exit and arrange a separate ride to the station. Proximity on the map does not ensure a public exit.",
+        "hi": "तय आगंतुक निकास से लौटकर स्टेशन तक अलग सवारी लें। नक्शे पर पास होने से सार्वजनिक निकास नहीं मिलता।"
+      }
+    }
   }
 }

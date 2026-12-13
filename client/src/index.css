@@ -41,3 +41,11 @@
 .old-city-links .text-link{display:inline;line-height:1.65}
 #chandni-walk,#city-gates{scroll-margin-top:6rem}
 .guide-page .choice img[width]{height:auto}
+.topbar.place-header{height:auto;min-height:82px;gap:22px;padding-block:16px}
+.place-header .place-identity{display:flex;align-items:center;gap:12px;min-width:0;font:600 clamp(18px,1.8vw,25px)/1.24 "DM Serif Display",Georgia,serif;color:var(--ink)}
+.place-identity span{overflow-wrap:anywhere;text-wrap:balance}
+.place-identity img,.place-header .menu-button,.place-header .nav-links{flex-shrink:0}
+html[lang=hi] .place-identity{font-family:"Noto Sans Devanagari",sans-serif;line-height:1.4}
+#nizamuddin-gardens,#nizamuddin-basti{scroll-margin-top:6rem}
+.guide-page img[src$="/nila-gumbad.webp"]{object-fit:contain;background:#ebe7db}
+@media(max-width:850px){.topbar.place-header{min-height:70px;padding-block:13px;gap:12px}.place-header .nav-links.open{top:100%}.place-header .place-identity{gap:9px}.place-header .place-identity img{width:29px;height:29px}}

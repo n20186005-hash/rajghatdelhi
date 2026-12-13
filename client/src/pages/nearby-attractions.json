@@ -4462,5 +4462,569 @@
     },
     "width": 960,
     "height": 878
+  },
+  {
+    "slug": "rahim-tomb",
+    "group": "east",
+    "duration": "45–70",
+    "image": "/assets/nearby/rahim-tomb.webp",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Mousoleum_of_Abdul_Rahim_Khan-i-Khanan.jpg",
+    "source": "https://www.nizamuddinrenewal.org/annualreport/annual_report_2025.pdf#page=53",
+    "reference": "https://www.nizamuddinrenewal.org/annualreport/annual_report_2025.pdf#page=53",
+    "stewardshipSource": "https://www.nizamuddinrenewal.org/annualreport/annual_report_2025.pdf#page=53",
+    "hoursSource": null,
+    "entrySource": "https://asi.gov.in/admin/whatsnew/download/1172",
+    "name": {
+      "en": "Rahim’s Tomb",
+      "hi": "रहीम का मकबरा"
+    },
+    "displayAddress": {
+      "en": "Mathura Road, Nizamuddin East",
+      "hi": "मथुरा रोड, निज़ामुद्दीन पूर्व"
+    },
+    "kind": {
+      "en": "Mughal garden mausoleum",
+      "hi": "मुग़ल उद्यान मकबरा"
+    },
+    "manager": {
+      "en": "Archaeological Survey of India",
+      "hi": "भारतीय पुरातत्त्व सर्वेक्षण"
+    },
+    "stewardship": {
+      "en": "The Archaeological Survey of India worked with the Aga Khan Trust for Culture on the conservation completed in 2020. The exhibition documents repairs alongside the poet’s life.",
+      "hi": "भारतीय पुरातत्त्व सर्वेक्षण और आगा ख़ान संस्कृति न्यास ने मिलकर 2020 में संरक्षण पूरा किया। प्रदर्शनी में कवि के जीवन के साथ मरम्मत का क्रम भी दिखता है।"
+    },
+    "hours": {
+      "en": "Plan a daylight visit and check the last admission for Khan-i-Khana at the ticket counter before adding the garden walk.",
+      "hi": "दिन में आएँ और बाग़ की सैर जोड़ने से पहले टिकट खिड़की पर ख़ानख़ाना का अंतिम प्रवेश पूछें।"
+    },
+    "tickets": {
+      "en": "Paid admission to the monument. The ticket listing uses the title Khan-i-Khana.",
+      "hi": "स्मारक में प्रवेश सशुल्क है। टिकट सूची में ख़ानख़ाना नाम देखें।"
+    },
+    "transit": {
+      "en": "Ask for the tomb of Abdur Rahim Khan-i-Khanan on Mathura Road. From the basti return to a main road and take an auto to its visitor entrance.",
+      "hi": "मथुरा रोड पर अब्दुर्रहीम ख़ानख़ाना का मकबरा बताएँ। बस्ती से मुख्य सड़क पर लौटकर आगंतुक द्वार तक ऑटो लें।"
+    },
+    "about": {
+      "en": "A long row of shaded arches supports a high red sandstone tomb. Walk far enough back to see the base and dome together, then look closely at the decoration under a single arch.",
+      "hi": "छायादार मेहराबों की लंबी कतार पर लाल बलुआ पत्थर का ऊँचा मकबरा है। पीछे से आधार और गुम्बद साथ देखें और फिर एक मेहराब के नीचे की सजावट पास से देखें।"
+    },
+    "history": {
+      "en": "Abdur Rahim Khan-i-Khanan, a poet and courtier of Akbar, commissioned the tomb for his wife Mah Banu in the late sixteenth century. He was later buried here too. The building borrows the raised platform and garden setting of nearby Humayun’s Tomb.",
+      "hi": "अकबर के दरबारी और कवि अब्दुर्रहीम ख़ानख़ाना ने सोलहवीं सदी के अंत में अपनी पत्नी माह बानू के लिए यह मकबरा बनवाया। बाद में रहीम भी यहीं दफ़न हुए। ऊँचे चबूतरे और बाग़ में पास के हुमायूँ के मकबरे की झलक मिलती है।"
+    },
+    "address": "Mathura Road, Nizamuddin East",
+    "mapQuery": "Rahim’s Tomb, Mathura Road, Nizamuddin East",
+    "lookFor": {
+      "en": "Choose a short couplet by Rahim before arriving. Read it quietly in the garden and compare its everyday language with the grand court title on the entrance board.",
+      "hi": "आने से पहले रहीम का एक दोहा चुनें। बाग़ में चुपचाप पढ़कर उसकी सहज भाषा और प्रवेश पट्ट पर लिखी शाही उपाधि का अंतर देखें।"
+    },
+    "route": {
+      "hi": [
+        "परिचय प्रदर्शनी में पुराने बाग़ की रूपरेखा देखें।",
+        "चबूतरे के किनारे से सीढ़ियों तक जाएँ और खुले तल देखें।",
+        "दूसरे लॉन से लौटकर कोनों की छतरियाँ देखें।"
+      ],
+      "en": [
+        "Begin at the interpretation display and note the outline of the original garden.",
+        "Follow one side of the plinth towards the stairs and check which levels are open.",
+        "Return by the opposite lawn for a final view of the corner pavilions."
+      ]
+    },
+    "visitTip": {
+      "en": "For visitors avoiding stairs, make a circuit at garden level and ask staff about the exhibition approach before climbing.",
+      "hi": "सीढ़ियों से बचना हो तो बाग़ के तल पर चक्कर लगाएँ और प्रदर्शनी का रास्ता कर्मचारियों से पूछें।"
+    },
+    "photoTip": {
+      "en": "Centre the large arch over the lower arcade from the lawn.",
+      "hi": "लॉन से ऊपरी मेहराब को नीचे की कतार के बीच रखें।"
+    },
+    "photoExtra": {
+      "en": "For a second view, move towards a corner until two façades and a pavilion appear together.",
+      "hi": "कोने से दोनों मुखभाग और एक छतरी साथ लें।"
+    },
+    "visitorQuestion": {
+      "question": {
+        "en": "Is Rahim the poet the same person as Khan-i-Khanan?",
+        "hi": "क्या कवि रहीम और ख़ानख़ाना एक ही व्यक्ति हैं?"
+      },
+      "answer": {
+        "en": "Yes. One name appears in his verses and the other is his court title. Both identify this monument.",
+        "hi": "हाँ। एक नाम उनके दोहों में है और दूसरा दरबारी ख़िताब है। दोनों इसी स्मारक के नाम हैं।"
+      }
+    },
+    "width": 960,
+    "height": 448
+  },
+  {
+    "slug": "isa-khan-tomb",
+    "group": "east",
+    "duration": "30–45",
+    "image": "/assets/nearby/isa-khan-tomb.webp",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Isha_Khan_Niyazi%27s_tomb_-_Delhi_297_HT.jpg",
+    "source": "https://www.nizamuddinrenewal.org/conservation/isa-khan/images/isa-khan-complex-annual-report-section.pdf#page=32",
+    "reference": "https://www.nizamuddinrenewal.org/conservation/isa-khan/images/isa-khan-complex-annual-report-section.pdf#page=32",
+    "stewardshipSource": "https://www.nizamuddinrenewal.org/conservation/isa-khan/images/isa-khan-complex-annual-report-section.pdf#page=32",
+    "hoursSource": null,
+    "entrySource": "https://asi.gov.in/admin/whatsnew/download/1172",
+    "name": {
+      "en": "Isa Khan’s Tomb",
+      "hi": "ईसा ख़ाँ का मकबरा"
+    },
+    "displayAddress": {
+      "en": "Humayun’s Tomb complex, Nizamuddin",
+      "hi": "हुमायूँ का मकबरा परिसर, निज़ामुद्दीन"
+    },
+    "kind": {
+      "en": "Octagonal tomb, mosque and sunken garden",
+      "hi": "अष्टकोणीय मकबरा, मस्जिद और नीचा बाग़"
+    },
+    "manager": {
+      "en": "Archaeological Survey of India",
+      "hi": "भारतीय पुरातत्त्व सर्वेक्षण"
+    },
+    "stewardship": {
+      "en": "The protected enclosure sits within the Humayun’s Tomb visitor circuit. Conservation teams recovered the change of level between the inner and outer gardens.",
+      "hi": "संरक्षित घेरा हुमायूँ के मकबरे के भ्रमण मार्ग में है। संरक्षण दल ने अंदर और बाहर के बाग़ों की ऊँचाई का पुराना अंतर फिर उजागर किया।"
+    },
+    "hours": {
+      "en": "Follow the main complex’s daytime schedule. Visit the enclosure early in your circuit so that the return walk fits before closing.",
+      "hi": "मुख्य परिसर के दिन के समय का पालन करें। शुरुआत में यहाँ आएँ ताकि बंद होने से पहले वापसी हो सके।"
+    },
+    "tickets": {
+      "en": "Enter with admission to the Humayun’s Tomb complex. Follow the sign for Isa Khan inside the visitor route.",
+      "hi": "हुमायूँ का मकबरा परिसर का प्रवेश लेकर भीतर ईसा ख़ाँ के संकेत पर चलें।"
+    },
+    "transit": {
+      "en": "From JLN Stadium metro take an auto to Humayun’s Tomb. Inside the entrance area look for the marked turn to Isa Khan before continuing towards the main mausoleum.",
+      "hi": "जवाहरलाल नेहरू स्टेडियम मेट्रो से हुमायूँ के मकबरे तक ऑटो लें। मुख्य मकबरे की ओर जाने से पहले प्रवेश क्षेत्र में ईसा ख़ाँ का मोड़ देखें।"
+    },
+    "about": {
+      "en": "A low enclosure opens into a garden where nearly every turn repeats the same eight-sided shape. Walk around the veranda before heading for the much larger Mughal garden nearby.",
+      "hi": "नीचे घेरे के भीतर बाग़ में कई जगह आठ भुजाओं का आकार दोहराया गया है। पास के बड़े मुग़ल बाग़ में जाने से पहले बरामदे का चक्कर लगाएँ।"
+    },
+    "history": {
+      "en": "Built in 1547–48 for Isa Khan Niyazi, a noble of the Sur period, this tomb predates Humayun’s mausoleum. A separate mosque and a garden wall enclose a more intimate setting than the long axial approach next door.",
+      "hi": "सूर काल के अमीर ईसा ख़ाँ नियाज़ी के लिए 1547–48 में बना यह मकबरा हुमायूँ के मकबरे से पुराना है। अलग मस्जिद और बाग़ की दीवार के बीच का घेरा पड़ोसी मकबरे के लंबे सीधे रास्ते से छोटा है।"
+    },
+    "address": "Humayun’s Tomb complex, Nizamuddin",
+    "mapQuery": "Isa Khan’s Tomb, Humayun’s Tomb complex, Nizamuddin",
+    "lookFor": {
+      "en": "Sketch the garden as two nested outlines. Mark the lower ground and use the drawing again when you reach the four-part garden at Humayun’s Tomb.",
+      "hi": "बाग़ की दो रूपरेखाएँ एक के भीतर एक बनाएँ। नीची ज़मीन चिह्नित करें और हुमायूँ के चारबाग़ में पहुँचकर चित्र फिर देखें।"
+    },
+    "route": {
+      "hi": [
+        "घेरे के प्रवेश से पूरी छत देखें।",
+        "बाहरी रास्ते पर चलकर मस्जिद के सामने दोनों स्तर देखें।",
+        "दीवार के साथ आगे बढ़ने के बजाय मुख्य बाग़ के संकेत वाले मार्ग पर लौटें।"
+      ],
+      "en": [
+        "Pause at the enclosure entrance for a full view of the roof.",
+        "Walk the outer path and stop opposite the mosque to compare the two levels.",
+        "Return to the signed path towards the main garden rather than following the perimeter wall."
+      ]
+    },
+    "visitTip": {
+      "en": "Changes of level can be hard to spot when looking up. Pause to study the roof and check the ground before walking on.",
+      "hi": "ऊपर देखते समय ज़मीन की ऊँचाई का अंतर छूट सकता है। छत देखने को रुकें और आगे बढ़ने से पहले रास्ता देखें।"
+    },
+    "photoTip": {
+      "en": "Frame two angled faces together with the main dome above.",
+      "hi": "मुख्य गुम्बद के नीचे दो कोणदार फलक साथ लें।"
+    },
+    "photoExtra": {
+      "en": "From the entrance include the garden edge to show how low the outer ground sits.",
+      "hi": "प्रवेश से बाग़ का किनारा लेकर नीची ज़मीन का अंतर दिखाएँ।"
+    },
+    "visitorQuestion": {
+      "question": {
+        "en": "Is this the large red and white tomb in the photographs?",
+        "hi": "क्या यह तस्वीरों वाला विशाल लाल और सफ़ेद मकबरा है?"
+      },
+      "answer": {
+        "en": "The large building on a high platform is Humayun’s Tomb. Look for the lower octagon ringed by small pavilions here.",
+        "hi": "ऊँचे चबूतरे वाली बड़ी इमारत हुमायूँ का मकबरा है। यहाँ छोटी छतरियों से घिरा नीचा अष्टकोण देखें।"
+      }
+    },
+    "width": 960,
+    "height": 641
+  },
+  {
+    "slug": "sabz-burj",
+    "group": "east",
+    "duration": "10–20",
+    "image": "/assets/nearby/sabz-burj.webp",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Sabj_Burj_DSC8428-3.jpg",
+    "source": "https://www.nizamuddinrenewal.org/conservation/sabz-burj/data/conservation.php",
+    "reference": "https://www.nizamuddinrenewal.org/conservation/sabz-burj/data/conservation.php",
+    "stewardshipSource": "https://www.nizamuddinrenewal.org/conservation/sabz-burj/data/conservation.php",
+    "hoursSource": null,
+    "entrySource": null,
+    "name": {
+      "en": "Sabz Burj",
+      "hi": "सब्ज़ बुर्ज"
+    },
+    "displayAddress": {
+      "en": "Mathura Road and Lodhi Road junction, Nizamuddin",
+      "hi": "मथुरा रोड और लोदी रोड का चौराहा, निज़ामुद्दीन"
+    },
+    "kind": {
+      "en": "Tiled garden tomb at a roundabout",
+      "hi": "चौराहे पर टाइलों वाला मकबरा"
+    },
+    "manager": {
+      "en": "Archaeological Survey of India",
+      "hi": "भारतीय पुरातत्त्व सर्वेक्षण"
+    },
+    "stewardship": {
+      "en": "Conservation by the Aga Khan Trust for Culture with the Archaeological Survey of India focused on tilework, plaster and painted surfaces. This walk stays on the public pavement.",
+      "hi": "आगा ख़ान संस्कृति न्यास और भारतीय पुरातत्त्व सर्वेक्षण के संरक्षण में टाइलों, पलस्तर और चित्रित सतहों पर ध्यान दिया गया। यह सैर सार्वजनिक फुटपाथ पर रहती है।"
+    },
+    "hours": {
+      "en": "View the exterior in daylight. The walk does not depend on interior access.",
+      "hi": "दिन में बाहर से देखें। सैर के लिए भीतर प्रवेश की ज़रूरत नहीं है।"
+    },
+    "tickets": {
+      "en": "Free from the pavement. The ticket for Humayun’s Tomb applies at the separate garden entrance.",
+      "hi": "फुटपाथ से देखना निःशुल्क है। हुमायूँ के मकबरे का टिकट अलग बाग़ प्रवेश पर लगता है।"
+    },
+    "transit": {
+      "en": "Set your drop-off on the Humayun’s Tomb approach road and walk back to a clear pavement view of the junction. Avoid a stop on the roundabout.",
+      "hi": "हुमायूँ के मकबरे की ओर जाने वाली सड़क पर उतरकर चौराहे के साफ़ दृश्य तक फुटपाथ पर लौटें। गोल चक्कर पर गाड़ी न रोकें।"
+    },
+    "about": {
+      "en": "A tall blue dome appears before the gardens of Nizamuddin come into view. From the footpath you can pick out a band of coloured tiles just where the dome rises from its drum.",
+      "hi": "निज़ामुद्दीन के बाग़ों से पहले ऊँचा नीला गुम्बद दिखता है। फुटपाथ से गुम्बद के गोल आधार पर रंगीन टाइलों की पट्टी पहचान सकते हैं।"
+    },
+    "history": {
+      "en": "The building reflects early sixteenth-century Timurid design. Its name evokes green, yet blue dominates the roof today. Look for the smaller green and turquoise details in the patterned bands.",
+      "hi": "इमारत में सोलहवीं सदी के आरंभ की तैमूरी शैली दिखती है। नाम हरे रंग से जुड़ा है लेकिन आज छत पर नीला रंग प्रमुख है। पट्टियों के बीच हरे और फ़िरोज़ी अंश खोजें।"
+    },
+    "address": "Mathura Road and Lodhi Road junction, Nizamuddin",
+    "mapQuery": "Sabz Burj, Mathura Road and Lodhi Road junction, Nizamuddin",
+    "lookFor": {
+      "en": "Make a colour note on your phone. When you reach Isa Khan’s Tomb, compare the bold continuous roof here with the smaller surviving glazed patches there.",
+      "hi": "फ़ोन में रंग लिखें। ईसा ख़ाँ के मकबरे पर यहाँ की लगातार रंगीन छत की तुलना वहाँ बची छोटी चमकदार टाइलों से करें।"
+    },
+    "route": {
+      "hi": [
+        "बाग़ के रास्ते से चौराहा पहचानें।",
+        "मुड़ती गाड़ियों से दूर खुली जगह चुनकर पहले ऊपरी आधा हिस्सा देखें।",
+        "बाग़ के आगंतुक प्रवेश तक उसी फुटपाथ से लौटें।"
+      ],
+      "en": [
+        "Locate the junction from the garden approach.",
+        "Choose a clear spot away from turning vehicles and study the upper half first.",
+        "Return along the same pavement for the garden visitor entrance."
+      ]
+    },
+    "visitTip": {
+      "en": "The best view is across the road. Stay on the footpath even when the central island looks closer.",
+      "hi": "सड़क पार से अच्छा दृश्य मिलता है। बीच का घेरा पास लगे तब भी फुटपाथ पर रहें।"
+    },
+    "photoTip": {
+      "en": "Place the dome against open sky above the trees.",
+      "hi": "पेड़ों के ऊपर खुले आकाश में गुम्बद रखें।"
+    },
+    "photoExtra": {
+      "en": "Zoom in on the tile band between passing buses from a stationary position.",
+      "hi": "स्थिर खड़े होकर बसें निकलने के बीच पट्टी पर ज़ूम करें।"
+    },
+    "visitorQuestion": {
+      "question": {
+        "en": "Is this Nila Gumbad?",
+        "hi": "क्या यही नीला गुम्बद है?"
+      },
+      "answer": {
+        "en": "Sabz Burj stands at the road junction. Nila Gumbad lies near the eastern edge of the Humayun’s Tomb grounds.",
+        "hi": "सब्ज़ बुर्ज चौराहे पर है। नीला गुम्बद हुमायूँ के मकबरे के पूर्वी किनारे के पास है।"
+      }
+    },
+    "width": 960,
+    "height": 640
+  },
+  {
+    "slug": "chausath-khamba",
+    "group": "east",
+    "duration": "25–40",
+    "image": "/assets/nearby/chausath-khamba.webp",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Chaunsath_Khamba_06.jpg",
+    "source": "https://www.nizamuddinrenewal.org/conservation/chausath-khamba/images/chausath-khamba-annual-report-section.pdf#page=19",
+    "reference": "https://www.nizamuddinrenewal.org/conservation/chausath-khamba/images/chausath-khamba-annual-report-section.pdf#page=19",
+    "stewardshipSource": "https://www.nizamuddinrenewal.org/conservation/chausath-khamba/images/chausath-khamba-annual-report-section.pdf#page=19",
+    "hoursSource": null,
+    "entrySource": null,
+    "name": {
+      "en": "Chausath Khamba",
+      "hi": "चौंसठ खंभा"
+    },
+    "displayAddress": {
+      "en": "Near Ghalib’s tomb, Hazrat Nizamuddin Basti",
+      "hi": "ग़ालिब के मकबरे के पास, हज़रत निज़ामुद्दीन बस्ती"
+    },
+    "kind": {
+      "en": "Marble mausoleum with a pillared hall",
+      "hi": "स्तंभों वाले मंडप का संगमरमर का मकबरा"
+    },
+    "manager": {
+      "en": "Archaeological Survey of India",
+      "hi": "भारतीय पुरातत्त्व सर्वेक्षण"
+    },
+    "stewardship": {
+      "en": "The conservation team worked on the marble structure one roof section at a time. Follow the courtyard attendant’s directions for access to the hall.",
+      "hi": "संरक्षण दल ने संगमरमर की छत के एक-एक खंड पर काम किया। मंडप में प्रवेश के लिए आँगन के कर्मचारी के निर्देश मानें।"
+    },
+    "hours": {
+      "en": "Plan a daytime visit. Check the courtyard gate for access to the screens and interior.",
+      "hi": "दिन में आएँ। जालियों और भीतर पहुँच के लिए आँगन के द्वार पर पूछें।"
+    },
+    "tickets": {
+      "en": "No ticket is required for the exterior approach. Ask the attendant before entering the enclosure.",
+      "hi": "बाहर से देखने के लिए टिकट नहीं है। घेरे में जाने से पहले कर्मचारी से पूछें।"
+    },
+    "transit": {
+      "en": "Take an auto to the edge of Nizamuddin Basti and continue on foot towards Ghalib’s tomb. Ask for Chausath Khamba before entering the dargah queue.",
+      "hi": "निज़ामुद्दीन बस्ती के किनारे तक ऑटो लें और ग़ालिब के मकबरे की ओर चलें। दरगाह की कतार में लगने से पहले चौंसठ खंभा पूछें।"
+    },
+    "about": {
+      "en": "Seen from the courtyard, the pale marble pavilion has an almost level roofline. Step to one side and the columns form a succession of frames, each enclosing another arch.",
+      "hi": "आँगन से हल्के संगमरमर के मंडप की छत लगभग सपाट दिखती है। किनारे जाने पर खंभों के बीच एक के भीतर दूसरी मेहराब दिखाई देती है।"
+    },
+    "history": {
+      "en": "Built in 1623–24 for Mirza Aziz Koka, Akbar’s foster brother, the monument takes its name from sixty-four marble pillars. Twenty-five small domes cover the bays of the hall.",
+      "hi": "अकबर के दूधभाई मिर्ज़ा अज़ीज़ कोका के लिए 1623–24 में बने स्मारक का नाम संगमरमर के चौंसठ स्तंभों से पड़ा। मंडप के खंडों पर पच्चीस छोटे गुम्बद हैं।"
+    },
+    "address": "Near Ghalib’s tomb, Hazrat Nizamuddin Basti",
+    "mapQuery": "Chausath Khamba, Near Ghalib’s tomb, Hazrat Nizamuddin Basti",
+    "lookFor": {
+      "en": "Draw a grid of five rows and five columns. Use each square for a roof bay and notice how the many small domes create a different space from a single monumental chamber.",
+      "hi": "पाँच पंक्तियों और पाँच खानों की जाली बनाएँ। हर खाने को छत का खंड मानकर समझें कि छोटे गुम्बद एक बड़े कक्ष से अलग जगह कैसे बनाते हैं।"
+    },
+    "route": {
+      "hi": [
+        "आँगन के किनारे से पूरा मुखभाग देखें।",
+        "दोनों ओर की संगमरमर जालियाँ देखने के लिए कोना चुनें।",
+        "निकास के पास दरगाह जाने वाली गली पहचानें।"
+      ],
+      "en": [
+        "Start with the whole façade from the courtyard edge.",
+        "Choose one corner to follow the marble screens on two sides.",
+        "Pause near the exit to find the onward lane to the shrine."
+      ]
+    },
+    "visitTip": {
+      "en": "Leave the screens untouched. Keep voices low near graves and put the camera away when families are paying respects.",
+      "hi": "जालियों को न छुएँ। कब्रों के पास धीमे बोलें और परिवार श्रद्धांजलि दे रहे हों तो कैमरा रख दें।"
+    },
+    "photoTip": {
+      "en": "Align two rows of pillars from a corner of the court.",
+      "hi": "आँगन के कोने से खंभों की दो कतारें सीध में लें।"
+    },
+    "photoExtra": {
+      "en": "Lower exposure slightly to keep the pattern in sunlit marble visible.",
+      "hi": "धूप में संगमरमर का नमूना बचाने के लिए तस्वीर की रोशनी थोड़ी घटाएँ।"
+    },
+    "visitorQuestion": {
+      "question": {
+        "en": "Can I count all sixty-four pillars from the gate?",
+        "hi": "क्या द्वार से सभी चौंसठ खंभे गिन सकते हैं?"
+      },
+      "answer": {
+        "en": "Several rows overlap. Count a single row and use the corner view to understand how the hall extends in depth.",
+        "hi": "कई कतारें एक दूसरे को ढकती हैं। एक कतार गिनें और कोने से मंडप की गहराई समझें।"
+      }
+    },
+    "width": 960,
+    "height": 640
+  },
+  {
+    "slug": "barah-khamba-nizamuddin",
+    "group": "east",
+    "duration": "15–30",
+    "image": "/assets/nearby/barah-khamba-nizamuddin.webp",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Barakhamba_Monument.JPG",
+    "source": "https://www.nizamuddinrenewal.org/conservation/barah-khamba/images/barah-khamba-project-brief.pdf",
+    "reference": "https://www.nizamuddinrenewal.org/conservation/barah-khamba/images/barah-khamba-project-brief.pdf",
+    "stewardshipSource": "https://www.nizamuddinrenewal.org/conservation/barah-khamba/images/barah-khamba-project-brief.pdf",
+    "hoursSource": null,
+    "entrySource": null,
+    "name": {
+      "en": "Barah Khamba, Nizamuddin",
+      "hi": "बारह खंभा, निज़ामुद्दीन"
+    },
+    "displayAddress": {
+      "en": "Eastern end of Lodhi Road, Nizamuddin Basti",
+      "hi": "लोदी रोड का पूर्वी सिरा, निज़ामुद्दीन बस्ती"
+    },
+    "kind": {
+      "en": "Lodi-period tomb and open arcade",
+      "hi": "लोदी काल का मकबरा और खुला बरामदा"
+    },
+    "manager": {
+      "en": "Archaeological Survey of India",
+      "hi": "भारतीय पुरातत्त्व सर्वेक्षण"
+    },
+    "stewardship": {
+      "en": "The protected monument and its garden were the focus of a conservation partnership between the Archaeological Survey of India and the Aga Khan Trust for Culture.",
+      "hi": "भारतीय पुरातत्त्व सर्वेक्षण और आगा ख़ान संस्कृति न्यास ने मिलकर संरक्षित स्मारक और उसके बाग़ के संरक्षण पर काम किया।"
+    },
+    "hours": {
+      "en": "Look from Lodhi Road during daylight. Follow the gate notice for access to the garden paths.",
+      "hi": "दिन में लोदी रोड से देखें। बाग़ के रास्तों पर जाने के लिए द्वार की सूचना मानें।"
+    },
+    "tickets": {
+      "en": "No admission charge for the street view.",
+      "hi": "सड़क से देखने का कोई शुल्क नहीं है।"
+    },
+    "transit": {
+      "en": "Ask for the twelve-pillared monument near the northern approach to Nizamuddin Dargah. From JLN Stadium metro take an auto along Lodhi Road.",
+      "hi": "निज़ामुद्दीन दरगाह के उत्तरी रास्ते के पास बारह खंभों वाला स्मारक बताएँ। जवाहरलाल नेहरू स्टेडियम मेट्रो से लोदी रोड पर ऑटो लें।"
+    },
+    "about": {
+      "en": "A broad dome hangs above an unusually open ground level. Stand at a corner and you can see trees through a sequence of arches, as if the garden continued right through the building.",
+      "hi": "चौड़े गुम्बद के नीचे भूतल काफ़ी खुला है। कोने से मेहराबों के पार पेड़ ऐसे दिखते हैं जैसे बाग़ इमारत के बीच से निकल रहा हो।"
+    },
+    "history": {
+      "en": "This sixteenth-century tomb belongs to the Lodi tradition. Its name comes from the twelve pillars arranged along the four sides. The open veranda gives the small building a very different silhouette from the taller Mughal tombs nearby.",
+      "hi": "सोलहवीं सदी का यह मकबरा लोदी परंपरा का है। चारों ओर लगे बारह खंभों से इसका नाम पड़ा। खुले बरामदे से इसकी रूपरेखा पास के ऊँचे मुग़ल मकबरों से अलग दिखती है।"
+    },
+    "address": "Eastern end of Lodhi Road, Nizamuddin Basti",
+    "mapQuery": "Barah Khamba, Nizamuddin, Eastern end of Lodhi Road, Nizamuddin Basti",
+    "lookFor": {
+      "en": "Try the same counting exercise at Chausath Khamba. Compare how twelve outer pillars hold an open veranda here while a much denser grid defines the marble hall deeper in the basti.",
+      "hi": "चौंसठ खंभा में भी खंभे गिनें। यहाँ बारह बाहरी खंभों का खुला बरामदा है जबकि बस्ती के भीतर संगमरमर का मंडप घनी कतारों से बनता है।"
+    },
+    "route": {
+      "hi": [
+        "उतरने से पहले लोदी रोड की निशानी जाँचें।",
+        "पहले पूरा दृश्य देखें और फिर खुले रास्ते से तिरछा कोण लें।",
+        "ग़ालिब की कब्र की ओर जाने के लिए बस्ती के रास्ते पर लौटें।"
+      ],
+      "en": [
+        "Check the Lodhi Road landmark before leaving the vehicle.",
+        "Begin with a broad view, then move to an angled view from an open path.",
+        "Return to the basti approach for the walk towards Ghalib’s grave."
+      ]
+    },
+    "visitTip": {
+      "en": "Keep to paths and avoid climbing on the plinth for a higher angle. Use the roadside view if the garden gate is shut.",
+      "hi": "रास्ते पर रहें और ऊँची तस्वीर के लिए चबूतरे पर न चढ़ें। बाग़ का द्वार बंद हो तो सड़क से देखें।"
+    },
+    "photoTip": {
+      "en": "Use two adjoining façades to show the square plan.",
+      "hi": "चौकोर बनावट दिखाने के लिए दो सटे हुए मुखभाग साथ लें।"
+    },
+    "photoExtra": {
+      "en": "Expose for the sunlit stone and let the shaded openings outline the columns.",
+      "hi": "धूप वाले पत्थर पर रोशनी तय करें ताकि छाया खंभों की रेखा उभारे।"
+    },
+    "visitorQuestion": {
+      "question": {
+        "en": "Should I get off at Barakhamba Road metro?",
+        "hi": "क्या बाराखंभा रोड मेट्रो पर उतरूँ?"
+      },
+      "answer": {
+        "en": "That station serves central Delhi. Use the Nizamuddin and Lodhi Road location for this tomb.",
+        "hi": "वह स्टेशन मध्य दिल्ली में है। इस मकबरे के लिए निज़ामुद्दीन और लोदी रोड वाला स्थान लें।"
+      }
+    },
+    "width": 960,
+    "height": 648
+  },
+  {
+    "slug": "nila-gumbad",
+    "group": "east",
+    "duration": "25–45",
+    "image": "/assets/nearby/nila-gumbad.webp",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Nila_Gumbad_view.jpg",
+    "source": "https://www.nizamuddinrenewal.org/conservation/nila-gumbad/images/nila-gumbad-annual-report-section.pdf#page=22",
+    "reference": "https://www.nizamuddinrenewal.org/conservation/nila-gumbad/images/nila-gumbad-annual-report-section.pdf#page=22",
+    "stewardshipSource": "https://www.nizamuddinrenewal.org/conservation/nila-gumbad/images/nila-gumbad-annual-report-section.pdf#page=22",
+    "hoursSource": null,
+    "entrySource": "https://asi.gov.in/admin/whatsnew/download/1172",
+    "name": {
+      "en": "Nila Gumbad",
+      "hi": "नीला गुम्बद"
+    },
+    "displayAddress": {
+      "en": "Eastern edge of Humayun’s Tomb gardens, Nizamuddin",
+      "hi": "हुमायूँ के मकबरे के बाग़ का पूर्वी किनारा, निज़ामुद्दीन"
+    },
+    "kind": {
+      "en": "Blue-tiled domed monument",
+      "hi": "नीली टाइलों वाला स्मारक"
+    },
+    "manager": {
+      "en": "Archaeological Survey of India",
+      "hi": "भारतीय पुरातत्त्व सर्वेक्षण"
+    },
+    "stewardship": {
+      "en": "The Archaeological Survey of India and the Aga Khan Trust for Culture conserved the monument and worked to restore its connection with the neighbouring garden complex.",
+      "hi": "भारतीय पुरातत्त्व सर्वेक्षण और आगा ख़ान संस्कृति न्यास ने स्मारक के संरक्षण और पड़ोसी बाग़ से उसका पुराना संपर्क बहाल करने पर काम किया।"
+    },
+    "hours": {
+      "en": "Plan this detour while the main gardens are open in daylight. Ask whether the eastern path is open before setting out.",
+      "hi": "मुख्य बाग़ दिन में खुले हों तभी यह चक्कर रखें। निकलने से पहले पूर्वी रास्ते की स्थिति पूछें।"
+    },
+    "tickets": {
+      "en": "This route starts inside the paid Humayun’s Tomb grounds. Ask for the current visitor path before leaving the ticketed area.",
+      "hi": "यह सैर हुमायूँ के मकबरे के सशुल्क परिसर के भीतर से शुरू होती है। टिकट क्षेत्र छोड़ने से पहले आज का रास्ता पूछें।"
+    },
+    "transit": {
+      "en": "Use the Humayun’s Tomb visitor entrance. Ask staff for Nila Gumbad towards the railway side and follow the marked garden path. Avoid navigating by car to the dome itself.",
+      "hi": "हुमायूँ के मकबरे के प्रवेश से आएँ। कर्मचारियों से रेलवे की ओर नीला गुम्बद पूछकर चिह्नित बाग़ मार्ग लें। गुम्बद के ठीक पास गाड़ी ले जाने की कोशिश न करें।"
+    },
+    "about": {
+      "en": "Beyond the main garden axis, a smaller dome draws the eye with blue tiles and a tall drum. Look back occasionally as you walk. The contrast in scale becomes clearer with distance.",
+      "hi": "मुख्य बाग़ की धुरी से आगे नीली टाइलों और ऊँचे आधार वाला छोटा गुम्बद ध्यान खींचता है। चलते हुए पीछे देखें। दूरी से दोनों इमारतों के आकार का अंतर साफ़ होगा।"
+    },
+    "history": {
+      "en": "Nila Gumbad belongs to the early Mughal landscape of Nizamuddin. Railway development altered its relationship with the gardens. Conservation work has addressed both the building and the paths that connect it to the surrounding monuments.",
+      "hi": "नीला गुम्बद निज़ामुद्दीन के आरंभिक मुग़ल परिदृश्य का हिस्सा है। रेलवे के विकास से बाग़ों के साथ इसका संबंध बदला। संरक्षण में इमारत और आसपास के स्मारकों से जुड़ते रास्तों दोनों पर काम हुआ।"
+    },
+    "address": "Eastern edge of Humayun’s Tomb gardens, Nizamuddin",
+    "mapQuery": "Nila Gumbad, Eastern edge of Humayun’s Tomb gardens, Nizamuddin",
+    "lookFor": {
+      "en": "Compare the roof colour with Sabz Burj on the way out. Try identifying each dome by its surroundings alone, the edge of a garden here and a busy road junction there.",
+      "hi": "लौटते समय छत का रंग सब्ज़ बुर्ज से मिलाएँ। दोनों को केवल आसपास से पहचानें। यहाँ बाग़ का किनारा है और वहाँ व्यस्त चौराहा।"
+    },
+    "route": {
+      "hi": [
+        "शाही चबूतरे के बाद कर्मचारी से पूर्वी रास्ता पूछें।",
+        "पहला खुला दृश्य मिलने पर रुकें और फिर छोटे स्मारक की ओर बढ़ें।",
+        "वापसी के लिए समय रखकर संकेतों से मुख्य निकास तक लौटें।"
+      ],
+      "en": [
+        "After the imperial terrace, confirm the eastern path with an attendant.",
+        "Stop at the first open view before continuing towards the smaller monument.",
+        "Retrace the signed route to the main visitor exit, keeping time for the return walk."
+      ]
+    },
+    "visitTip": {
+      "en": "Save the main exit pin for your driver. If a connecting path is closed, return to the main garden rather than looking for an opening near the tracks.",
+      "hi": "चालक के लिए मुख्य निकास का पता रखें। रास्ता बंद हो तो पटरियों की ओर रास्ता खोजने के बजाय मुख्य बाग़ लौटें।"
+    },
+    "photoTip": {
+      "en": "Use a vertical frame to include the platform and dome in one view.",
+      "hi": "खड़ी तस्वीर में चबूतरा और गुम्बद साथ लें।"
+    },
+    "photoExtra": {
+      "en": "From farther back, use a gap in the trees to isolate the blue crown.",
+      "hi": "कुछ पीछे से पेड़ों के बीच नीले शिखर को अलग दिखाएँ।"
+    },
+    "visitorQuestion": {
+      "question": {
+        "en": "Is the dome visible at the main road junction the one I need?",
+        "hi": "क्या मुख्य चौराहे पर दिखता गुम्बद यही है?"
+      },
+      "answer": {
+        "en": "The junction monument is Sabz Burj. Ask for Nila Gumbad near the eastern garden boundary.",
+        "hi": "चौराहे का स्मारक सब्ज़ बुर्ज है। पूर्वी बाग़ की सीमा के पास नीला गुम्बद पूछें।"
+      }
+    },
+    "width": 960,
+    "height": 1277
   }
 ]

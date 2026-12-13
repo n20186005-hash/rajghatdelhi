@@ -238,5 +238,35 @@
     "next": "ajmeri-gate",
     "en": "Continue west towards Ajmeri Gate for a flatter façade and the railway neighbourhood. Save the New Delhi station pin separately if catching a train.",
     "hi": "समतल मुखभाग और रेलवे के इलाक़े के लिए पश्चिम में अजमेरी गेट जाएँ। रेल पकड़नी हो तो नई दिल्ली स्टेशन का पता अलग सहेजें।"
+  },
+  "rahim-tomb": {
+    "next": "humayuns-tomb",
+    "en": "At Humayun’s Tomb look back from the main water channel and compare the breadth of its terrace with the one at Rahim’s garden.",
+    "hi": "हुमायूँ के मकबरे में मुख्य नहर से चबूतरे की चौड़ाई देखें और रहीम के बाग़ के चबूतरे से मिलाएँ।"
+  },
+  "isa-khan-tomb": {
+    "next": "humayuns-tomb",
+    "en": "Continue towards the main gateway. As the view opens up, compare the long water axis with the short approach you just walked.",
+    "hi": "मुख्य द्वार की ओर बढ़ें। दृश्य खुलते ही लंबी जलधारा को अभी चले छोटे रास्ते से मिलाएँ।"
+  },
+  "sabz-burj": {
+    "next": "isa-khan-tomb",
+    "en": "At the garden entrance ask for the turn to Isa Khan. Compare its low ring of pavilions with the tall single dome at the junction.",
+    "hi": "बाग़ के प्रवेश पर ईसा ख़ाँ का मोड़ पूछें। नीची छतरियों के घेरे को चौराहे के अकेले ऊँचे गुम्बद से मिलाएँ।"
+  },
+  "chausath-khamba": {
+    "next": "nizamuddin-dargah",
+    "en": "For the dargah, ask for the worship entrance, cover your head and allow time to deposit footwear before joining the visitors.",
+    "hi": "दरगाह के लिए ज़ियारत का प्रवेश पूछें। सिर ढकें और कतार से पहले जूते जमा करने का समय रखें।"
+  },
+  "barah-khamba-nizamuddin": {
+    "next": "chausath-khamba",
+    "en": "Walk towards the Ghalib memorial area for Chausath Khamba. Allow extra time to find the small courtyard entrance among the lanes.",
+    "hi": "चौंसठ खंभा के लिए ग़ालिब स्मारक की ओर बढ़ें। गलियों में छोटे आँगन का प्रवेश खोजने के लिए समय रखें।"
+  },
+  "nila-gumbad": {
+    "next": "humayuns-tomb",
+    "en": "Return towards Humayun’s Tomb for a final look at the white dome and symmetrical waterways before heading out.",
+    "hi": "बाहर निकलने से पहले सफ़ेद गुम्बद और सममित नहरें फिर देखने के लिए हुमायूँ के मकबरे की ओर लौटें।"
   }
 }
