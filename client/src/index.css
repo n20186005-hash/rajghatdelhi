@@ -40,3 +40,4 @@
 .old-city-links li::marker{color:var(--ochre);font-weight:700}
 .old-city-links .text-link{display:inline;line-height:1.65}
 #chandni-walk,#city-gates{scroll-margin-top:6rem}
+.guide-page .choice img[width]{height:auto}

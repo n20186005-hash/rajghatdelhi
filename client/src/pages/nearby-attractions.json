@@ -95,7 +95,9 @@
       "hi": "पहले समाधि देखें और संग्रहालय के लिए अलग समय रखें। छोटा थैला रखें और तस्वीर लेने से पहले दीर्घा के द्वार पर पूछें।"
     },
     "hoursSource": null,
-    "entrySource": null
+    "entrySource": null,
+    "width": 1040,
+    "height": 585
   },
   {
     "slug": "gandhi-smriti",
@@ -191,7 +193,9 @@
       "hi": "संरक्षित कमरे और बाहर की पगडंडी के लिए अलग समय रखें। पदचिह्नों का क्रम देख रहे लोगों के लिए मार्ग खुला रखें।"
     },
     "hoursSource": null,
-    "entrySource": null
+    "entrySource": null,
+    "width": 780,
+    "height": 1040
   },
   {
     "slug": "red-fort",
@@ -282,7 +286,9 @@
       "hi": "किले के लिए आधी सुबह रखें। प्रवेश की कतार के लिए समय बचाएँ और महल के मैदान पार करने से पहले संग्रहालय चुनें।"
     },
     "hoursSource": null,
-    "entrySource": null
+    "entrySource": null,
+    "width": 960,
+    "height": 441
   },
   {
     "slug": "jama-masjid",
@@ -370,7 +376,9 @@
       "hi": "आगंतुक द्वार खुला हो तभी आएँ। प्रवेश में काफ़ी सीढ़ियाँ हैं, इसलिए ज़रूरत हो तो बाज़ार की सैर छोटी रखें।"
     },
     "hoursSource": null,
-    "entrySource": null
+    "entrySource": null,
+    "width": 960,
+    "height": 643
   },
   {
     "slug": "feroz-shah-kotla",
@@ -463,7 +471,9 @@
       "hi": "पत्थर वाले पथों के लिए पकड़ वाले जूते पहनें और स्तंभ नीचे से देखें। वापसी की सवारी स्टेडियम के प्रवेश से अलग तय करें।"
     },
     "hoursSource": "https://asi.paygov.org.in/",
-    "entrySource": null
+    "entrySource": null,
+    "width": 960,
+    "height": 372
   },
   {
     "slug": "shankar-dolls-museum",
@@ -556,7 +566,9 @@
       "hi": "बच्चों के लिए एक विषय चुनें, जैसे शादी की पोशाक या सिर की सजावट, और उसे अलग-अलग अलमारियों में देखें। दीर्घा बदलने से पहले थोड़ा रुकें।"
     },
     "hoursSource": "https://culture.gov.in/files/inline-documents/Directory_of_Indian_Museums_080620231.pdf#page=770",
-    "entrySource": "https://www.childrensbooktrust.com/shankars-international-dolls-museum.html"
+    "entrySource": "https://www.childrensbooktrust.com/shankars-international-dolls-museum.html",
+    "width": 960,
+    "height": 720
   },
   {
     "slug": "khooni-darwaza",
@@ -646,7 +658,9 @@
       "hi": "दिन के उजाले में बाहर से देखने का छोटा पड़ाव रखें। फुटपाथ पर रहें और आगे जाने के लिए चिह्नित पारपथ लें।"
     },
     "hoursSource": "https://asi.nic.in/admin/whatsnew/download/391",
-    "entrySource": null
+    "entrySource": null,
+    "width": 780,
+    "height": 1040
   },
   {
     "slug": "chandni-chowk",
@@ -734,7 +748,9 @@
       "hi": "लाल किला से फ़तेहपुरी तक एक दिशा में चलें। गलियों में मुड़ने से पहले मेट्रो या मुख्य सड़क का वापसी बिंदु तय करें।"
     },
     "hoursSource": null,
-    "entrySource": null
+    "entrySource": null,
+    "width": 801,
+    "height": 534
   },
   {
     "slug": "gurudwara-sis-ganj",
@@ -825,7 +841,9 @@
       "hi": "जूता घर के लिए समय रखें और सिर ढकने को साफ़ कपड़ा लाएँ। संगत में जाने से पहले बाज़ार का सामान सँभाल लें।"
     },
     "hoursSource": "https://www.dsgmc.in/",
-    "entrySource": null
+    "entrySource": null,
+    "width": 960,
+    "height": 720
   },
   {
     "slug": "gali-paranthe-wali",
@@ -915,7 +933,9 @@
       "hi": "छोटे समूह में जाएँ और ऑर्डर से पहले काउंटर पर बैठने, भराई और एलर्जी वाली सामग्री के बारे में पूछें। फैसला करते समय रास्ता खुला रखें।"
     },
     "hoursSource": null,
-    "entrySource": null
+    "entrySource": null,
+    "width": 960,
+    "height": 960
   },
   {
     "slug": "khari-baoli",
@@ -1003,7 +1023,9 @@
       "hi": "फ़तेहपुरी से शुरू करें और हर गली में रुकने की जगह कुछ दुकानें चुनें। सामान तौलने से पहले दाम और पैकेट का आकार पूछें।"
     },
     "hoursSource": null,
-    "entrySource": null
+    "entrySource": null,
+    "width": 960,
+    "height": 720
   },
   {
     "slug": "fatehpuri-masjid",
@@ -1091,7 +1113,9 @@
       "hi": "अंदर जाने से पहले मुख्य सड़क की ओर पीछे देखें। नमाज़ चल रही हो तो प्रवेश खुला छोड़ें और पहले मसाला बाज़ार जाएँ।"
     },
     "hoursSource": null,
-    "entrySource": null
+    "entrySource": null,
+    "width": 960,
+    "height": 720
   },
   {
     "slug": "haveli-mirza-ghalib",
@@ -1179,7 +1203,9 @@
       "hi": "बल्लीमारान का ऑफ़लाइन नक्शा रखें और आख़िरी निशानी के लिए द्वार का बोर्ड देखें। संकरा प्रवेश रोके बिना प्रदर्शनी को समय दें।"
     },
     "hoursSource": "https://archaeology.delhi.gov.in/archaeology/mirza-ghalib-memorial-chandni-chowk",
-    "entrySource": "https://archaeology.delhi.gov.in/archaeology/mirza-ghalib-memorial-chandni-chowk"
+    "entrySource": "https://archaeology.delhi.gov.in/archaeology/mirza-ghalib-memorial-chandni-chowk",
+    "width": 1040,
+    "height": 624
   },
   {
     "slug": "kashmiri-gate",
@@ -1267,7 +1293,9 @@
       "hi": "पुराने शहर द्वार का पिन चुनें और मेट्रो इंटरचेंज से निकलने से पहले दिशा देखें। सार्वजनिक रास्ते से दोहरी मेहराबें देखें।"
     },
     "hoursSource": "https://ignca.gov.in/Asi_data/87960.pdf#page=79",
-    "entrySource": null
+    "entrySource": null,
+    "width": 960,
+    "height": 720
   },
   {
     "slug": "st-james-church",
@@ -1355,7 +1383,9 @@
       "hi": "चर्च और पुराने शहर द्वार को साथ देखें। अंदर जाने के लिए पैरिश का समय देखें और बाहर तस्वीर लेते समय उपासकों से दूरी रखें।"
     },
     "hoursSource": null,
-    "entrySource": null
+    "entrySource": null,
+    "width": 960,
+    "height": 678
   },
   {
     "slug": "purana-qila",
@@ -1446,7 +1476,9 @@
       "hi": "मस्जिद और शेर मंडल को मुख्य पड़ाव रखें। मथुरा रोड पर चिड़ियाघर के लिए अलग प्रवेश की योजना बनाएँ।"
     },
     "hoursSource": null,
-    "entrySource": null
+    "entrySource": null,
+    "width": 800,
+    "height": 600
   },
   {
     "slug": "national-zoological-park",
@@ -1537,7 +1569,9 @@
       "hi": "प्रवेश पर बाड़ों का नक्शा देखें और बच्चों के साथ छोटा चक्कर चुनें। बंद होने से पहले मुख्य द्वार लौटने का समय रखें।"
     },
     "hoursSource": null,
-    "entrySource": null
+    "entrySource": null,
+    "width": 697,
+    "height": 1040
   },
   {
     "slug": "national-crafts-museum",
@@ -1628,7 +1662,9 @@
       "hi": "एक दीर्घा और एक आँगन के लिए समय रखें। प्रदर्शन देखते हुए कपड़े, लकड़ी, धातु या मिट्टी में से एक विषय चुनें।"
     },
     "hoursSource": "https://nationalcraftsmuseum.nic.in/faqs",
-    "entrySource": "https://nationalcraftsmuseum.nic.in/contact-us"
+    "entrySource": "https://nationalcraftsmuseum.nic.in/contact-us",
+    "width": 691,
+    "height": 1040
   },
   {
     "slug": "national-science-centre",
@@ -1719,7 +1755,9 @@
       "hi": "ऊपर जाने से पहले निश्चित समय वाला शो तय करें। परिवार के साथ दो दीर्घाओं का छोटा वैकल्पिक मार्ग रखें।"
     },
     "hoursSource": null,
-    "entrySource": null
+    "entrySource": null,
+    "width": 1040,
+    "height": 693
   },
   {
     "slug": "humayuns-tomb",
@@ -1810,7 +1848,9 @@
       "hi": "बाग़ की केंद्रीय धुरी से शुरू करें और किनारे के पथ के लिए समय रखें। कम सीढ़ियाँ चाहें तो नीचे से मुखभाग देखें।"
     },
     "hoursSource": null,
-    "entrySource": null
+    "entrySource": null,
+    "width": 960,
+    "height": 324
   },
   {
     "slug": "sunder-nursery",
@@ -1901,7 +1941,9 @@
       "hi": "उद्यान का अलग द्वार लें, एक केंद्रीय लॉन चुनें और छाया वाले रास्ते से लौटें। लंबा चक्कर उस दिन करें जब दूसरा स्मारक न देखना हो।"
     },
     "hoursSource": "https://www.sundernursery.org/timing.php",
-    "entrySource": null
+    "entrySource": null,
+    "width": 960,
+    "height": 720
   },
   {
     "slug": "nizamuddin-dargah",
@@ -1989,7 +2031,9 @@
       "hi": "गलियों में जाने से पहले चौड़ी सड़क पर मिलने की जगह तय करें। पैदल रास्ते के लिए समय रखें और दरगाह के सेवकों के निर्देश मानें।"
     },
     "hoursSource": null,
-    "entrySource": "https://www.nizamuddinaulia.org/about-us/"
+    "entrySource": "https://www.nizamuddinaulia.org/about-us/",
+    "width": 960,
+    "height": 720
   },
   {
     "slug": "india-gate",
@@ -2077,7 +2121,9 @@
       "hi": "कर्तव्य पथ से खुला दृश्य देखकर शुरू करें, फिर पैदल मार्ग से पास जाएँ। समर स्मारक भी देखें तो अतिरिक्त समय रखें।"
     },
     "hoursSource": null,
-    "entrySource": null
+    "entrySource": null,
+    "width": 954,
+    "height": 1040
   },
   {
     "slug": "national-war-memorial",
@@ -2168,7 +2214,9 @@
       "hi": "एक घेरे में नाम पढ़ने और स्तंभ के आसपास चिह्नित मार्ग से चलने का समय रखें। आगंतुक पृष्ठ पर दिए अंतिम प्रवेश से पहले पहुँचें।"
     },
     "hoursSource": "https://nationalwarmemorial.gov.in/plan-your-visit",
-    "entrySource": "https://nationalwarmemorial.gov.in/plan-your-visit"
+    "entrySource": "https://nationalwarmemorial.gov.in/plan-your-visit",
+    "width": 960,
+    "height": 688
   },
   {
     "slug": "agrasen-ki-baoli",
@@ -2259,7 +2307,9 @@
       "hi": "ऊपरी चबूतरे से पूरी सीढ़ी देखें। उतना ही उतरें जितना आसानी से चढ़ सकें, खासकर पत्थर गीला हो तो।"
     },
     "hoursSource": null,
-    "entrySource": "https://www.delhitourism.gov.in/dt/explore_the_city/agrasen_ki_baoli.html"
+    "entrySource": "https://www.delhitourism.gov.in/dt/explore_the_city/agrasen_ki_baoli.html",
+    "width": 693,
+    "height": 1040
   },
   {
     "slug": "jantar-mantar",
@@ -2350,7 +2400,9 @@
       "hi": "यंत्रों के आसपास चलने से पहले चित्र पढ़ें। खुले रास्तों से नीचे खड़े होकर छाया और बनावट की तुलना करें।"
     },
     "hoursSource": "https://www.delhitourism.gov.in/tourist_place/jantar_mantar.html",
-    "entrySource": null
+    "entrySource": null,
+    "width": 960,
+    "height": 520
   },
   {
     "slug": "connaught-place",
@@ -2438,7 +2490,9 @@
       "hi": "मेट्रो से निकलने से पहले ब्लॉक चुनें। दूसरा घेरा लेने को चिह्नित पारपथ इस्तेमाल करने से पहले उसी घेरे के बरामदे में चलें।"
     },
     "hoursSource": null,
-    "entrySource": null
+    "entrySource": null,
+    "width": 960,
+    "height": 389
   },
   {
     "slug": "gurudwara-bangla-sahib",
@@ -2529,7 +2583,9 @@
       "hi": "प्रवेश से पहले जूते जमा करने और सिर ढकने का समय रखें। सरोवर के आसपास दूसरों के लिए रास्ता खुला रखें।"
     },
     "hoursSource": "https://www.dsgmc.in/",
-    "entrySource": null
+    "entrySource": null,
+    "width": 960,
+    "height": 720
   },
   {
     "slug": "national-gallery-modern-art",
@@ -2620,7 +2676,9 @@
       "hi": "जयपुर हाउस पार करने से पहले एक प्रदर्शनी चुनें। बाहर के लिए दस मिनट रखें, जहाँ ऐतिहासिक आवास को पूरा देख सकते हैं।"
     },
     "hoursSource": "https://ngmaindia.gov.in/plan-your-visit.asp",
-    "entrySource": "https://ngmaindia.gov.in/plan-your-visit.asp"
+    "entrySource": "https://ngmaindia.gov.in/plan-your-visit.asp",
+    "width": 960,
+    "height": 541
   },
   {
     "slug": "lodhi-garden",
@@ -2711,7 +2769,9 @@
       "hi": "समय कम हो तो दो स्मारक चुनें और उसी द्वार पर लौटें। स्मारकों के बीच उद्यान पथ पर रहें।"
     },
     "hoursSource": null,
-    "entrySource": null
+    "entrySource": null,
+    "width": 960,
+    "height": 634
   },
   {
     "slug": "safdarjungs-tomb",
@@ -2802,7 +2862,9 @@
       "hi": "पहले मुख्य धुरी पर चलें, फिर किनारे की पगडंडी से लौटें। लोदी उद्यान भी देखें तो दोनों के लिए अलग पड़ाव रखें।"
     },
     "hoursSource": null,
-    "entrySource": null
+    "entrySource": null,
+    "width": 960,
+    "height": 602
   },
   {
     "slug": "akshardham",
@@ -2893,7 +2955,9 @@
       "hi": "मेट्रो लेने से पहले अनुमत सामान के नियम पढ़ें। कतार में लगने से पहले तय करें कि केवल मंदिर देखना है या प्रदर्शनी भी।"
     },
     "hoursSource": null,
-    "entrySource": null
+    "entrySource": null,
+    "width": 700,
+    "height": 500
   },
   {
     "slug": "qutub-minar",
@@ -2985,7 +3049,9 @@
         "लौह स्तंभ और नक्काशीदार खंभों के लिए मस्जिद के आँगन में मुड़ें।",
         "अलाई दरवाज़े की लाल मेहराब पर सफ़ेद जड़ाई देखते हुए भ्रमण पूरा करें।"
       ]
-    }
+    },
+    "width": 827,
+    "height": 1250
   },
   {
     "slug": "mehrauli-archaeological-park",
@@ -3077,7 +3143,9 @@
         "राजों की बावली के संकेतों पर चलें और ऊपरी चबूतरे से लौटें।",
         "दिलकुशा तभी जोड़ें जब उसी द्वार तक लौटने का समय हो।"
       ]
-    }
+    },
+    "width": 1200,
+    "height": 800
   },
   {
     "slug": "hauz-khas-fort",
@@ -3169,7 +3237,9 @@
         "मदरसे की दीवार के साथ फ़िरोज़ शाह के मकबरे तक जाएँ।",
         "खुले बरामदे से हौज़ के पार का दृश्य देखते हुए लौटें।"
       ]
-    }
+    },
+    "width": 1400,
+    "height": 928
   },
   {
     "slug": "lotus-temple",
@@ -3261,7 +3331,9 @@
         "जूते जमा करके फ़ोन की आवाज़ बंद करें।",
         "जूते लेकर लौटते समय कुंडों के पार मंदिर को फिर देखें।"
       ]
-    }
+    },
+    "width": 1014,
+    "height": 626
   },
   {
     "slug": "national-rail-museum",
@@ -3353,7 +3425,9 @@
         "en": "Individual family visits are free for children under three. School and institutional groups have separate rules.",
         "hi": "परिवार के साथ आए तीन वर्ष से छोटे बच्चे का प्रवेश निःशुल्क है। विद्यालय और संस्थागत समूहों के नियम अलग हैं।"
       }
-    }
+    },
+    "width": 1280,
+    "height": 852
   },
   {
     "slug": "dilli-haat-ina",
@@ -3445,7 +3519,9 @@
         "en": "Stalls rotate. Ask the maker for the last day of their stay and a business card before leaving.",
         "hi": "दुकानों के आवंटन बदलते हैं। जाने से पहले कारीगर से अंतिम दिन और संपर्क कार्ड माँगें।"
       }
-    }
+    },
+    "width": 1015,
+    "height": 1000
   },
   {
     "slug": "nehru-planetarium",
@@ -3537,7 +3613,9 @@
         "en": "Plan around the advertised language of the shared screening. Ask about alternatives before buying if your group speaks different languages.",
         "hi": "साझा प्रदर्शन की घोषित भाषा देखकर आएँ। समूह में अलग भाषाएँ हों तो टिकट से पहले विकल्प पूछें।"
       }
-    }
+    },
+    "width": 1280,
+    "height": 960
   },
   {
     "slug": "pradhanmantri-sangrahalaya",
@@ -3629,7 +3707,9 @@
         "en": "Ask the reception team for the route to Teen Murti Bhavan and set a return time. Confirm the current admission option before paying.",
         "hi": "स्वागत कक्ष से तीन मूर्ति भवन का रास्ता पूछें और वापसी का समय तय करें। भुगतान से पहले प्रवेश विकल्प जाँचें।"
       }
-    }
+    },
+    "width": 1280,
+    "height": 960
   },
   {
     "slug": "khan-market",
@@ -3721,7 +3801,9 @@
         "en": "Check the bookseller separately and shop before dinner. A late kitchen can operate long after the adjacent shops close.",
         "hi": "किताब की दुकान से समय पूछकर रात के खाने से पहले खरीदें। रसोई पास की दुकानों के बाद भी खुली रह सकती है।"
       }
-    }
+    },
+    "width": 960,
+    "height": 720
   },
   {
     "slug": "sarojini-nagar-market",
@@ -3813,7 +3895,9 @@
         "en": "Surplus pieces can vary. Compare the garment flat with your own measurements even if the label is familiar.",
         "hi": "अतिरिक्त स्टॉक का नाप बदल सकता है। जाना-पहचाना लेबल हो तब भी कपड़ा समतल रखकर अपने माप से मिलाएँ।"
       }
-    }
+    },
+    "width": 960,
+    "height": 660
   },
   {
     "slug": "digambar-jain-lal-mandir",
@@ -3905,7 +3989,9 @@
         "en": "Hospital access depends on care activity. Ask at its desk and never handle or feed a patient on your own.",
         "hi": "अस्पताल में प्रवेश उपचार के काम पर निर्भर है। कक्ष में पूछें और किसी पक्षी को स्वयं छुएँ या खिलाएँ नहीं।"
       }
-    }
+    },
+    "width": 960,
+    "height": 678
   },
   {
     "slug": "sunehri-masjid-chandni-chowk",
@@ -3997,7 +4083,9 @@
         "en": "Use both Chandni Chowk and Sis Ganj in your destination. A result near the Red Fort’s Delhi Gate takes you to a different mosque.",
         "hi": "गंतव्य में चाँदनी चौक और सीस गंज दोनों डालें। लाल किले के दिल्ली गेट के पास वाला परिणाम दूसरी मस्जिद है।"
       }
-    }
+    },
+    "width": 960,
+    "height": 720
   },
   {
     "slug": "st-stephens-church",
@@ -4089,7 +4177,9 @@
         "en": "St James’s stands near Kashmiri Gate. Choose St Stephen’s on Church Mission Road for this walk.",
         "hi": "कश्मीरी गेट के पास सेंट जेम्स है। इस सैर के लिए चर्च मिशन रोड का सेंट स्टीफ़न्स चुनें।"
       }
-    }
+    },
+    "width": 960,
+    "height": 720
   },
   {
     "slug": "delhi-gate",
@@ -4181,7 +4271,9 @@
         "en": "This is the city gateway in Daryaganj. For the fort use its separate visitor entrance near Lal Quila metro.",
         "hi": "यह दरियागंज में शहर का द्वार है। किले के लिए लाल किला मेट्रो के पास उसका अलग प्रवेश लें।"
       }
-    }
+    },
+    "width": 960,
+    "height": 643
   },
   {
     "slug": "ajmeri-gate",
@@ -4273,7 +4365,9 @@
         "en": "Select the historic monument at Bazar Ajmeri Gate. For a train, select New Delhi Railway Station and specify the side your group needs.",
         "hi": "स्मारक के लिए बाज़ार अजमेरी गेट का ऐतिहासिक द्वार चुनें। रेल के लिए नई दिल्ली रेलवे स्टेशन और समूह की तय दिशा चुनें।"
       }
-    }
+    },
+    "width": 960,
+    "height": 766
   },
   {
     "slug": "turkman-gate",
@@ -4365,6 +4459,8 @@
         "en": "The tomb is a separate religious destination in the neighbourhood. Search for Shah Turkman Bayabani separately if visiting the shrine.",
         "hi": "मकबरा इसी इलाक़े में अलग धार्मिक स्थल है। दरगाह जाना हो तो शाह तुर्कमान बयाबानी अलग खोजें।"
       }
-    }
+    },
+    "width": 960,
+    "height": 878
   }
 ]

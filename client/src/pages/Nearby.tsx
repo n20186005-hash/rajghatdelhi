@@ -461,7 +461,7 @@ function DelhiGuide({ lang }: { lang: Language }) {
                   />
                 </a>
               </h3>
-              <img src={x.image} alt={x.name[lang]} loading="lazy" />
+              <img src={x.image} width={x.width} height={x.height} alt={x.name[lang]} loading="lazy" />
               <p>{x.about[lang]}</p>
               <p>
                 {x.transit?.[lang] || x.route[lang][0]} {x.visitTip[lang]}
