@@ -28,10 +28,10 @@ const pages = [
   })),
   ...languages.map(lang => ({
     lang, route: directoryUrls[lang], urls: directoryUrls, component: <Nearby lang={lang} />,
-    title: lang === "hi" ? "राजघाट के आसपास घूमने की जगहें | दिल्ली गाइड" : "Places to visit around Raj Ghat | Delhi Field Guide",
+    title: lang === "hi" ? "राजघाट से दिल्ली की सैर | दिल्ली गाइड" : "Things to do in Delhi from Raj Ghat | Delhi Field Guide",
     description: lang === "hi" ? "राजघाट के आसपास पुरानी दिल्ली, निज़ामुद्दीन और नई दिल्ली के दर्शनीय स्थलों के लिए यात्रा मार्ग, तस्वीरें और मानचित्र।" : "Plan visits to museums, markets, monuments and gardens around Raj Ghat with photos, maps and travel tips for each stop.",
     image: attractions[0].image, imageAlt: attractions[0].name[lang],
-    schema: { "@type": "Article", inLanguage: lang, headline: lang === "hi" ? "राजघाट के आसपास घूमने की जगहें" : "Places to visit around Raj Ghat",
+    schema: { "@type": "Article", inLanguage: lang, headline: lang === "hi" ? "राजघाट से दिल्ली की सैर" : "Things to do in Delhi from Raj Ghat",
       mainEntity: { "@type": "ItemList", itemListElement: attractions.map((item, index) => ({
       "@type": "ListItem", position: index + 1, name: item.name[lang], url: base + nearbyPath(lang, item.slug),
     })) } },
@@ -39,7 +39,7 @@ const pages = [
   ...attractions.flatMap(place => languages.map(lang => ({
     lang, route: nearbyPath(lang, place.slug), urls: { hi: nearbyPath("hi", place.slug), en: nearbyPath("en", place.slug) },
     component: <Nearby lang={lang} slug={place.slug} />,
-    title: lang === "hi" ? `${place.name.hi}, दिल्ली | यात्रा और मानचित्र` : `${place.name.en}, Delhi | Visitor Guide and Map`,
+    title: lang === "hi" ? `${place.name.hi}, दिल्ली | क्या देखें, टिकट और रास्ता` : `${place.name.en}, Delhi | What to See, Tickets and Directions`,
     description: place.about[lang], image: place.image, imageAlt: place.name[lang],
     schema: { "@type": "TouristAttraction", name: place.name[lang], alternateName: place.name[lang === "hi" ? "en" : "hi"],
       address: { "@type": "PostalAddress", streetAddress: place.address, addressLocality: "Delhi", addressCountry: "IN" }, hasMap: mapsLink(place),

@@ -1,0 +1,272 @@
+[
+  {
+    "places": [
+      "national-gandhi-museum",
+      "gandhi-smriti",
+      "shankar-dolls-museum",
+      "national-crafts-museum",
+      "national-science-centre",
+      "jantar-mantar",
+      "national-gallery-modern-art",
+      "national-rail-museum",
+      "nehru-planetarium",
+      "pradhanmantri-sangrahalaya"
+    ],
+    "questions": [
+      {
+        "question": {
+          "en": "How can we avoid losing time before a show or tour?",
+          "hi": "कार्यक्रम से पहले समय कैसे बचाएँ?"
+        },
+        "answer": {
+          "en": "Check the programme on arrival and mark the assembly point first. Use the nearest displays to fill a short gap so you can return without crossing the site twice.",
+          "hi": "पहुँचते ही कार्यक्रम और मिलने की जगह देख लें। थोड़ा समय हो तो पास के प्रदर्शन देखें ताकि दो बार पूरा परिसर पार न करना पड़े।"
+        }
+      },
+      {
+        "question": {
+          "en": "What works for children of different ages?",
+          "hi": "अलग उम्र के बच्चों के साथ क्या करें?"
+        },
+        "answer": {
+          "en": "Ask the younger child to find one shape or object and the older one to explain how it worked. Swap roles at the next stop.",
+          "hi": "छोटे बच्चे को कोई आकृति या वस्तु खोजने दें और बड़े से उसका काम समझाने को कहें। अगले पड़ाव पर भूमिकाएँ बदलें।"
+        }
+      },
+      {
+        "question": {
+          "en": "What if our group wants to explore separately?",
+          "hi": "समूह अलग-अलग देखना चाहे तो क्या करें?"
+        },
+        "answer": {
+          "en": "Pick a signed landmark inside the entrance and a clock time. Agree before leaving whether to wait there or outside after the last admission.",
+          "hi": "प्रवेश के अंदर कोई चिह्नित जगह और समय तय करें। अंतिम प्रवेश के बाद अंदर मिलना है या बाहर, पहले ही तय कर लें।"
+        }
+      }
+    ]
+  },
+  {
+    "places": [
+      "chandni-chowk",
+      "gali-paranthe-wali",
+      "khari-baoli",
+      "connaught-place",
+      "dilli-haat-ina",
+      "khan-market",
+      "sarojini-nagar-market"
+    ],
+    "questions": [
+      {
+        "question": {
+          "en": "Where should we meet after shopping?",
+          "hi": "खरीदारी के बाद कहाँ मिलें?"
+        },
+        "answer": {
+          "en": "Photograph a fixed shop sign with its street or block number. A stall or a parked rickshaw may have moved by the time you return.",
+          "hi": "स्थायी दुकान का बोर्ड गली या खंड संख्या के साथ खींच लें। लौटने तक ठेला या रिक्शा हट सकता है।"
+        }
+      },
+      {
+        "question": {
+          "en": "Should we shop before sightseeing?",
+          "hi": "क्या घूमने से पहले खरीदारी करें?"
+        },
+        "answer": {
+          "en": "Leave bulky purchases for the return leg. If you want to compare prices, note the shop number and ask when the counter closes.",
+          "hi": "भारी सामान वापसी में खरीदें। दाम मिलाने हों तो दुकान का नंबर लिखें और बंद होने का समय पूछें।"
+        }
+      },
+      {
+        "question": {
+          "en": "How should I plan a food stop?",
+          "hi": "खाने का विराम कैसे रखें?"
+        },
+        "answer": {
+          "en": "Check the queue before everyone orders. If you have a train to catch, choose a counter with food ready and arrange pickup on a road open to vehicles.",
+          "hi": "सबका खाना मँगाने से पहले कतार देखें। ट्रेन पकड़नी हो तो तैयार खाना चुनें और वाहन चलने वाली सड़क पर गाड़ी बुलाएँ।"
+        }
+      }
+    ]
+  },
+  {
+    "places": [
+      "jama-masjid",
+      "gurudwara-sis-ganj",
+      "fatehpuri-masjid",
+      "st-james-church",
+      "nizamuddin-dargah",
+      "gurudwara-bangla-sahib",
+      "akshardham",
+      "lotus-temple",
+      "digambar-jain-lal-mandir",
+      "sunehri-masjid-chandni-chowk",
+      "st-stephens-church"
+    ],
+    "questions": [
+      {
+        "question": {
+          "en": "What if a service begins when we arrive?",
+          "hi": "पहुँचते ही प्रार्थना शुरू हो तो क्या करें?"
+        },
+        "answer": {
+          "en": "Ask an attendant where visitors may wait. Keep the doorway clear and return after worship if entry is reserved for the congregation.",
+          "hi": "सेवक से प्रतीक्षा की जगह पूछें। दरवाज़ा खाली रखें और प्रवेश केवल उपासकों के लिए हो तो प्रार्थना के बाद लौटें।"
+        }
+      },
+      {
+        "question": {
+          "en": "Can I record music or prayers?",
+          "hi": "क्या प्रार्थना या संगीत रिकॉर्ड कर सकते हैं?"
+        },
+        "answer": {
+          "en": "Ask about recording separately from photography. Keep the phone away during worship unless the site and the people involved both permit recording.",
+          "hi": "तस्वीर से अलग रिकॉर्डिंग की अनुमति पूछें। स्थान और संबंधित लोगों दोनों की सहमति के बिना प्रार्थना के समय फ़ोन अलग रखें।"
+        }
+      },
+      {
+        "question": {
+          "en": "Where can a companion wait outside?",
+          "hi": "साथ आया व्यक्ति बाहर कहाँ रुके?"
+        },
+        "answer": {
+          "en": "Choose a visible landmark beyond the entrance queue. Agree on a return time before storing phones or bags, especially if you use different lines.",
+          "hi": "प्रवेश की कतार से दूर दिखता निशान चुनें। फ़ोन या सामान रखने से पहले मिलने का समय तय करें, ख़ासकर अलग कतारों में जाते समय।"
+        }
+      }
+    ]
+  },
+  {
+    "places": [
+      "khooni-darwaza",
+      "kashmiri-gate",
+      "india-gate",
+      "delhi-gate",
+      "ajmeri-gate",
+      "turkman-gate",
+      "sabz-burj",
+      "barah-khamba-nizamuddin"
+    ],
+    "questions": [
+      {
+        "question": {
+          "en": "Can I use the map pin as a pickup point?",
+          "hi": "क्या नक्शे के निशान पर गाड़ी बुला सकते हैं?"
+        },
+        "answer": {
+          "en": "Use it to identify the monument. For pickup, send the driver a separate point on your side of the road where stopping is permitted.",
+          "hi": "निशान से स्मारक पहचानें। गाड़ी के लिए सड़क की अपनी ओर जहाँ रुकना मान्य हो उसका अलग स्थान भेजें।"
+        }
+      },
+      {
+        "question": {
+          "en": "Do I need to cross for a better view?",
+          "hi": "क्या बेहतर दृश्य के लिए सड़क पार करनी होगी?"
+        },
+        "answer": {
+          "en": "Try a diagonal view from the pavement first. If the next crossing is too far away, keep the closer view and leave the opposite side for another approach.",
+          "hi": "पहले फुटपाथ से तिरछा दृश्य देखें। पारपथ दूर हो तो इसी ओर से देखें और दूसरी ओर का दृश्य अगली बार के लिए रखें।"
+        }
+      },
+      {
+        "question": {
+          "en": "What can I learn from a brief exterior stop?",
+          "hi": "थोड़ी देर बाहर से देखकर क्या समझ सकते हैं?"
+        },
+        "answer": {
+          "en": "Compare the monument with the height of passing traffic and nearby buildings. Look for where older roads and newer streets meet around its edges.",
+          "hi": "स्मारक की ऊँचाई को पास की इमारतों और वाहनों से मिलाएँ। किनारों पर पुरानी और नई सड़कों के मिलन पर ध्यान दें।"
+        }
+      }
+    ]
+  },
+  {
+    "places": [
+      "national-zoological-park",
+      "sunder-nursery",
+      "lodhi-garden",
+      "mehrauli-archaeological-park",
+      "hauz-khas-fort"
+    ],
+    "questions": [
+      {
+        "question": {
+          "en": "How far should we walk before turning back?",
+          "hi": "कितनी दूर जाकर लौटें?"
+        },
+        "answer": {
+          "en": "Set aside half the available time for the return until you know where the open exits are. Check the route back before following a side path.",
+          "hi": "खुले निकास पता लगने तक आधा समय लौटने के लिए बचाएँ। छोटी पगडंडी पकड़ने से पहले वापसी का मार्ग देखें।"
+        }
+      },
+      {
+        "question": {
+          "en": "How can we avoid the hottest part of the walk?",
+          "hi": "तेज़ धूप में चलना कैसे घटाएँ?"
+        },
+        "answer": {
+          "en": "Do the exposed stretch first on a morning visit. Choose a shaded meeting point for a water break before deciding whether to extend the loop.",
+          "hi": "सुबह खुले हिस्से में पहले चलें। चक्कर बढ़ाने का फ़ैसला करने से पहले छाँव में मिलकर पानी पीने की जगह चुनें।"
+        }
+      },
+      {
+        "question": {
+          "en": "What changes after heavy rain?",
+          "hi": "तेज़ बारिश के बाद क्या बदलता है?"
+        },
+        "answer": {
+          "en": "Keep to firm surfaced paths and check for closures. Allow time to retrace your route if a low section or an unpaved shortcut is flooded.",
+          "hi": "पक्के रास्तों पर रहें और बंद हिस्सों की सूचना देखें। नीची जगह या कच्चे रास्ते पर पानी हो तो उसी मार्ग से लौटने का समय रखें।"
+        }
+      }
+    ]
+  },
+  {
+    "places": [
+      "red-fort",
+      "feroz-shah-kotla",
+      "haveli-mirza-ghalib",
+      "purana-qila",
+      "humayuns-tomb",
+      "national-war-memorial",
+      "agrasen-ki-baoli",
+      "safdarjungs-tomb",
+      "qutub-minar",
+      "rahim-tomb",
+      "isa-khan-tomb",
+      "chausath-khamba",
+      "nila-gumbad"
+    ],
+    "questions": [
+      {
+        "question": {
+          "en": "How can we cut down on stairs?",
+          "hi": "सीढ़ियाँ कैसे कम करें?"
+        },
+        "answer": {
+          "en": "Ask at the entrance which sections are level. Choose a common viewpoint before the first staircase so the group can split and rejoin without rushing.",
+          "hi": "प्रवेश पर समतल हिस्सों का पता करें। पहली सीढ़ी से पहले एक साझा जगह चुनें ताकि समूह अलग होकर आराम से फिर मिल सके।"
+        }
+      },
+      {
+        "question": {
+          "en": "How do I make sense of the site layout?",
+          "hi": "परिसर का नक्शा कैसे समझें?"
+        },
+        "answer": {
+          "en": "Face back towards the entrance after your first turn. Identify one fixed landmark along that line to help find the return path from side chambers or paths.",
+          "hi": "पहले मोड़ पर प्रवेश की ओर पलटें। उसी दिशा में पक्का निशान पहचानें ताकि बगल के कक्षों या रास्तों से वापसी आसान हो।"
+        }
+      },
+      {
+        "question": {
+          "en": "What should I drop near closing time?",
+          "hi": "बंद होने का समय क़रीब हो तो क्या छोड़ें?"
+        },
+        "answer": {
+          "en": "Confirm the exit route before going farther. Keep one uninterrupted stop at the main feature and skip the outer circuit if staff have started clearing it.",
+          "hi": "आगे बढ़ने से पहले निकास पूछें। मुख्य आकर्षण पर आराम से रुकें और कर्मचारी बाहरी भाग खाली करा रहे हों तो उसका चक्कर छोड़ दें।"
+        }
+      }
+    ]
+  }
+]
