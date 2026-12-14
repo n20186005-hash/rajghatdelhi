@@ -1,0 +1,1160 @@
+{
+  "days": [
+    {
+      "places": [
+        "national-gandhi-museum",
+        "gandhi-smriti"
+      ],
+      "stops": [
+        "national-gandhi-museum",
+        "gandhi-smriti",
+        "india-gate"
+      ],
+      "title": {
+        "en": "Gandhi’s Delhi through objects and places",
+        "hi": "वस्तुओं और स्थानों में गांधी की दिल्ली"
+      },
+      "local": {
+        "en": "Take one date from a letter and locate it on the museum timeline. Later, compare the language of public protest with the small domestic details of Gandhi’s room. A pair of spectacles and a writing surface give a different sense of scale from a photograph of a march.",
+        "hi": "पत्र की एक तारीख़ समयरेखा में खोजें। बाद में जन आंदोलन की भाषा को गांधी के कमरे की रोज़मर्रा की चीज़ों से मिलाएँ। चश्मे और लिखने की जगह से जीवन का जो पैमाना दिखता है वह जुलूस की तस्वीर से अलग है।"
+      },
+      "short": {
+        "en": "Spend the first half of the morning at Raj Ghat and the museum across the road. If you start on Tees January Marg, keep Gandhi Smriti and its prayer ground together, then travel by car to Raj Ghat.",
+        "hi": "सुबह का पहला हिस्सा राजघाट और सड़क पार संग्रहालय को दें। तीस जनवरी मार्ग से शुरू करें तो गांधी स्मृति और प्रार्थना स्थल साथ देखकर गाड़ी से राजघाट जाएँ।"
+      },
+      "long": {
+        "en": "For a full day, break for lunch between the two museums. Finish on Kartavya Path near India Gate if there is daylight left. Keep the cross-city drive out of the last hour before the house closes.",
+        "hi": "पूरे दिन में दोनों संग्रहालयों के बीच भोजन रखें। उजाला बचे तो इंडिया गेट के पास कर्तव्य पथ पर समाप्त करें। घर बंद होने के आख़िरी घंटे में शहर पार करने का सफ़र न रखें।"
+      },
+      "season": {
+        "en": "Choose a day when both museums admit visitors. On hot mornings see the memorial first and keep the indoor collection for the warmer stretch before lunch.",
+        "hi": "दोनों संग्रहालय खुले होने का दिन चुनें। गर्मी में पहले समाधि देखें और भोजन से पहले बढ़ती गर्मी का समय अंदर के संग्रह के लिए रखें।"
+      }
+    },
+    {
+      "places": [
+        "red-fort",
+        "jama-masjid",
+        "digambar-jain-lal-mandir"
+      ],
+      "stops": [
+        "red-fort",
+        "digambar-jain-lal-mandir",
+        "jama-masjid",
+        "chandni-chowk"
+      ],
+      "title": {
+        "en": "From the fort walls to the mosque steps",
+        "hi": "किले की दीवार से मस्जिद की सीढ़ियों तक"
+      },
+      "local": {
+        "en": "At the eastern end of Chandni Chowk, look across from the temple side towards the ramparts. The huge difference in scale is easier to grasp here than from inside the fort. Turn into the market and notice how quickly the walls disappear behind shop signs.",
+        "hi": "चाँदनी चौक के पूर्वी छोर पर मंदिर की ओर से प्राचीर देखें। दोनों का आकार यहाँ भीतर से बेहतर समझ आता है। बाज़ार की तरफ़ मुड़कर देखें कि दुकानों के बोर्डों के पीछे दीवारें कितनी जल्दी छिप जाती हैं।"
+      },
+      "short": {
+        "en": "Allow a morning for the fort and the temple frontage opposite. If starting at Jama Masjid, walk north through the bazaar towards the fort and decide at the visitor entrance whether there is time for security and the palace walk.",
+        "hi": "किले और सामने मंदिर के लिए एक सुबह रखें। जामा मस्जिद से शुरू हों तो बाज़ार से उत्तर की ओर किले जाएँ और पर्यटक प्रवेश पर तय करें कि सुरक्षा जाँच और महल की सैर का समय है या नहीं।"
+      },
+      "long": {
+        "en": "For a longer day eat near the mosque, then return to the Chandni Chowk axis for Sis Ganj and the food lanes. Take the metro back from the market area to avoid walking all the way to the fort again.",
+        "hi": "लंबे दिन में मस्जिद के पास खाना खाकर चाँदनी चौक की सड़क पर सीस गंज और खाने की गलियों तक जाएँ। वापस किले तक चलने से बचने के लिए बाज़ार से मेट्रो लें।"
+      },
+      "season": {
+        "en": "Give the fort the cooler opening stretch on a visiting day. At prayer time leave the mosque steps clear and use the interval for food. Check temple visiting hours separately before crossing over.",
+        "hi": "खुले दिन का ठंडा शुरुआती समय किले को दें। नमाज़ के समय सीढ़ियाँ खाली छोड़ें और खाना खाएँ। पार जाने से पहले मंदिर के दर्शन का समय अलग से देखें।"
+      }
+    },
+    {
+      "places": [
+        "feroz-shah-kotla",
+        "khooni-darwaza",
+        "delhi-gate"
+      ],
+      "stops": [
+        "delhi-gate",
+        "khooni-darwaza",
+        "feroz-shah-kotla",
+        "national-gandhi-museum"
+      ],
+      "title": {
+        "en": "A gate, a citadel and the edge of Daryaganj",
+        "hi": "दरियागंज के किनारे द्वार और किला"
+      },
+      "local": {
+        "en": "Compare the stone around a gateway with the rubble walls at Kotla. The dressed edges guide the eye to an opening, while the rough cores show how much material lies behind a finished face. Look from a public path without touching loose masonry.",
+        "hi": "द्वार के तराशे पत्थर और कोटला की चिनाई मिलाएँ। चिकने किनारे नज़र को मेहराब तक ले जाते हैं और खुरदरी दीवारें भीतर की मोटाई दिखाती हैं। सार्वजनिक पथ से देखें और ढीले पत्थरों को न छुएँ।"
+      },
+      "short": {
+        "en": "For a short history walk, start at Delhi Gate in Daryaganj. Use the footway to view Khooni Darwaza and a marked crossing for the approach to Kotla. Allow the citadel most of the morning.",
+        "hi": "छोटी ऐतिहासिक सैर दरियागंज में दिल्ली गेट से शुरू करें। फुटपाथ से खूनी दरवाज़ा देखें और कोटला पहुँचने के लिए चिह्नित पारपथ लें। सुबह का बड़ा हिस्सा किले को दें।"
+      },
+      "long": {
+        "en": "After lunch take an auto to Raj Ghat and walk to the Gandhi museum if open. If you prefer the old city wall, take the westbound route to Turkman Gate and Ajmeri Gate instead of turning towards the river.",
+        "hi": "भोजन के बाद ऑटो से राजघाट जाएँ और खुला हो तो गांधी संग्रहालय पैदल जाएँ। पुरानी दीवार पसंद हो तो नदी की ओर मुड़ने की जगह पश्चिम में तुर्कमान गेट और अजमेरी गेट चुनें।"
+      },
+      "season": {
+        "en": "Morning light makes the texture of the ruins easier to see. After rain shorten the exposed walk and stay off slippery edges. Leave roadside stops until visibility is good.",
+        "hi": "सुबह पत्थर की बनावट साफ़ दिखती है। बारिश के बाद खुली सैर छोटी रखें और फिसलन वाले किनारों से बचें। साफ़ दिखने पर ही सड़क के किनारे रुकें।"
+      }
+    },
+    {
+      "places": [
+        "shankar-dolls-museum",
+        "national-crafts-museum",
+        "national-science-centre"
+      ],
+      "stops": [
+        "shankar-dolls-museum",
+        "national-crafts-museum",
+        "national-science-centre"
+      ],
+      "title": {
+        "en": "A family day of textiles, toys and experiments",
+        "hi": "परिवार के साथ वस्त्र, गुड़ियाँ और प्रयोग"
+      },
+      "local": {
+        "en": "Choose a pattern on a costume and draw a tiny repeat of it. Look for the same shape in a textile border or a carved doorway at the Crafts Museum. Let children explain how they would make a whole surface from the small unit.",
+        "hi": "पोशाक का एक नमूना बनाकर उसकी छोटी इकाई दोहराएँ। शिल्प संग्रहालय में कपड़े की किनारी या नक्काशीदार द्वार पर वैसा आकार खोजें। बच्चे बताएँ कि छोटी इकाई से पूरी सतह कैसे भरेंगे।"
+      },
+      "short": {
+        "en": "With three hours choose the Dolls Museum and one gallery on the Pragati Maidan side, using an auto between them. For less travel, keep the Crafts Museum and Science Centre together and make the second visit short.",
+        "hi": "तीन घंटे हों तो गुड़िया संग्रहालय और प्रगति मैदान की ओर एक दीर्घा चुनकर बीच में ऑटो लें। कम सफ़र के लिए शिल्प संग्रहालय और विज्ञान केंद्र साथ रखें और दूसरी यात्रा छोटी रखें।"
+      },
+      "long": {
+        "en": "For a full day let a demonstration or science show set the timetable. Eat between venues, then choose a hands-on gallery or a craft courtyard according to the energy left. Check each entrance before committing to a third ticket.",
+        "hi": "पूरे दिन का समय शिल्प या विज्ञान प्रदर्शन से तय करें। बीच में भोजन करें और ऊर्जा के अनुसार प्रयोग दीर्घा या शिल्प आँगन चुनें। तीसरा टिकट लेने से पहले प्रवेश समय देखें।"
+      },
+      "season": {
+        "en": "In summer start with the open courtyards. On wet days choose a gallery first and check the show language and next admission before the family joins a queue.",
+        "hi": "गर्मी में खुले आँगनों से शुरू करें। बारिश में पहले दीर्घा चुनें और परिवार को कतार में लगाने से पहले प्रदर्शन की भाषा और अगला प्रवेश देखें।"
+      }
+    },
+    {
+      "places": [
+        "chandni-chowk",
+        "gurudwara-sis-ganj",
+        "gali-paranthe-wali",
+        "haveli-mirza-ghalib",
+        "sunehri-masjid-chandni-chowk"
+      ],
+      "stops": [
+        "chandni-chowk",
+        "sunehri-masjid-chandni-chowk",
+        "gurudwara-sis-ganj",
+        "gali-paranthe-wali",
+        "haveli-mirza-ghalib"
+      ],
+      "title": {
+        "en": "A market walk with a turn into Ballimaran",
+        "hi": "बाज़ार की सैर से बल्लीमारान की गलियों तक"
+      },
+      "local": {
+        "en": "Try a plain potato filling beside a sharper pickle or fruit filling if available. Taste a piece before adding chutney. Between orders, watch how the cook seals the edges and how quickly a fresh batch travels from the pan to the tables.",
+        "hi": "आलू के साथ अचार या फल का परांठा मिले तो चखें। चटनी लगाने से पहले एक टुकड़ा खाएँ। देखें कि रसोइया किनारे कैसे बंद करता है और गरम परांठे कड़ाही से मेज़ तक कितनी जल्दी पहुँचते हैं।"
+      },
+      "short": {
+        "en": "Start around Sis Ganj and Sunehri Masjid. Let worship determine which interior to visit, then turn off the main street for a shared plate in Gali Paranthe Wali. Keep the name of the junction for the return.",
+        "hi": "सीस गंज और सुनहरी मस्जिद के पास शुरू करें। उपासना के अनुसार अंदर जाएँ और फिर मुख्य सड़क से परांठे वाली गली में साझा थाली के लिए मुड़ें। वापसी के लिए चौराहे का नाम याद रखें।"
+      },
+      "long": {
+        "en": "After lunch head west and follow the turn into Ballimaran for Ghalib’s haveli. Return to Chandni Chowk before continuing to Fatehpuri. If the house is closed, use the time for the spice shops beyond the mosque.",
+        "hi": "भोजन के बाद पश्चिम में बल्लीमारान मुड़कर ग़ालिब की हवेली जाएँ। फ़तेहपुरी से पहले चाँदनी चौक लौटें। हवेली बंद हो तो मस्जिद के आगे मसाला दुकानों को समय दें।"
+      },
+      "season": {
+        "en": "Choose late morning for a mix of open counters and a meal. On days with reduced trading, give the religious buildings and haveli priority after checking access. Expect a slower walk near meal times.",
+        "hi": "खुली दुकानों और खाने के लिए सुबह का आख़िरी हिस्सा चुनें। कम कारोबार वाले दिन प्रवेश जाँचकर धार्मिक स्थल और हवेली पहले रखें। खाने के समय गति धीमी रखें।"
+      }
+    },
+    {
+      "places": [
+        "khari-baoli",
+        "fatehpuri-masjid",
+        "st-stephens-church"
+      ],
+      "stops": [
+        "fatehpuri-masjid",
+        "st-stephens-church",
+        "khari-baoli",
+        "chandni-chowk"
+      ],
+      "title": {
+        "en": "The spice trade around Fatehpuri",
+        "hi": "फ़तेहपुरी के आसपास मसालों का कारोबार"
+      },
+      "local": {
+        "en": "Ask a retailer to show whole and ground versions of one spice. Compare the size of a household packet with the sacks being weighed nearby. If taking some home, ask for a sealed pack and check your destination’s food rules.",
+        "hi": "एक मसाले का साबुत और पिसा रूप दुकानदार से दिखाने को कहें। घर की पुड़िया और पास तुलती बोरियों का आकार मिलाएँ। साथ ले जाने के लिए बंद पैक और गंतव्य के खाद्य नियम देखें।"
+      },
+      "short": {
+        "en": "Start at the mosque end of Chandni Chowk and take a short out-and-back along Church Mission Road. Return to the mosque before entering Khari Baoli so you can recognise the junction on the way out.",
+        "hi": "चाँदनी चौक में मस्जिद के सिरे से चर्च मिशन रोड पर थोड़ा जाकर लौटें। खारी बावली जाने से पहले मस्जिद लौटने पर बाहर आते समय मोड़ पहचानना आसान होगा।"
+      },
+      "long": {
+        "en": "If you have the afternoon too, shop last. Walk east for lunch and a turn through Ballimaran, then return for spices and arrange a ride from a permitted pickup point beyond the loading area.",
+        "hi": "दोपहर भी हो तो खरीदारी अंत में करें। पूर्व में भोजन और बल्लीमारान की सैर के बाद मसाले लें और माल ढुलाई क्षेत्र से आगे मान्य जगह गाड़ी बुलाएँ।"
+      },
+      "season": {
+        "en": "Aim for a trading morning if the shops are the draw. During deliveries let handcarts pass before stopping to compare prices. Give services and prayer times priority at both places of worship.",
+        "hi": "दुकानों के लिए कारोबार वाली सुबह चुनें। माल उतरते समय दाम देखने से पहले ठेलों को निकलने दें। दोनों उपासना स्थलों में प्रार्थना का ध्यान रखें।"
+      }
+    },
+    {
+      "places": [
+        "kashmiri-gate",
+        "st-james-church"
+      ],
+      "stops": [
+        "kashmiri-gate",
+        "st-james-church",
+        "chandni-chowk"
+      ],
+      "title": {
+        "en": "The northern edge of Shahjahanabad",
+        "hi": "शाहजहानाबाद का उत्तरी किनारा"
+      },
+      "local": {
+        "en": "Look for the change in building line between a defensive gateway and a church set back in its grounds. Sketch their positions relative to the road. The gap between the pavement and the façade tells part of the neighbourhood’s story.",
+        "hi": "रक्षात्मक द्वार और परिसर में भीतर बने चर्च की सड़क से दूरी देखें। सड़क के अनुसार दोनों की जगह का खाका बनाएँ। फुटपाथ और इमारत के बीच की दूरी मोहल्ले की कहानी बताती है।"
+      },
+      "short": {
+        "en": "Start at Kashmere Gate metro and follow signs for the historic gate. Continue towards St James’s along the Civil Lines side using the open pedestrian approach. Allow time to find the church entrance and return to the interchange.",
+        "hi": "कश्मीरी गेट मेट्रो से ऐतिहासिक द्वार के संकेत देखें। खुले पैदल रास्ते से सिविल लाइंस की ओर सेंट जेम्स जाएँ। चर्च का प्रवेश खोजने और मेट्रो लौटने का समय रखें।"
+      },
+      "long": {
+        "en": "For a longer outing ride the Yellow Line one stop to Chandni Chowk. Have lunch near the market and compare the broad roads around the church with the tightly packed fronts in the old trading lanes.",
+        "hi": "लंबी सैर के लिए येलो लाइन से एक स्टेशन आगे चाँदनी चौक जाएँ। बाज़ार के पास भोजन करके चर्च की चौड़ी सड़कों और पुरानी कारोबारी गलियों की सघन दुकानों की तुलना करें।"
+      },
+      "season": {
+        "en": "Daylight helps with the uneven pavement and the stone details. If you want to see inside the church, plan the walk around an agreed visitor window and keep the gate for the other end of the visit.",
+        "hi": "उजाले में असमतल फुटपाथ और पत्थर का काम साफ़ दिखता है। चर्च में भीतर जाना हो तो दर्शन के समय के अनुसार चलें और द्वार पहले या बाद में रखें।"
+      }
+    },
+    {
+      "places": [
+        "purana-qila",
+        "national-zoological-park"
+      ],
+      "stops": [
+        "purana-qila",
+        "national-zoological-park",
+        "national-crafts-museum"
+      ],
+      "title": {
+        "en": "A day beside the old fort walls",
+        "hi": "पुराने किले की दीवारों के पास एक दिन"
+      },
+      "local": {
+        "en": "Look for birds from the public paths near the trees. Spend a minute watching a single bird move from ground to branch. In the fort grounds, notice how ledges and high recesses give birds very different places to perch.",
+        "hi": "पेड़ों के पास सार्वजनिक रास्तों से पक्षी देखें। किसी एक को ज़मीन से डाल तक जाते देखें। किले में छज्जों और ऊँचे आलों पर उनके बैठने की अलग जगहें खोजें।"
+      },
+      "short": {
+        "en": "For a half day choose a complete zoo loop or a slower fort visit with time at the mosque. The gates are close on a map, but both visits involve long stretches on foot and separate entry procedures.",
+        "hi": "आधे दिन में चिड़ियाघर का पूरा चक्कर या मस्जिद सहित किले की धीमी सैर चुनें। नक्शे पर द्वार पास हैं लेकिन दोनों जगह लंबा चलना और अलग प्रवेश लेना होता है।"
+      },
+      "long": {
+        "en": "For a full day put the zoo first, break for lunch outside and ask about last admission at Purana Qila. If the group has walked enough, take a short ride to the Crafts Museum for a single indoor collection instead.",
+        "hi": "पूरा दिन हो तो पहले चिड़ियाघर, बाहर भोजन और फिर पुराना किला का अंतिम प्रवेश पूछें। काफ़ी चल चुके हों तो छोटी सवारी लेकर शिल्प संग्रहालय में एक संग्रह देखें।"
+      },
+      "season": {
+        "en": "A cool, dry morning makes the longer loop easier. In high heat reduce the number of outdoor stops before leaving home and check the zoo’s weekly closure separately from the fort.",
+        "hi": "ठंडी सूखी सुबह लंबा चक्कर आसान है। गर्मी में घर से ही कम बाहरी पड़ाव चुनें और चिड़ियाघर की साप्ताहिक छुट्टी किले से अलग जाँचें।"
+      }
+    },
+    {
+      "places": [
+        "humayuns-tomb",
+        "sunder-nursery",
+        "isa-khan-tomb",
+        "sabz-burj",
+        "nila-gumbad"
+      ],
+      "stops": [
+        "sabz-burj",
+        "isa-khan-tomb",
+        "humayuns-tomb",
+        "nila-gumbad",
+        "sunder-nursery"
+      ],
+      "title": {
+        "en": "Garden tombs on both sides of the entrance road",
+        "hi": "प्रवेश मार्ग के दोनों ओर बाग़ और मकबरे"
+      },
+      "local": {
+        "en": "Try sketching two garden plans from memory over lunch. At Isa Khan the path draws you around eight sides. At the imperial tomb a straight water channel pulls the eye to a raised centre. Put a dot where you first saw each dome in full.",
+        "hi": "भोजन के समय याद से दोनों बाग़ों का नक्शा बनाएँ। ईसा ख़ाँ में पथ आठ भुजाओं के चारों ओर ले जाता है। शाही मकबरे में सीधी जलधारा ऊँचे मध्य की ओर नज़र ले जाती है। जहाँ पूरा गुंबद पहली बार दिखा वहाँ बिंदु लगाएँ।"
+      },
+      "short": {
+        "en": "For three hours start with the view of Sabz Burj from the pavement. Use the Humayun’s Tomb visitor entrance for Isa Khan and the main garden. Ask about the eastern route to Nila Gumbad before walking beyond the terrace.",
+        "hi": "तीन घंटे हों तो फुटपाथ से सब्ज़ बुर्ज देखें। ईसा ख़ाँ और मुख्य बाग़ के लिए हुमायूँ के मकबरे का पर्यटक प्रवेश लें। चबूतरे के आगे जाने से पहले नीला गुम्बद का पूर्वी रास्ता पूछें।"
+      },
+      "long": {
+        "en": "Break for lunch after leaving the tomb enclosure. Enter Sunder Nursery separately and follow the central garden to Sunder Burj. If starting at the nursery, check the tomb’s last admission before taking a longer nature trail.",
+        "hi": "मकबरे से निकलकर भोजन करें। सुंदर नर्सरी में अलग प्रवेश लेकर बीच के बाग़ से सुंदर बुर्ज जाएँ। नर्सरी से शुरू हों तो लंबी पगडंडी लेने से पहले मकबरे का अंतिम प्रवेश देखें।"
+      },
+      "season": {
+        "en": "Use the first clear morning light for the long garden views. In winter haze begin with the tiles and painted niches at close range. Leave a daylight margin for the eastern path and the walk back.",
+        "hi": "साफ़ सुबह की रोशनी में बाग़ के लंबे दृश्य देखें। सर्दी के कोहरे में पहले टाइलें और रंगीन आले पास से देखें। पूर्वी रास्ते और वापसी के लिए उजाला बचाएँ।"
+      }
+    },
+    {
+      "places": [
+        "nizamuddin-dargah",
+        "rahim-tomb",
+        "chausath-khamba",
+        "barah-khamba-nizamuddin"
+      ],
+      "stops": [
+        "barah-khamba-nizamuddin",
+        "chausath-khamba",
+        "nizamuddin-dargah",
+        "rahim-tomb"
+      ],
+      "title": {
+        "en": "On foot through Nizamuddin Basti",
+        "hi": "निज़ामुद्दीन बस्ती में पैदल"
+      },
+      "local": {
+        "en": "Carry a couplet by Ghalib or Rahim in a language you read. Around Ghalib’s grave, pause over the image in one line. At Rahim’s tomb, think about how differently a poet is remembered by an intimate enclosure and a monumental garden.",
+        "hi": "ग़ालिब का शेर या रहीम का दोहा अपनी भाषा में साथ रखें। ग़ालिब की मज़ार के पास एक पंक्ति का भाव समझें। रहीम के मकबरे पर सोचें कि छोटी चारदीवारी और भव्य बाग़ कवि की स्मृति को कैसे अलग रूप देते हैं।"
+      },
+      "short": {
+        "en": "Use the Lodhi Road end for Barah Khamba, then ask for the Ghalib memorial lane to find Chausath Khamba. Keep an hour beyond the two stops if you want to enter the dargah. Return to the lane entrance if the courtyard is crowded.",
+        "hi": "लोदी रोड के सिरे पर बारह खंभा देखें और चौसठ खंभा के लिए ग़ालिब स्मारक की गली पूछें। दरगाह जाना हो तो इन दोनों के बाद एक घंटा रखें। आँगन भरा हो तो गली के प्रवेश पर लौटें।"
+      },
+      "long": {
+        "en": "For a longer day take a break outside the lanes, then use an auto to Rahim’s Tomb on Mathura Road. Enter through its own gate. If you started at Rahim’s tomb, reverse the order and save the shrine for an appropriate visiting period.",
+        "hi": "लंबे दिन में गलियों से बाहर विराम लेकर ऑटो से मथुरा रोड पर रहीम के मकबरे के अपने द्वार पर जाएँ। रहीम से शुरू किया हो तो क्रम पलटें और दरगाह को दर्शन के अनुकूल समय पर रखें।"
+      },
+      "season": {
+        "en": "Use daylight to find the smaller entrances. For a quieter architectural walk go before the busiest gathering periods. If music is the reason for coming, confirm the programme locally before planning a late return.",
+        "hi": "छोटे द्वार उजाले में खोजें। स्थापत्य की शांत सैर भीड़ जुटने से पहले करें। संगीत के लिए आ रहे हों तो देर से वापसी तय करने से पहले स्थानीय कार्यक्रम पूछें।"
+      }
+    },
+    {
+      "places": [
+        "india-gate",
+        "national-war-memorial",
+        "national-gallery-modern-art"
+      ],
+      "stops": [
+        "national-gallery-modern-art",
+        "india-gate",
+        "national-war-memorial"
+      ],
+      "title": {
+        "en": "From Jaipur House to the memorial avenue",
+        "hi": "जयपुर हाउस से स्मारकों के मार्ग तक"
+      },
+      "local": {
+        "en": "Choose one portrait at the gallery and remember how the painter directs your attention towards a face. Outside, compare that with the way a relief at the memorial directs the eye through a group of figures. Read the caption only after your first look.",
+        "hi": "दीर्घा में एक व्यक्ति चित्र चुनें और देखें कि चित्रकार चेहरे की ओर ध्यान कैसे खींचता है। बाहर स्मारक के उभार में कई आकृतियों के बीच नज़र का क्रम मिलाएँ। पहली बार देखने के बाद परिचय पढ़ें।"
+      },
+      "short": {
+        "en": "Plan a short circuit from a public viewpoint on Kartavya Path to India Gate and the National War Memorial visitor entrance. Leave time for the approach around barriers. The arch and the entrance to the memorial are separate destinations.",
+        "hi": "कर्तव्य पथ की सार्वजनिक जगह से इंडिया गेट और राष्ट्रीय समर स्मारक के पर्यटक प्रवेश तक छोटा चक्कर रखें। घेरों के आसपास चलने का समय दें। मेहराब और स्मारक का प्रवेश अलग जगह हैं।"
+      },
+      "long": {
+        "en": "Start a longer day inside Jaipur House, have lunch and take a short ride towards the avenue. Check the memorial’s last entry before deciding whether to spend sunset at the arch. Follow posted diversions on ceremony days.",
+        "hi": "लंबे दिन की शुरुआत जयपुर हाउस में करके भोजन के बाद मार्ग तक छोटी सवारी लें। सूर्यास्त मेहराब पर बिताने से पहले स्मारक का अंतिम प्रवेश देखें। समारोह के दिन बदले मार्ग के संकेत मानें।"
+      },
+      "season": {
+        "en": "Keep the gallery for the brightest hours. Late afternoon gives a softer view along the avenue while leaving enough light to read the stone inscriptions. Check road access before setting out during national celebrations.",
+        "hi": "तेज़ धूप में दीर्घा देखें। ढलती दोपहर में मार्ग पर नरम रोशनी और पत्थर के लेख पढ़ने का उजाला मिलता है। राष्ट्रीय उत्सव पर निकलने से पहले सड़क का रास्ता जाँचें।"
+      }
+    },
+    {
+      "places": [
+        "agrasen-ki-baoli",
+        "jantar-mantar",
+        "connaught-place",
+        "gurudwara-bangla-sahib"
+      ],
+      "stops": [
+        "agrasen-ki-baoli",
+        "connaught-place",
+        "jantar-mantar",
+        "gurudwara-bangla-sahib"
+      ],
+      "title": {
+        "en": "A stepwell, a sundial and the arcades",
+        "hi": "बावली, धूपघड़ी और बरामदे"
+      },
+      "local": {
+        "en": "Look at the shape of a shadow in three places. Light falls in stripes along the stepwell, bends across the instruments at Jantar Mantar and divides the pavement into regular intervals beneath the colonnade. A pencil sketch takes less time than trying to fit each whole structure into a photograph.",
+        "hi": "तीन जगह छाया का आकार देखें। बावली में रोशनी पट्टियों में गिरती है, जंतर मंतर में यंत्रों पर मुड़ती है और बरामदे में फुटपाथ को बराबर हिस्सों में बाँटती है। पूरा ढाँचा तस्वीर में लेने से तेज़ छोटा रेखाचित्र बनता है।"
+      },
+      "short": {
+        "en": "For a short outing pair Agrasen ki Baoli with lunch in Connaught Place, or combine Jantar Mantar with Bangla Sahib. Use an auto for the exposed road sections if your group has limited walking time.",
+        "hi": "छोटी सैर में अग्रसेन की बावली और कनॉट प्लेस में भोजन या जंतर मंतर और बंगला साहिब चुनें। पैदल समय कम हो तो खुले सड़क वाले हिस्सों पर ऑटो लें।"
+      },
+      "long": {
+        "en": "With a full day start at the stepwell, move to the observatory while there is direct sun and pause under the arcades for lunch. End at the gurdwara, leaving enough time to store shoes and sit quietly before your metro ride.",
+        "hi": "पूरा दिन हो तो बावली से शुरू करके सीधी धूप में वेधशाला और फिर बरामदों में भोजन करें। गुरुद्वारे में जूते रखने और मेट्रो से पहले शांति से बैठने का समय रखें।"
+      },
+      "season": {
+        "en": "Clear skies help with the sundial. During a shower use the covered shops, then look for dry footing before descending the stepwell. The prayer hall offers a quieter end to a busy shopping afternoon.",
+        "hi": "साफ़ आकाश धूपघड़ी के लिए अच्छा है। बारिश में ढकी दुकानों में जाएँ और बावली उतरने से पहले सूखी सीढ़ियाँ देखें। खरीदारी के बाद प्रार्थना कक्ष में शांत समय रखें।"
+      }
+    },
+    {
+      "places": [
+        "lodhi-garden",
+        "safdarjungs-tomb",
+        "khan-market"
+      ],
+      "stops": [
+        "safdarjungs-tomb",
+        "lodhi-garden",
+        "khan-market"
+      ],
+      "title": {
+        "en": "A garden morning and a bookshop lunch break",
+        "hi": "सुबह बाग़ की सैर और दोपहर में किताबें"
+      },
+      "local": {
+        "en": "Look for a book on Delhi’s historic gardens in Khan Market. Compare a printed plan with the paths you actually followed. A straight watercourse at Safdarjung and the informal routes between Lodhi Garden’s tombs make very different maps.",
+        "hi": "ख़ान मार्केट में दिल्ली के ऐतिहासिक बाग़ों की किताब खोजें। छपा नक्शा अपने चले रास्ते से मिलाएँ। सफ़दरजंग की सीधी जलधारा और लोदी गार्डन के मकबरों के बीच घूमते पथ अलग नक्शे बनाते हैं।"
+      },
+      "short": {
+        "en": "For a morning start at Safdarjung’s Tomb, then ride to a Lodhi Garden gate convenient for the two central domes. If your starting point is Khan Market, keep the garden and a meal together and leave the tomb for another day.",
+        "hi": "सुबह सफ़दरजंग के मकबरे से दोनों मुख्य गुंबदों के पास वाले लोदी गार्डन द्वार तक सवारी लें। ख़ान मार्केट से शुरू हों तो बाग़ और भोजन साथ रखकर मकबरा दूसरी यात्रा में देखें।"
+      },
+      "long": {
+        "en": "For a longer outing continue through the garden towards the bridge and choose an open exit for Khan Market. Agree on a block before splitting up for books and cafés. Return by the Khan Market metro rather than retracing the garden paths.",
+        "hi": "लंबी सैर में पुल की तरफ़ से ख़ान मार्केट के लिए खुला निकास लें। किताबों और कैफ़े के लिए अलग होने से पहले खंड तय करें। बाग़ दोबारा पार करने की जगह ख़ान मार्केट मेट्रो से लौटें।"
+      },
+      "season": {
+        "en": "On hot days take the garden walk first and leave the shops for later. In cool weather wait for the morning mist to lift if the long view through the gateway matters most.",
+        "hi": "गर्मी में पहले बाग़ और बाद में दुकानें रखें। ठंड में द्वार से लंबा दृश्य प्राथमिकता हो तो सुबह की धुंध हटने दें।"
+      }
+    },
+    {
+      "places": [
+        "akshardham"
+      ],
+      "stops": [
+        "akshardham",
+        "lotus-temple",
+        "gurudwara-bangla-sahib"
+      ],
+      "title": {
+        "en": "A temple day with time for the details",
+        "hi": "मंदिर की बारीकियों के लिए पूरा समय"
+      },
+      "local": {
+        "en": "Choose one animal carving to describe to a companion after leaving the complex. Remember the position of the trunk, the hands around it and the expression of the people. It is a useful way to take a story home when cameras stay outside.",
+        "hi": "बाहर आकर साथी को बताने के लिए एक पशु शिल्प चुनें। सूँड़ की स्थिति, पास के हाथ और लोगों के भाव याद रखें। कैमरा बाहर रहने पर भी कहानी साथ ले जाने का यह अच्छा तरीका है।"
+      },
+      "short": {
+        "en": "For a half day arrive by the Blue Line, leave time for lockers and security and concentrate on the main mandir and its carved base. Read the exhibition schedule before deciding to join another line.",
+        "hi": "आधे दिन में ब्लू लाइन से पहुँचें, सामान और सुरक्षा जाँच के लिए समय देकर मुख्य मंदिर और उसके शिल्पयुक्त आधार पर ध्यान दें। अगली कतार से पहले प्रदर्शनी की समयसूची पढ़ें।"
+      },
+      "long": {
+        "en": "For a full day stay on site for the exhibitions, a meal and the evening programme if scheduled. Confirm the finish time and the return journey before buying the last ticket. Save the other places of worship below for separate visits across Delhi.",
+        "hi": "पूरे दिन में यहीं प्रदर्शनी, भोजन और निर्धारित हो तो शाम का कार्यक्रम रखें। अंतिम टिकट से पहले समाप्ति और वापसी का समय देखें। नीचे दिए दूसरे उपासना स्थल दिल्ली की अलग यात्राओं के लिए रखें।"
+      },
+      "season": {
+        "en": "Use the first available admission for a shorter visit. In summer allow a shaded break between outdoor sections and check that the evening programme is running before planning around it.",
+        "hi": "छोटी यात्रा के लिए शुरुआती प्रवेश लें। गर्मी में बाहरी हिस्सों के बीच छाँव में विराम दें और शाम के कार्यक्रम की पुष्टि करके ही योजना बनाएँ।"
+      }
+    },
+    {
+      "places": [
+        "qutub-minar",
+        "mehrauli-archaeological-park"
+      ],
+      "stops": [
+        "qutub-minar",
+        "mehrauli-archaeological-park",
+        "hauz-khas-fort"
+      ],
+      "title": {
+        "en": "Two entrances into Mehrauli’s history",
+        "hi": "महरौली के इतिहास के दो प्रवेश"
+      },
+      "local": {
+        "en": "Look for the difference between carved stone meant to be read from a distance and detail meant to be seen at arm’s length. Compare a band high on the minaret with the edges of an arch near the stepwell. Binoculars are unnecessary if you follow the change in scale.",
+        "hi": "दूर से पढ़ी जाने वाली नक्काशी और पास से दिखने वाली बारीकी का अंतर खोजें। मीनार की ऊँची पट्टी और बावली की मेहराब के किनारे मिलाएँ। आकार का बदलाव देखने के लिए दूरबीन ज़रूरी नहीं है।"
+      },
+      "short": {
+        "en": "Use a morning for the Qutub complex, then take an auto to the park gate serving your chosen monument. Ask about access to Rajon ki Baoli or Jamali Kamali before buying a separate park ticket. Keep just one if the transfer took longer than expected.",
+        "hi": "सुबह कुतुब परिसर देखकर अपने चुने स्मारक के पास वाले उद्यान द्वार तक ऑटो लें। अलग टिकट से पहले राजों की बावली या जमाली कमाली का रास्ता पूछें। सवारी में देर हो तो एक ही चुनें।"
+      },
+      "long": {
+        "en": "For a longer day give the park its own two hours and leave by a known gate. Take a ride towards Hauz Khas for food and a reservoir view if the fort still admits visitors. Avoid planning an unfamiliar cross-park shortcut near dusk.",
+        "hi": "पूरे दिन में उद्यान को अलग दो घंटे दें और परिचित द्वार से निकलें। भोजन और किले में प्रवेश मिले तो जलाशय देखने हौज़ ख़ास तक सवारी लें। शाम को अनजान छोटा रास्ता न चुनें।"
+      },
+      "season": {
+        "en": "Dry mornings work best for the uneven sections. If recent rain has made the trails slippery, concentrate on the main complex and move the stepwell outing to another morning.",
+        "hi": "असमतल हिस्सों के लिए सूखी सुबह बेहतर है। बारिश से फिसलन हो तो मुख्य परिसर पर ध्यान दें और बावली दूसरी सुबह रखें।"
+      }
+    },
+    {
+      "places": [
+        "hauz-khas-fort",
+        "lotus-temple"
+      ],
+      "stops": [
+        "lotus-temple",
+        "hauz-khas-fort",
+        "lodhi-garden"
+      ],
+      "title": {
+        "en": "A quiet hall and a lakeside afternoon",
+        "hi": "शांत प्रार्थना कक्ष और झील किनारे दोपहर"
+      },
+      "local": {
+        "en": "Compare the sounds at the two stops. Inside the prayer hall notice how a small movement carries across the room. At the reservoir listen for the change from the village lanes to birds and voices across open water.",
+        "hi": "दोनों जगह आवाज़ों का अंतर सुनें। प्रार्थना कक्ष में हल्की हलचल भी दूर तक जाती है। जलाशय पर गाँव की गलियों से निकलकर पक्षियों और पानी पार की आवाज़ें सुनें।"
+      },
+      "short": {
+        "en": "For half a day keep the Lotus Temple with its gardens or pair the Hauz Khas ruins with lunch in the village. The metro ride between the neighbourhoods and the final approach at either end need their own time.",
+        "hi": "आधे दिन में कमल मंदिर और बाग़ या हौज़ ख़ास के खंडहर और गाँव में भोजन चुनें। दोनों इलाक़ों के बीच मेट्रो और दोनों ओर अंतिम रास्ते के लिए अलग समय चाहिए।"
+      },
+      "long": {
+        "en": "To combine them start at the temple, take the Magenta Line from Kalkaji Mandir to IIT Delhi and continue by auto to Hauz Khas Village. Eat before visiting the madrasa if the last admission allows. Save Lodhi Garden for another morning.",
+        "hi": "दोनों के लिए मंदिर से शुरू करें। कालकाजी मंदिर से मैजेंटा लाइन पर आईआईटी दिल्ली जाएँ और ऑटो से हौज़ ख़ास गाँव पहुँचें। अंतिम प्रवेश के अनुसार मदरसे से पहले खाना खाएँ। लोदी गार्डन अलग सुबह रखें।"
+      },
+      "season": {
+        "en": "A morning temple visit leaves daylight for the lake. If heat builds, extend the lunch break and check the fort gate time before going into the lanes. The village stays active on a different schedule from the ruins.",
+        "hi": "सुबह मंदिर देखने पर झील के लिए उजाला बचता है। गर्मी बढ़े तो भोजन का विराम बढ़ाएँ और गलियों में जाने से पहले किले का समय देखें। गाँव और खंडहर का समय अलग है।"
+      }
+    },
+    {
+      "places": [
+        "national-rail-museum",
+        "dilli-haat-ina",
+        "sarojini-nagar-market"
+      ],
+      "stops": [
+        "national-rail-museum",
+        "sarojini-nagar-market",
+        "dilli-haat-ina"
+      ],
+      "title": {
+        "en": "Engines, market lanes and regional cooking",
+        "hi": "रेल इंजन, बाज़ार की गलियाँ और प्रांतीय भोजन"
+      },
+      "local": {
+        "en": "At Dilli Haat choose one regional counter and ask which accompaniment belongs with the main dish. Share a plate before ordering more. Afterwards look for a textile from the same part of India and ask the seller how the fabric should be washed.",
+        "hi": "दिल्ली हाट में एक प्रदेश का काउंटर चुनकर पूछें कि मुख्य व्यंजन के साथ क्या खाएँ। और मँगाने से पहले एक थाली बाँटें। फिर उसी क्षेत्र का कपड़ा खोजें और दुकानदार से धुलाई का तरीका पूछें।"
+      },
+      "short": {
+        "en": "For a family morning stay with the locomotives and finish with lunch at Dilli Haat by auto. If shopping is the main aim, begin at Sarojini Nagar and ride the Pink Line one stop to INA for a meal.",
+        "hi": "परिवार की सुबह रेल इंजनों को देकर ऑटो से दिल्ली हाट में भोजन करें। खरीदारी मुख्य हो तो सरोजिनी नगर से पिंक लाइन पर एक स्टेशन आगे आईएनए में भोजन के लिए जाएँ।"
+      },
+      "long": {
+        "en": "To fit all three into a day, leave the museum before lunch and agree on a spending limit and meeting time in Sarojini Nagar. Carry only what you can comfortably take around the craft stalls at the final stop.",
+        "hi": "तीनों के लिए दोपहर से पहले संग्रहालय छोड़ें और सरोजिनी नगर में बजट और मिलने का समय तय करें। उतना ही सामान लें जितना अंतिम पड़ाव की शिल्प दुकानों तक आराम से ले जा सकें।"
+      },
+      "season": {
+        "en": "Use the cooler part of the morning for the outdoor railway exhibits. Keep the food stalls for the end and check both market trading days and museum opening before planning a Monday trip.",
+        "hi": "रेल के बाहरी प्रदर्शन सुबह की ठंडक में देखें। भोजन अंत में रखें और सोमवार की यात्रा से पहले बाज़ार और संग्रहालय दोनों के दिन देखें।"
+      }
+    },
+    {
+      "places": [
+        "nehru-planetarium",
+        "pradhanmantri-sangrahalaya"
+      ],
+      "stops": [
+        "nehru-planetarium",
+        "pradhanmantri-sangrahalaya",
+        "khan-market"
+      ],
+      "title": {
+        "en": "A day at Teen Murti built around a show",
+        "hi": "प्रदर्शन के समय के अनुसार तीन मूर्ति में एक दिन"
+      },
+      "local": {
+        "en": "Pick a year connected with India’s space programme and look for its wider context in the museum. At the planetarium, listen for the difference between observing from the Earth and looking back at it from space. Discuss the two perspectives over lunch.",
+        "hi": "भारत के अंतरिक्ष कार्यक्रम का एक वर्ष चुनकर संग्रहालय में उस समय की पृष्ठभूमि देखें। तारामंडल में पृथ्वी से देखने और अंतरिक्ष से पृथ्वी देखने का अंतर सुनें। भोजन पर दोनों दृष्टियों की चर्चा करें।"
+      },
+      "short": {
+        "en": "With half a day choose the museum galleries that interest you most or book a sky show in your language and use the remaining time nearby. Confirm the two entrances before joining a queue.",
+        "hi": "आधे दिन में मनपसंद दीर्घाएँ चुनें या अपनी भाषा में आकाश प्रदर्शन लेकर बाक़ी समय पास में बिताएँ। कतार में जाने से पहले दोनों प्रवेश की पुष्टि करें।"
+      },
+      "long": {
+        "en": "For a full day work backwards from the planetarium reporting time. End the museum circuit with a margin for the walk and security, then take an auto to Khan Market for an early dinner and a browse through the bookshops.",
+        "hi": "पूरे दिन की योजना तारामंडल पहुँचने के समय से पीछे गिनकर बनाएँ। पैदल रास्ते और सुरक्षा के लिए समय छोड़कर संग्रहालय की सैर ख़त्म करें। फिर ऑटो से ख़ान मार्केट में किताबें और जल्दी भोजन रखें।"
+      },
+      "season": {
+        "en": "A fixed show is a useful anchor in wet weather. Check the language as well as the time before leaving and avoid placing a meal in the short interval before admission.",
+        "hi": "बारिश में तय प्रदर्शन के अनुसार दिन रखना आसान है। निकलने से पहले भाषा और समय दोनों देखें। प्रवेश से ठीक पहले के छोटे अंतराल में भोजन न रखें।"
+      }
+    },
+    {
+      "places": [
+        "ajmeri-gate",
+        "turkman-gate"
+      ],
+      "stops": [
+        "delhi-gate",
+        "turkman-gate",
+        "ajmeri-gate"
+      ],
+      "title": {
+        "en": "Following the lost southern wall",
+        "hi": "पुरानी दक्षिणी दीवार की दिशा में"
+      },
+      "local": {
+        "en": "Use a street map to mark each surviving gate. Draw an imaginary line between them and compare it with the present road. Look down a lane towards the older city to see how quickly the scale changes away from the traffic.",
+        "hi": "नक्शे पर बचे द्वार चिह्नित करें। उनके बीच काल्पनिक रेखा बनाकर आज की सड़क से मिलाएँ। पुरानी बस्ती की गली में देखें कि यातायात से हटते ही पैमाना कैसे बदलता है।"
+      },
+      "short": {
+        "en": "For a short outing choose Turkman Gate and Ajmeri Gate. Travel between them by auto along Asaf Ali Road, stopping only where the driver can pull over safely. Use the pedestrian side for each view.",
+        "hi": "छोटी सैर में तुर्कमान गेट और अजमेरी गेट चुनें। आसफ़ अली रोड पर ऑटो लें और केवल सुरक्षित जगह उतरें। दोनों जगह फुटपाथ से देखें।"
+      },
+      "long": {
+        "en": "For a longer day begin at Delhi Gate, add a morning at Kotla and eat in Daryaganj. Follow the line of gates west and finish on the Ajmeri Gate side of New Delhi station. Allow time to reach the correct platform if travelling onwards.",
+        "hi": "लंबे दिन में दिल्ली गेट से शुरू करके सुबह कोटला देखें और दरियागंज में भोजन करें। पश्चिम में द्वारों के साथ नई दिल्ली स्टेशन के अजमेरी गेट छोर पर समाप्त करें। आगे ट्रेन हो तो सही प्लेटफ़ॉर्म तक पहुँचने का समय रखें।"
+      },
+      "season": {
+        "en": "Choose clear daylight for the roadside views. In poor visibility shorten the route to the gate nearest your next stop and plan pickup from the same pavement.",
+        "hi": "सड़क के दृश्यों के लिए साफ़ उजाला चुनें। कम दिखाई दे तो अगली मंज़िल के पास वाला द्वार रखें और उसी फुटपाथ से गाड़ी लें।"
+      }
+    }
+  ],
+  "notes": {
+    "national-gandhi-museum": {
+      "at": 1,
+      "text": {
+        "en": "A date and a salutation can change the way a letter reads. A note to a colleague may deal with the practical work behind a campaign that the photographs present as a single dramatic moment.",
+        "hi": "तारीख़ और संबोधन से पत्र का अर्थ बदल सकता है। तस्वीर में किसी आंदोलन का एक बड़ा क्षण दिखता है लेकिन साथी को लिखे पत्र में उसकी तैयारी के रोज़मर्रा के काम मिल सकते हैं।"
+      },
+      "worth": {
+        "en": "Choose the museum if a date on the memorial left you wanting to know what happened that year. For a sense of Gandhi’s daily surroundings, leave enough of the afternoon for the rooms at Gandhi Smriti.",
+        "hi": "समाधि पर तारीख़ देखकर उस वर्ष की घटनाएँ जानना चाहें तो संग्रहालय चुनें। गांधी की दिनचर्या को उनके रहने की जगह से समझने के लिए दोपहर का हिस्सा गांधी स्मृति के कमरों के लिए बचाएँ।"
+      }
+    },
+    "gandhi-smriti": {
+      "at": 1,
+      "text": {
+        "en": "Before turning back, look towards the house from the prayer ground. The short distance between the two places puts the events of 30 January 1948 into a very human setting.",
+        "hi": "लौटने से पहले प्रार्थना स्थल से घर की ओर देखें। दोनों की कम दूरी 30 जनवरी 1948 की घटनाओं को मानवीय पैमाने पर समझाती है।"
+      },
+      "worth": {
+        "en": "A visit here suits anyone interested in the last hours of Gandhi’s life. Walk the final stretch slowly. For a broader account of his campaigns, the collections across from Raj Ghat deserve more time than a second circuit of the house.",
+        "hi": "गांधी के जीवन के अंतिम घंटे समझने के लिए यहाँ आएँ। आख़िरी रास्ता धीरे चलें। उनके आंदोलनों की विस्तृत कहानी के लिए घर का दूसरा चक्कर लगाने की जगह राजघाट के सामने वाले संग्रहालय को समय दें।"
+      }
+    },
+    "red-fort": {
+      "at": 1,
+      "text": {
+        "en": "The gateway separates two kinds of public space. Behind you people could browse and trade. Ahead, the approach to the throne became increasingly formal. Look back through the arch before continuing.",
+        "hi": "द्वार दो सार्वजनिक जगहों को अलग करता है। पीछे लोग खरीदारी और व्यापार करते थे। आगे सिंहासन तक पहुँचने का क्रम अधिक औपचारिक होता गया। बढ़ने से पहले मेहराब से पीछे देखें।"
+      },
+      "worth": {
+        "en": "Go inside if you want to understand how a visitor reached the emperor. The procession from the shops to the audience hall is the heart of the visit. With less than an hour before a train, enjoy the ramparts from outside and save the palace for another morning.",
+        "hi": "बादशाह तक आगंतुक कैसे पहुँचता था, यह समझने के लिए भीतर जाएँ। दुकानों से दीवान तक का क्रम इस सैर का मुख्य आकर्षण है। ट्रेन से पहले एक घंटे से कम हो तो प्राचीर बाहर से देखें और महल किसी दूसरी सुबह के लिए रखें।"
+      }
+    },
+    "jama-masjid": {
+      "at": 1,
+      "text": {
+        "en": "From the edge, the paving lines give a sense of how the congregation forms rows. Keep the space between the ablution pool and the prayer hall clear, especially when people begin to gather.",
+        "hi": "किनारे से फ़र्श की रेखाओं में नमाज़ की पंक्तियों का क्रम समझ आता है। लोग जुटने लगें तो वज़ू के हौज़ और नमाज़ की जगह के बीच रास्ता खुला रखें।"
+      },
+      "worth": {
+        "en": "The view back over the roofs from the steps gives this stop its place in an Old Delhi walk. For a quiet look at a mosque courtyard on a market day, also consider Fatehpuri at the opposite end of Chandni Chowk.",
+        "hi": "सीढ़ियों से पुरानी दिल्ली की छतों का नज़ारा इस पड़ाव को ख़ास बनाता है। बाज़ार के दिन मस्जिद का आँगन शांति से देखने के लिए चाँदनी चौक के दूसरे छोर की फ़तेहपुरी पर भी विचार करें।"
+      }
+    },
+    "feroz-shah-kotla": {
+      "at": 1,
+      "text": {
+        "en": "The pillar had already stood for many centuries when Firoz Shah brought it from Topra. The stone and the structure beneath it belong to different periods, a distinction easy to miss from ground level.",
+        "hi": "फ़िरोज़ शाह इसे टोपरा से लाए तब तक स्तंभ कई सदियों पुराना था। पत्थर और उसके नीचे का ढाँचा अलग काल के हैं। नीचे से यह अंतर आसानी से छूट जाता है।"
+      },
+      "worth": {
+        "en": "Come for the contrast between the polished pillar and the rough masonry that carries it. If you are travelling with someone who wants furnished rooms and displays, devote the longer stop to the museum near Raj Ghat.",
+        "hi": "चमकते स्तंभ और उसे सँभालती खुरदरी चिनाई का अंतर देखने आएँ। साथ के यात्री कमरों में सजी वस्तुएँ पसंद करते हों तो राजघाट के पास वाले संग्रहालय में अधिक समय रखें।"
+      }
+    },
+    "shankar-dolls-museum": {
+      "at": 0,
+      "text": {
+        "en": "Look closely at the hands as well as the costume. A musical instrument or a small object carried in procession can reveal more about the celebration than the colour of a skirt.",
+        "hi": "पोशाक के साथ हाथ भी देखें। वाद्य या जुलूस में उठाई छोटी वस्तु उत्सव के बारे में कपड़े के रंग से अधिक बता सकती है।"
+      },
+      "worth": {
+        "en": "This collection works particularly well with children who like inventing stories. Let them choose two figures and guess the occasion from the clothes. Children eager to operate a model themselves may prefer a longer afternoon at the Science Centre.",
+        "hi": "कहानियाँ गढ़ने वाले बच्चों को यहाँ दो गुड़ियाँ चुनने दें और कपड़ों से अवसर का अनुमान लगाने दें। जो बच्चे अपने हाथ से मॉडल चलाना चाहें उनके लिए विज्ञान केंद्र में दोपहर का बड़ा हिस्सा रखें।"
+      }
+    },
+    "khooni-darwaza": {
+      "at": 2,
+      "text": {
+        "en": "The gateway predates the violence of 1857 associated with its present name. It helps to separate the age of the building from the event for which many visitors remember it.",
+        "hi": "द्वार उस 1857 की हिंसा से पहले का है जिससे आज का नाम जुड़ा है। इमारत के निर्माण और उससे जुड़ी घटना को अलग समय में रखकर देखें।"
+      },
+      "worth": {
+        "en": "Make this a pause on the way to Kotla if you are following the events of 1857. The street setting makes it hard to linger with a group. Read the history together before leaving and discuss it once everyone is away from traffic.",
+        "hi": "1857 की घटनाओं में रुचि हो तो कोटला जाते हुए यहाँ रुकें। सड़क के पास समूह के साथ ठहरना कठिन है। निकलने से पहले इतिहास साथ पढ़ें और यातायात से दूर पहुँचकर चर्चा करें।"
+      }
+    },
+    "chandni-chowk": {
+      "at": 0,
+      "text": {
+        "en": "The name evokes moonlight reflected in water. Picture the old canal along the avenue, then look at the space now occupied by pedestrians and deliveries. The width of the main street stands out after a few steps down a side lane.",
+        "hi": "नाम पानी में झलकती चाँदनी की याद दिलाता है। पुरानी नहर की जगह आज पैदल यात्री और माल ढुलाई देखें। बगल की गली में जाते ही मुख्य सड़क की चौड़ाई समझ आती है।"
+      },
+      "worth": {
+        "en": "Choose the whole street if you like seeing the trade change from one turning to the next. For a single food stop, go straight to the paratha lane. For spices alone, start at Fatehpuri and keep your shopping bags off the longer eastbound walk.",
+        "hi": "हर मोड़ पर बदलता कारोबार देखना हो तो पूरी सड़क चुनें। केवल खाने के लिए सीधे परांठे वाली गली जाएँ। मसालों के लिए फ़तेहपुरी से शुरू करें ताकि थैले लेकर लंबा रास्ता पूर्व की ओर न चलना पड़े।"
+      }
+    },
+    "gurudwara-sis-ganj": {
+      "at": 2,
+      "text": {
+        "en": "The name recalls Guru Tegh Bahadur and his martyrdom in 1675. Read the account of the site before stepping back into Chandni Chowk to understand why this stretch of the market is also a place of pilgrimage.",
+        "hi": "नाम गुरु तेग बहादुर की 1675 की शहादत से जुड़ा है। चाँदनी चौक में लौटने से पहले स्थल का वृत्तांत पढ़ें ताकि बाज़ार के इस हिस्से का तीर्थ रूप समझ आए।"
+      },
+      "worth": {
+        "en": "Allow time to sit if you want to hear a complete passage of kirtan. A rushed stop between two food orders misses the contrast between the singing inside and the market a few steps away.",
+        "hi": "कीर्तन का पूरा अंश सुनने के लिए बैठने का समय रखें। दो दुकानों पर खाने के बीच जल्दबाज़ी में अंदर के गायन और कुछ ही कदम दूर बाज़ार का अंतर महसूस करना कठिन है।"
+      }
+    },
+    "gali-paranthe-wali": {
+      "at": 1,
+      "text": {
+        "en": "A thin seam lets the filling cook close to the surface. Compare a piece from the crimped edge with one from the centre while both are hot. The difference is clearest before the bread absorbs the curry.",
+        "hi": "पतली तह में भरावन सतह के पास पकती है। गरम रहते मोड़े किनारे और बीच का टुकड़ा चखें। सब्ज़ी का रस सोखने से पहले अंतर साफ़ होता है।"
+      },
+      "worth": {
+        "en": "Go with someone willing to share. Two contrasting fillings served hot tell you more about the lane than a long list of shop names. If everyone wants different meals, use the lane for a small tasting before lunch elsewhere.",
+        "hi": "साथ में बाँटकर खाने वाले के साथ जाएँ। दो अलग भरावन गरम चखने से गली की ख़ासियत समझ आती है। सब अलग भोजन चाहें तो यहाँ थोड़ा चखकर कहीं और दोपहर का खाना खाएँ।"
+      }
+    },
+    "khari-baoli": {
+      "at": 1,
+      "text": {
+        "en": "Ask whether a blend is intended for finishing a dish or cooking in oil. The answer is often more useful at home than trying to remember the colour of a particular heap of powder.",
+        "hi": "पूछें कि मसाला पकवान पर अंत में डालना है या तेल में पकाना है। घर लौटने पर यह जानकारी ढेर का रंग याद रखने से ज़्यादा काम आती है।"
+      },
+      "worth": {
+        "en": "The interesting distinction here is between buying a packet for home and watching a wholesale order take shape. If strong airborne spice bothers you, stay by the market edge and spend the longer stop in the adjoining streets.",
+        "hi": "घर के लिए छोटी पुड़िया लेने और थोक का माल तैयार होते देखने का अंतर यहाँ ख़ास है। हवा में मसालों से परेशानी हो तो किनारे रहें और पास की गलियों में अधिक समय बिताएँ।"
+      }
+    },
+    "fatehpuri-masjid": {
+      "at": 0,
+      "text": {
+        "en": "The mosque closes the western perspective of the main street. Looking east from here reverses the familiar approach from the Red Fort and makes the distance covered on foot much easier to judge.",
+        "hi": "मस्जिद मुख्य सड़क का पश्चिमी सिरा बनाती है। यहाँ से पूर्व की ओर देखने पर लाल किले से आने का क्रम उलट जाता है और पैदल दूरी समझ आती है।"
+      },
+      "worth": {
+        "en": "This is a good finish to a westward walk because you can turn and see the line of the market you have just covered. For a first visit focused on grand stairways and a skyline, allow more time at Jama Masjid.",
+        "hi": "पश्चिम की सैर यहाँ समाप्त करके पीछे मुड़ें तो अभी पार किया बाज़ार एक सीध में दिखता है। पहली यात्रा में भव्य सीढ़ियों और शहर के नज़ारे पर ध्यान हो तो जामा मस्जिद को अधिक समय दें।"
+      }
+    },
+    "haveli-mirza-ghalib": {
+      "at": 1,
+      "text": {
+        "en": "Notice how much of the outside world reaches the room through its openings. The sound of Ballimaran is a reminder that the poet’s home stood within a busy neighbourhood.",
+        "hi": "कमरे के खुले हिस्सों से बाहर की हलचल सुनें। बल्लीमारान की आवाज़ें याद दिलाती हैं कि शायर का घर व्यस्त मोहल्ले के बीच था।"
+      },
+      "worth": {
+        "en": "Read a verse before setting out and the scale of the rooms will mean more when you arrive. If you are following Ghalib’s life, keep his grave in Nizamuddin for a separate outing. The haveli is the Old Delhi stop.",
+        "hi": "निकलने से पहले एक शेर पढ़ लें तो पहुँचकर कमरों के आकार का अलग अर्थ लगेगा। ग़ालिब के जीवन का क्रम देख रहे हों तो निज़ामुद्दीन में उनकी मज़ार अलग सैर में रखें। हवेली पुरानी दिल्ली का पड़ाव है।"
+      }
+    },
+    "kashmiri-gate": {
+      "at": 1,
+      "text": {
+        "en": "A wall built to control an approach looks different once roads run around its ends. Find the line where the surviving masonry stops and imagine how traffic once funnelled through the opening.",
+        "hi": "रक्षा के लिए बनी दीवार के दोनों ओर सड़क निकलने पर उसका रूप बदल जाता है। बची चिनाई का छोर ढूँढ़ें और सोचें कि पहले यातायात द्वार से कैसे गुज़रता था।"
+      },
+      "worth": {
+        "en": "Choose the gate and St James’s as a pair if you want to read the history of 1857 in two different buildings. Travelling through the interchange with bags? Leave the walk for a day when you can move freely between pavements.",
+        "hi": "दो अलग इमारतों में 1857 का इतिहास समझने के लिए द्वार और सेंट जेम्स साथ चुनें। सामान लेकर स्टेशन बदल रहे हों तो सैर उस दिन रखें जब फुटपाथों के बीच आराम से चल सकें।"
+      }
+    },
+    "st-james-church": {
+      "at": 1,
+      "text": {
+        "en": "From straight ahead, the columns dominate. A side view shows how the arms of the building project from beneath the dome. This is the angle to choose if you want to understand the plan without going inside.",
+        "hi": "सामने स्तंभ प्रमुख दिखते हैं। बगल से गुंबद के नीचे निकले हिस्से साफ़ दिखते हैं। भीतर गए बिना योजना समझने के लिए यही कोण चुनें।"
+      },
+      "worth": {
+        "en": "A side view of the dome and portico makes the church a useful companion to Kashmiri Gate. If your main interest is the interior, confirm visitor access before making a special journey around a service.",
+        "hi": "बगल से गुंबद और बरामदा देखने के लिए चर्च को कश्मीरी गेट के साथ रखें। भीतर की सजावट प्राथमिकता हो तो आराधना के आसपास अलग यात्रा करने से पहले प्रवेश का समय पूछें।"
+      }
+    },
+    "purana-qila": {
+      "at": 1,
+      "text": {
+        "en": "The coloured stone changes scale as you approach. Large contrasting bands pick out the arches from across the courtyard, while the finer inscriptions become legible only much closer to the wall.",
+        "hi": "पास जाते समय रंगीन पत्थर का पैमाना बदलता है। चौड़ी पट्टियाँ आँगन पार से मेहराब दिखाती हैं और बारीक लेख दीवार के पास ही स्पष्ट होते हैं।"
+      },
+      "worth": {
+        "en": "Make this the main outing for anyone interested in how a mosque, a library tower and fort walls fit into one landscape. On a family zoo day, resist squeezing the whole fort into the last stretch of daylight.",
+        "hi": "मस्जिद, पुस्तकालय की मीनार और किले की दीवारों का संबंध समझना हो तो इसे मुख्य सैर रखें। परिवार के साथ चिड़ियाघर वाले दिन बचे थोड़े उजाले में पूरा किला देखने की कोशिश न करें।"
+      }
+    },
+    "national-zoological-park": {
+      "at": 1,
+      "text": {
+        "en": "Find the shade, water and feeding areas before looking for the animal. In a quiet enclosure these clues help you choose a place to wait without tapping a barrier or calling out.",
+        "hi": "जानवर खोजने से पहले छाँव, पानी और भोजन की जगह देखें। शांत बाड़े में इनसे बिना आवाज़ दिए या घेरा थपथपाए प्रतीक्षा की जगह चुन सकते हैं।"
+      },
+      "worth": {
+        "en": "Treat the zoo as the main event with young children. A second look at an active enclosure is often more rewarding than a long walk towards one distant animal. Add the fort only if everyone still wants to walk.",
+        "hi": "छोटे बच्चों के साथ चिड़ियाघर को मुख्य कार्यक्रम रखें। दूर के एक जानवर के लिए लंबा चलने से बेहतर पास के सक्रिय बाड़े पर दोबारा जाना हो सकता है। सब और चलना चाहें तभी किला जोड़ें।"
+      }
+    },
+    "national-crafts-museum": {
+      "at": 1,
+      "text": {
+        "en": "Turn your attention to the point where the border changes direction. At the corner a maker has to resolve a repeating pattern, and the solution is often the most individual part of the design.",
+        "hi": "जहाँ किनारी मुड़ती है वहाँ देखें। कोने पर कारीगर को दोहराता नमूना मिलाना होता है और उसका हल अक्सर डिज़ाइन का सबसे निजी हिस्सा होता है।"
+      },
+      "worth": {
+        "en": "Pick this museum to see how objects are made and used. If the goal is to bring home a particular weave, start by learning its name here and plan a separate shopping visit to Dilli Haat.",
+        "hi": "वस्तुओं के बनने और इस्तेमाल की विधि देखने के लिए यह संग्रहालय चुनें। कोई ख़ास बुनाई घर ले जानी हो तो यहाँ उसका नाम जानें और खरीदारी के लिए दिल्ली हाट अलग जाएँ।"
+      }
+    },
+    "national-science-centre": {
+      "at": 1,
+      "text": {
+        "en": "Keep everything except one setting the same on the second attempt. If two people get different results, compare what each changed before reading the explanation on the panel.",
+        "hi": "दूसरे प्रयास में केवल एक चीज़ बदलें। नतीजे अलग आएँ तो पट्टिका पढ़ने से पहले दोनों ने क्या बदला इसकी तुलना करें।"
+      },
+      "worth": {
+        "en": "Choose this stop for a child who keeps asking what happens next. Let the child repeat one experiment with a different input. If the main attraction is a seated sky show, plan around the planetarium at Teen Murti instead.",
+        "hi": "बार-बार आगे क्या होगा पूछने वाले बच्चे के लिए यह पड़ाव चुनें। उसे एक प्रयोग कुछ बदलकर दोहराने दें। बैठकर तारों का प्रदर्शन देखना मुख्य मकसद हो तो तीन मूर्ति के तारामंडल के अनुसार दिन तय करें।"
+      }
+    },
+    "humayuns-tomb": {
+      "at": 1,
+      "text": {
+        "en": "From the middle of a side path the garden feels like a series of small enclosed spaces. Move back to the main channel and the same ground reads as one uninterrupted approach to the tomb.",
+        "hi": "बगल के रास्ते से बाग़ कई छोटी जगहों में बँटा दिखता है। मुख्य जलधारा पर लौटते ही वही ज़मीन मकबरे तक एक लंबे मार्ग जैसी लगती है।"
+      },
+      "worth": {
+        "en": "Give the imperial tomb priority for its long garden view and raised terrace. For a closer encounter with painted arches and an eight-sided plan, protect the time for Isa Khan before committing the rest of the morning to the main axis.",
+        "hi": "लंबे बाग़ और ऊँचे चबूतरे के लिए शाही मकबरा चुनें। रंगीन मेहराबें और आठ भुजाओं वाली योजना पास से देखने के लिए पूरी सुबह मुख्य मार्ग को देने से पहले ईसा ख़ाँ के लिए समय बचाएँ।"
+      }
+    },
+    "sunder-nursery": {
+      "at": 0,
+      "text": {
+        "en": "Notice the distance between the decoration under the dome and the greenery outside. Allow your eyes to adjust in the shade before trying to follow the fine plaster patterns overhead.",
+        "hi": "गुंबद की भीतरी सजावट और बाहर की हरियाली का अंतर देखें। ऊपर पलस्तर के महीन नमूने देखने से पहले आँखों को छाँव का अभ्यस्त होने दें।"
+      },
+      "worth": {
+        "en": "Choose the nursery when the group wants some independence. One person can study a restored monument while others take a slower garden walk. Agree to meet beside a named building, since the paths offer several ways back.",
+        "hi": "समूह के लोग अलग गति से चलना चाहें तो सुंदर नर्सरी चुनें। कोई संरक्षित स्मारक देख सकता है और दूसरे आराम से बाग़ में घूम सकते हैं। लौटने के कई रास्ते हैं इसलिए किसी तय इमारत के पास मिलें।"
+      }
+    },
+    "nizamuddin-dargah": {
+      "at": 2,
+      "text": {
+        "en": "The poet’s association with his teacher Nizamuddin Auliya explains why visitors seek out both places within the same devotional journey. Follow the direction of movement at each entrance and leave room for people carrying offerings.",
+        "hi": "कवि और उनके गुरु निज़ामुद्दीन औलिया के संबंध के कारण यात्री एक ही ज़ियारत में दोनों जगह जाते हैं। हर प्रवेश पर लोगों के चलने की दिशा मानें और चढ़ावा लाने वालों को जगह दें।"
+      },
+      "worth": {
+        "en": "Come for the living shrine and the transition from the lanes into a place of devotion. For a quieter architectural visit with room to stand back, start with Chausath Khamba and decide about the shrine after seeing the crowd.",
+        "hi": "संकरी गलियों से आस्था के जीवंत स्थल तक का अनुभव लेने आएँ। शांति से पीछे हटकर स्थापत्य देखना हो तो चौसठ खंभा से शुरू करें और भीड़ देखकर दरगाह जाने का निर्णय लें।"
+      }
+    },
+    "india-gate": {
+      "at": 1,
+      "text": {
+        "en": "The arch commemorates service in an earlier period than the National War Memorial nearby. Read the date on the inscription before moving on so that the two sites retain their distinct histories.",
+        "hi": "मेहराब पास के राष्ट्रीय समर स्मारक से पहले के काल की सेवा की स्मृति है। आगे बढ़ने से पहले लेख की तारीख़ पढ़ें ताकि दोनों का अलग इतिहास स्पष्ट रहे।"
+      },
+      "worth": {
+        "en": "An evening view from Kartavya Path is a good choice for a group with little time. To read individual names and understand the campaigns commemorated nearby, set aside a second block of time for the National War Memorial.",
+        "hi": "कम समय वाले समूह के लिए शाम को कर्तव्य पथ से नज़ारा अच्छा रहता है। अलग नाम पढ़ने और पास के स्मारक में दर्ज अभियानों को समझने के लिए राष्ट्रीय समर स्मारक को अलग समय दें।"
+      }
+    },
+    "national-war-memorial": {
+      "at": 0,
+      "text": {
+        "en": "A distant view flattens the rings into a single band. As you move inwards, notice how the walls interrupt the view of the avenue and create a more enclosed place for remembrance.",
+        "hi": "दूर से सभी घेरे एक पट्टी जैसे लगते हैं। भीतर जाते हुए देखें कि दीवारें बाहर का दृश्य रोककर स्मरण के लिए अलग जगह कैसे बनाती हैं।"
+      },
+      "worth": {
+        "en": "Choose the memorial when you want to move from the scale of a national landmark to individual stories. Take one name or inscription slowly. For a distant view of the ceremonial avenue alone, India Gate is the shorter outing.",
+        "hi": "राष्ट्रीय प्रतीक से आगे व्यक्तियों की कहानियाँ समझनी हों तो स्मारक चुनें। किसी एक नाम या लेख को ठहरकर पढ़ें। केवल राजपथ का दूर का दृश्य चाहिए तो इंडिया गेट छोटी सैर है।"
+      }
+    },
+    "agrasen-ki-baoli": {
+      "at": 1,
+      "text": {
+        "en": "A well with steps allowed people to reach different water levels. The repeated landings make that changing depth visible even when there is little water to see at the bottom.",
+        "hi": "सीढ़ियों से लोग घटते-बढ़ते जलस्तर तक पहुँचते थे। नीचे पानी कम दिखे तब भी अलग पड़ावों से गहराई का बदलाव समझ आता है।"
+      },
+      "worth": {
+        "en": "The first landing gives a striking view even if you avoid a long climb. For shaded side passages and a longer walk through ruins, put Rajon ki Baoli on a separate Mehrauli morning. The two wells are in different parts of Delhi.",
+        "hi": "लंबी चढ़ाई से बचना हो तब भी पहले चबूतरे से प्रभावी दृश्य मिलता है। छायादार बरामदों और खंडहरों की लंबी सैर के लिए राजों की बावली अलग सुबह महरौली में रखें। दोनों बावलियाँ दिल्ली के अलग इलाक़ों में हैं।"
+      }
+    },
+    "jantar-mantar": {
+      "at": 0,
+      "text": {
+        "en": "Read the scale as a record of the Sun’s apparent movement. A phone shows standard time across India, so a direct comparison with a local solar reading needs corrections.",
+        "hi": "पैमाने को सूर्य की दिखाई देती गति के रूप में पढ़ें। फ़ोन भारत का मानक समय दिखाता है इसलिए स्थानीय सौर समय से सीधी तुलना में सुधार करने पड़ते हैं।"
+      },
+      "worth": {
+        "en": "For anyone who likes working out a puzzle, a shadow moving across a scale can fill most of the visit. On a heavily overcast day concentrate on the geometry of the paired instruments or choose a sky show at Teen Murti.",
+        "hi": "पहेली पसंद हो तो पैमाने पर चलती छाया समझने में ही काफ़ी समय लग सकता है। घने बादल हों तो जोड़ी में बने यंत्रों की ज्यामिति देखें या तीन मूर्ति में आकाश प्रदर्शन चुनें।"
+      }
+    },
+    "connaught-place": {
+      "at": 1,
+      "text": {
+        "en": "The easiest place to understand the layout is where a radial road cuts through the ring. From there, distinguish the shops facing the inner circle from the row facing out towards the next road.",
+        "hi": "जहाँ बाहर जाती सड़क वृत्त को काटती है वहाँ योजना साफ़ दिखती है। अंदर की तरफ़ खुलती दुकानों और अगली सड़क की ओर वाली कतार का अंतर देखें।"
+      },
+      "worth": {
+        "en": "Use the arcades as a base if your group wants lunch, a bookshop and an easy place to meet before the metro. For wholesale bustle and tightly packed specialist lanes, give the shopping part of your day to Chandni Chowk.",
+        "hi": "भोजन, किताब की दुकान और मेट्रो से पहले मिलने की सुविधाजनक जगह चाहिए तो बरामदों को आधार बनाएँ। थोक की हलचल और ख़ास दुकानों की तंग गलियों के लिए चाँदनी चौक को समय दें।"
+      }
+    },
+    "gurudwara-bangla-sahib": {
+      "at": 2,
+      "text": {
+        "en": "Watch the reflected outline break into small pieces as the surface moves. Step back from the water to see the dome, the covered walk and the visitors using the pool edge in one view.",
+        "hi": "पानी हिलने पर प्रतिबिंब को टुकड़ों में बिखरते देखें। पीछे हटने पर गुंबद, ढका रास्ता और किनारे की संगत एक साथ दिखते हैं।"
+      },
+      "worth": {
+        "en": "The best reason to come is to slow down long enough to listen and then watch how volunteers organise a shared meal. On a tight schedule, make the prayer hall your one unhurried stop before returning to Connaught Place.",
+        "hi": "यहाँ आने का अच्छा कारण ठहरकर कीर्तन सुनना और फिर स्वयंसेवकों को सामूहिक भोजन का प्रबंध करते देखना है। समय कम हो तो कनॉट प्लेस लौटने से पहले केवल दरबार हॉल में आराम से बैठें।"
+      }
+    },
+    "national-gallery-modern-art": {
+      "at": 0,
+      "text": {
+        "en": "Check the medium and date on each label. A small work on paper and a large oil painting ask for different viewing distances, even when both artists have chosen the same subject.",
+        "hi": "परिचय पर माध्यम और तारीख़ देखें। विषय एक हो तब भी काग़ज़ की छोटी कृति और बड़े तैलचित्र को अलग दूरी से देखना अच्छा रहता है।"
+      },
+      "worth": {
+        "en": "Choose the gallery if you would like to see how Indian artists approached the same subject across decades. If everyone is ready for a break after one exhibition, finish outside with the proportions of Jaipur House and walk towards India Gate.",
+        "hi": "अलग दशकों के भारतीय कलाकारों ने एक विषय को कैसे देखा यह जानना हो तो दीर्घा चुनें। एक प्रदर्शनी के बाद विराम चाहिए तो बाहर जयपुर हाउस का अनुपात देखकर इंडिया गेट की ओर जाएँ।"
+      }
+    },
+    "lodhi-garden": {
+      "at": 1,
+      "text": {
+        "en": "The word Shish recalls the sheen of the surface. Try to imagine the remaining patches repeated across the façade, catching light above the darker stone beneath.",
+        "hi": "शीश नाम सतह की चमक याद दिलाता है। नीचे गहरे पत्थर के ऊपर बचे चमकीले टुकड़ों को पूरे मुखौटे पर रोशनी पकड़ते हुए सोचें।"
+      },
+      "worth": {
+        "en": "This is an easy choice when one traveller wants exercise and another wants architecture. Split at the two domes and agree on a time to meet. For a single symmetrical approach and a formal gateway, choose Safdarjung’s Tomb.",
+        "hi": "एक यात्री को व्यायाम और दूसरे को स्थापत्य पसंद हो तो यहाँ दोनों गुंबदों के पास अलग होकर मिलने का समय तय करें। एक सममित मार्ग और भव्य द्वार के लिए सफ़दरजंग का मकबरा चुनें।"
+      }
+    },
+    "safdarjungs-tomb": {
+      "at": 2,
+      "text": {
+        "en": "The marker in the main room is a cenotaph. The burial lies below, a distinction that explains why the upper chamber was designed around a carefully centred view.",
+        "hi": "मुख्य कक्ष में दिखती कब्र प्रतीकात्मक है। असली दफ़न नीचे है। इसी कारण ऊपरी कक्ष की रचना बीच के दृश्य पर केंद्रित है।"
+      },
+      "worth": {
+        "en": "The long approach is the reason to choose this garden over a quick park walk. Stop at the crossing to see how the side pavilions answer each other. For an informal stroll with many possible exits, choose Lodhi Garden.",
+        "hi": "साधारण सैर की जगह इस बाग़ को चुनने का कारण लंबा प्रवेश मार्ग है। पथों के मिलन पर दोनों ओर के मंडपों का संबंध देखें। कई निकास वाली सहज सैर के लिए लोदी गार्डन चुनें।"
+      }
+    },
+    "akshardham": {
+      "at": 0,
+      "text": {
+        "en": "Begin with the figures at either end of the panel. Their posture often reveals where the action starts and which way to follow it, even before you recognise the episode.",
+        "hi": "फलक के दोनों सिरों की आकृतियों से शुरू करें। कथा पहचानने से पहले ही उनकी मुद्रा से घटना की शुरुआत और दिशा का संकेत मिलता है।"
+      },
+      "worth": {
+        "en": "Set aside a substantial part of the day if you want both the carved temple and the exhibition programme. For a short period of seated contemplation in South Delhi, the Lotus Temple fits a very different kind of afternoon.",
+        "hi": "नक्काशीदार मंदिर और प्रदर्शनी दोनों देखने हों तो दिन का बड़ा हिस्सा रखें। दक्षिण दिल्ली में थोड़ी देर बैठकर मौन का अनुभव लेना हो तो कमल मंदिर अलग तरह की दोपहर के लिए अच्छा है।"
+      }
+    },
+    "qutub-minar": {
+      "at": 0,
+      "text": {
+        "en": "The bands of lettering divide the vertical lines into shorter sections. Follow one band sideways and then look up again to appreciate how the narrowing shaft changes its proportions.",
+        "hi": "लेख की पट्टियाँ खड़ी रेखाओं को छोटे खंडों में बाँटती हैं। एक पट्टी बगल तक देखकर ऊपर देखें कि पतली होती मीनार का अनुपात कैसे बदलता है।"
+      },
+      "worth": {
+        "en": "Choose the complex for a concentrated first encounter with early Delhi architecture. The minaret, mosque screen and gateway are close enough to compare in one outing. For a walk that unfolds across a wider landscape, leave time for Mehrauli Archaeological Park.",
+        "hi": "दिल्ली के आरंभिक स्थापत्य को एक जगह देखने के लिए यह परिसर चुनें। मीनार, मस्जिद का परदा और द्वार पास हैं। बड़े क्षेत्र में फैली सैर के लिए महरौली पुरातात्त्विक उद्यान का समय बचाएँ।"
+      }
+    },
+    "mehrauli-archaeological-park": {
+      "at": 0,
+      "text": {
+        "en": "The name refers to masons. On the way back, notice how the stone joints at the edges of an arch differ from the long horizontal courses along the flanking walls.",
+        "hi": "नाम राजमिस्त्रियों से जुड़ा है। लौटते समय मेहराब के किनारे पत्थर के जोड़ और बगल की दीवारों की लंबी क्षैतिज पंक्तियों का अंतर देखें।"
+      },
+      "worth": {
+        "en": "The pleasure here is finding a stepwell, mosque and tomb along separate paths. If paths are muddy or the group needs frequent seats, agree on one destination near your entrance and keep the wider circuit for dry weather.",
+        "hi": "अलग पगडंडियों पर बावली, मस्जिद और मकबरा खोजना यहाँ का आनंद है। कीचड़ हो या बार-बार बैठना पड़े तो प्रवेश के पास एक जगह चुनें और बड़ा चक्कर सूखे मौसम में रखें।"
+      }
+    },
+    "hauz-khas-fort": {
+      "at": 0,
+      "text": {
+        "en": "Picture the reservoir as a working water supply before it became a familiar lake view. That relationship explains why the teaching rooms and tomb occupy such a prominent edge of the water.",
+        "hi": "आज के झील दृश्य से पहले जलाशय को पानी के स्रोत के रूप में सोचें। इससे पानी के प्रमुख किनारे पर पढ़ाई के कमरों और मकबरे की जगह समझ आती है।"
+      },
+      "worth": {
+        "en": "Choose the ruins to see how the old school opened towards water. If you came for cafés and shops, go into the historic enclosure first while there is daylight. A table in the village gives a different view from the madrasa itself.",
+        "hi": "पुराना मदरसा पानी की ओर कैसे खुलता था यह देखने खंडहर चुनें। कैफ़े और दुकानों के लिए आए हों तो उजाले में पहले ऐतिहासिक परिसर जाएँ। गाँव की मेज़ से दृश्य मदरसे से अलग है।"
+      }
+    },
+    "lotus-temple": {
+      "at": 2,
+      "text": {
+        "en": "The central hall has no preferred view of a devotional image. Once you sit down, the lines between the shells and the light overhead become the strongest visual guides in the space.",
+        "hi": "मुख्य कक्ष में किसी प्रतिमा की ओर देखना आवश्यक नहीं है। बैठने पर पंखुड़ियों के बीच रेखाएँ और ऊपर की रोशनी ध्यान खींचती हैं।"
+      },
+      "worth": {
+        "en": "Choose the temple for a quiet pause inside a building you have already seen in photographs. If the queue would use all your available time, decide at the entrance whether the outside view alone justifies waiting in the sun.",
+        "hi": "तस्वीरों में देखी इमारत में शांति से बैठना हो तो मंदिर चुनें। कतार में ही पूरा समय निकलता दिखे तो प्रवेश पर तय करें कि केवल बाहरी दृश्य के लिए धूप में प्रतीक्षा करना उचित है या नहीं।"
+      }
+    },
+    "national-rail-museum": {
+      "at": 1,
+      "text": {
+        "en": "The unusual detail is the division of work between the wheels. One follows the rail while another balances the vehicle on the adjoining surface. Look for both contact points before moving on.",
+        "hi": "पहियों की अलग भूमिकाएँ ख़ास हैं। एक पटरी पर चलता है और दूसरा पास की सतह पर वाहन का संतुलन रखता है। आगे बढ़ने से पहले दोनों संपर्क बिंदु खोजें।"
+      },
+      "worth": null
+    },
+    "dilli-haat-ina": {
+      "at": 0,
+      "text": {
+        "en": "Ask the seller to show the reverse of a woven pattern. The back often reveals how colours meet or where extra threads run, details a neatly folded stack conceals.",
+        "hi": "बुने नमूने का उलटा भाग दिखाने को कहें। पीछे रंगों का मिलना और अतिरिक्त धागे दिख सकते हैं जो तह में छिप जाते हैं।"
+      },
+      "worth": null
+    },
+    "nehru-planetarium": {
+      "at": 1,
+      "text": {
+        "en": "Once you recognise a direction on the dome, track the same patch of sky as the presentation advances. It becomes easier to separate the movement of the whole sky from a change in a single object.",
+        "hi": "गुंबद पर दिशा पहचानकर प्रदर्शन के दौरान आकाश का वही हिस्सा देखते रहें। पूरे आकाश की गति और एक पिंड के बदलाव में अंतर समझना आसान होगा।"
+      },
+      "worth": null
+    },
+    "pradhanmantri-sangrahalaya": {
+      "at": 2,
+      "text": {
+        "en": "Use the same question in both rooms, such as how a policy reached households. A newspaper headline, a recorded voice and a personal object each answer a different part of it.",
+        "hi": "दोनों कक्षों में एक सवाल रखें जैसे कोई नीति घरों तक कैसे पहुँची। अख़बार का शीर्षक, रिकॉर्ड की गई आवाज़ और निजी वस्तु उसके अलग हिस्से बताते हैं।"
+      },
+      "worth": null
+    },
+    "khan-market": {
+      "at": 1,
+      "text": {
+        "en": "Ask for a book with a neighbourhood map and open it at a place you have just visited. A familiar lane is a better test of the level of detail than the cover or the length of the book.",
+        "hi": "मोहल्ले के नक्शे वाली किताब माँगकर अभी देखी जगह खोलें। परिचित गली से किताब का विस्तार उसके आवरण या पन्नों से बेहतर समझ आता है।"
+      },
+      "worth": null
+    },
+    "sarojini-nagar-market": {
+      "at": 1,
+      "text": {
+        "en": "Hold the garment up to daylight with permission. Uneven seams, a twisted side panel or small holes near a label are easier to spot before you agree on a price.",
+        "hi": "अनुमति लेकर कपड़ा उजाले में देखें। दाम तय करने से पहले टेढ़ी सिलाई, मुड़ा किनारा या लेबल के पास छोटे छेद आसानी से दिखते हैं।"
+      },
+      "worth": null
+    },
+    "digambar-jain-lal-mandir": {
+      "at": 2,
+      "text": {
+        "en": "The hospital offers a local example of the Jain principle of care for living beings. Read its sign from the public approach. Treatment areas need quiet and have their own access arrangements.",
+        "hi": "अस्पताल जीवों की देखभाल के जैन सिद्धांत का स्थानीय उदाहरण है। सार्वजनिक रास्ते से बोर्ड पढ़ें। उपचार की जगह पर शांति और अलग प्रवेश व्यवस्था रहती है।"
+      },
+      "worth": null
+    },
+    "sunehri-masjid-chandni-chowk": {
+      "at": 0,
+      "text": {
+        "en": "From directly below, one dome can hide behind another. Walk a few paces along the same side of the street, keeping clear of the entrance, until all three outlines separate above the shops.",
+        "hi": "ठीक नीचे से एक गुंबद दूसरे के पीछे छिप सकता है। प्रवेश से हटकर उसी ओर कुछ कदम चलें जब तक दुकानों के ऊपर तीनों अलग दिखें।"
+      },
+      "worth": null
+    },
+    "st-stephens-church": {
+      "at": 0,
+      "text": {
+        "en": "Follow a line from the centre of the circular window out to its rim. The small divisions make a useful contrast with the taller pointed openings lower down the front.",
+        "hi": "गोल खिड़की के केंद्र से किनारे तक एक रेखा देखें। उसके छोटे खंड और नीचे की ऊँची नुकीली मेहराबें अलग प्रभाव देती हैं।"
+      },
+      "worth": null
+    },
+    "delhi-gate": {
+      "at": 2,
+      "text": {
+        "en": "Think of the gate as a point of departure towards the older settlements to the south. The modern road junction makes more sense when you identify which side once faced into Shahjahanabad.",
+        "hi": "द्वार को दक्षिण की पुरानी बस्तियों की ओर प्रस्थान बिंदु समझें। शाहजहानाबाद की तरफ़ वाला भाग पहचानने से आज का चौराहा समझ आता है।"
+      },
+      "worth": null
+    },
+    "ajmeri-gate": {
+      "at": 0,
+      "text": {
+        "en": "The outer opening frames another arch set farther back. In slanting light the strip of shade between them shows how much depth the gateway has, even from the pavement.",
+        "hi": "बाहरी मेहराब के पीछे दूसरी मेहराब है। तिरछी रोशनी में बीच की छाया से फुटपाथ से भी द्वार की गहराई दिखती है।"
+      },
+      "worth": null
+    },
+    "turkman-gate": {
+      "at": 2,
+      "text": {
+        "en": "Notice how the buildings beside the gate meet its masonry. Once the adjoining wall vanished, the old entrance became a freestanding marker in a much busier street.",
+        "hi": "द्वार की चिनाई और आसपास की इमारतों का जोड़ देखें। पास की दीवार हटने के बाद पुराना प्रवेश व्यस्त सड़क में अलग निशान बन गया।"
+      },
+      "worth": null
+    },
+    "rahim-tomb": {
+      "at": 2,
+      "text": {
+        "en": "Compare the edges of repaired arches with older photographs rather than relying on colour alone. Exposed stone weathers unevenly, and a pale patch need not mark the most recent work.",
+        "hi": "केवल रंग पर भरोसा करने की जगह सुधरी मेहराबों के किनारे पुरानी तस्वीरों से मिलाएँ। पत्थर अलग गति से घिसता है इसलिए हल्का भाग हमेशा नया काम नहीं होता।"
+      },
+      "worth": null
+    },
+    "isa-khan-tomb": {
+      "at": 0,
+      "text": {
+        "en": "A corner view lets you see several faces of the octagon at once. When you continue to Humayun’s Tomb, compare this turning approach with the long straight view through the western gateway.",
+        "hi": "कोने से अष्टकोण की कई भुजाएँ साथ दिखती हैं। हुमायूँ के मकबरे पर इस घुमावदार पहुँच की तुलना पश्चिमी द्वार के लंबे सीधे दृश्य से करें।"
+      },
+      "worth": null
+    },
+    "sabz-burj": {
+      "at": 0,
+      "text": {
+        "en": "The tall section below the dome lifts the coloured surface above the trees. Following that vertical rise helps distinguish Sabz Burj at the road junction from Nila Gumbad farther inside the garden route.",
+        "hi": "गुंबद के नीचे ऊँचा भाग रंगीन सतह को पेड़ों से ऊपर उठाता है। इससे चौराहे का सब्ज़ बुर्ज और बाग़ के भीतर नीला गुंबद पहचानना आसान होता है।"
+      },
+      "worth": null
+    },
+    "chausath-khamba": {
+      "at": 1,
+      "text": {
+        "en": "From a slight angle the marble screen seems almost solid. Move back towards the centre to see the openings align and the courtyard appear through the stone. Keep the passage behind you free.",
+        "hi": "तिरछे कोण से संगमरमर की जाली लगभग ठोस लगती है। बीच की ओर लौटने पर छिद्र एक सीध में आते हैं और पत्थर से आँगन दिखता है। पीछे रास्ता खाली रखें।"
+      },
+      "worth": null
+    },
+    "barah-khamba-nizamuddin": {
+      "at": 0,
+      "text": {
+        "en": "Sketch four sides and mark the end supports first. Each corner appears in two views of the building, so count it just once. The name becomes easier to remember when you work it out from the plan.",
+        "hi": "चार भुजाएँ बनाकर पहले सिरों के स्तंभ चिह्नित करें। हर कोना दो तरफ़ से दिखता है इसलिए उसे एक बार गिनें। इस तरह योजना से नाम याद रखना आसान होता है।"
+      },
+      "worth": null
+    },
+    "nila-gumbad": {
+      "at": 2,
+      "text": {
+        "en": "If the chamber is accessible, give your eyes a moment to adjust. Start at the point where the wall turns upwards, then follow a single painted band towards the middle rather than trying to read the whole design at once.",
+        "hi": "कक्ष खुला हो तो आँखों को रोशनी का अभ्यस्त होने दें। दीवार के ऊपर मुड़ने की जगह से एक रंगीन पट्टी बीच तक देखें। पूरा नमूना एक साथ देखने की जल्दी न करें।"
+      },
+      "worth": null
+    }
+  }
+}

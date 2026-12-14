@@ -1,3 +1,4 @@
+import delhiDays from "./delhiDays.json";
 import additionalStops from "./additionalStops.json";
 import planningQuestions from "./planningQuestions.json";
 import features from "./features.json";
@@ -547,10 +548,30 @@ function DelhiGuide({ lang }: { lang: Language }) {
           "राजघाट से दिल्ली में करने लायक 31 चीज़ें"
         )}
       >
+        <label className="jump-stop">
+          {t("Jump to a place", "सीधे जगह चुनें")}
+          <select
+            defaultValue=""
+            onChange={e => {
+              if (e.currentTarget.value)
+                window.location.hash = e.currentTarget.value;
+              e.currentTarget.value = "";
+            }}
+          >
+            <option value="">
+              {t("Choose one of 31 highlights", "31 आकर्षणों में से चुनें")}
+            </option>
+            {stops.map((slug, i) => (
+              <option value={"stop-" + slug} key={slug}>
+                {i + 1}. {attractions.find(a => a.slug === slug)!.name[lang]}
+              </option>
+            ))}
+          </select>
+        </label>
         {stops.map((slug, i) => {
           const x = attractions.find(a => a.slug === slug)!;
           return (
-            <article className="choice" key={slug}>
+            <article className="choice" id={"stop-" + slug} key={slug}>
               <h3>
                 <a href={nearbyPath(lang, slug)}>
                   {i + 1}. {x.name[lang]}{" "}
@@ -604,6 +625,21 @@ function DelhiGuide({ lang }: { lang: Language }) {
         id="experiences"
         title={t("Local experiences", "स्थानीय अनुभव")}
       >
+        {[8, 9, 12, 16].map(index => {
+          const item = delhiDays.days[index];
+          return (
+            <article key={item.title.en}>
+              <h3>{item.title[lang]}</h3>
+              <p>{item.local[lang]}</p>
+              <a
+                className="text-link"
+                href={nearbyPath(lang, item.stops[0]) + "#routes"}
+              >
+                {t("Plan this outing", "इस सैर की योजना देखें")} →
+              </a>
+            </article>
+          );
+        })}
         <h3>{t("Lunch in a single lane", "एक गली में दोपहर का खाना")}</h3>
         <p>
           {t(
@@ -623,6 +659,24 @@ function DelhiGuide({ lang }: { lang: Language }) {
         id="routes"
         title={t("Suggested itineraries", "सुझाए गए यात्रा क्रम")}
       >
+        <div className="district-index">
+          <h3>
+            {t(
+              "Choose from 19 neighbourhood itineraries",
+              "19 क्षेत्रीय यात्रा क्रमों में से चुनें"
+            )}
+          </h3>
+          {delhiDays.days.map(day => (
+            <p key={day.title.en}>
+              <a
+                className="text-link"
+                href={nearbyPath(lang, day.places[0]) + "#routes"}
+              >
+                {day.title[lang]} →
+              </a>
+            </p>
+          ))}
+        </div>
         {delhiRoutes.map(route => (
           <article id={route.id} key={route.id}>
             <h3>{route[lang]}</h3>
@@ -773,6 +827,12 @@ export default function Nearby({
   const label = (en: string, hi: string) => (lang === "hi" ? hi : en);
   const circuit = delhiRoutes.find(r => r.stops.includes(slug ?? ""));
   const cover = place ?? attractions[0];
+  const day = delhiDays.days.find(d => d.places.includes(slug ?? ""))!;
+  const note = delhiDays.notes[slug as keyof typeof delhiDays.notes];
+  const companions =
+    day?.stops
+      .filter(id => id !== slug)
+      .map(id => attractions.find(x => x.slug === id)!) ?? [];
   const related = place
     ? attractions
         .filter(item => item.group === place.group && item.slug !== slug)
@@ -884,7 +944,7 @@ export default function Nearby({
                   </a>
                 )}
                 <a className="text-link" href="#opening-hours">
-                  {hours ?? t.officialHours}
+                  {duration} · {t.hours} ↓
                 </a>
               </div>
             )}
@@ -923,7 +983,12 @@ export default function Nearby({
           {(place
             ? [
                 ["best", label("What to see", "क्या देखें")],
-                ["walking-route", t.route],
+                ["experiences", label("Local experiences", "स्थानीय अनुभव")],
+                ["routes", label("Itineraries", "यात्रा क्रम")],
+                ["opening-hours", label("Best time", "सही समय")],
+                ["time-budget", label("How long", "कितना समय")],
+                ["worth", label("Is it worth it?", "किसके लिए")],
+                ["nearby-stops", label("More places", "अन्य स्थल")],
                 ["details", t.details],
                 ["entry", t.tickets],
                 ["travel", t.travel],
@@ -931,6 +996,7 @@ export default function Nearby({
               ]
             : [
                 ["best", label("31 highlights", "31 आकर्षण")],
+                ["experiences", label("Local experiences", "स्थानीय अनुभव")],
                 ["routes", label("Itineraries", "यात्रा क्रम")],
                 ["season", label("Seasons", "मौसम")],
                 ["transport", t.travel],
@@ -954,9 +1020,9 @@ export default function Nearby({
             >
               <p>{place.about[lang]}</p>
               <p id="discover">{place.history[lang]}</p>
-              <p id="time-budget" className="guide-priority">
-                <strong>{duration}</strong> ·{" "}
-                {(feature?.budget ?? addition.short)[lang]}
+              <p className="guide-priority">
+                <strong>{label("First visit", "पहली यात्रा")} · </strong>
+                {place.lookFor[lang]}
               </p>
             </GuideSection>
             <section
@@ -998,6 +1064,7 @@ export default function Nearby({
                       {i + 1}. {v.title[lang]}
                     </h3>
                     <p>{v.body[lang]}</p>
+                    {i === note.at && <p>{note.text[lang]}</p>}
                     {i === 1 &&
                       feature &&
                       "photo" in feature &&
@@ -1028,16 +1095,32 @@ export default function Nearby({
               </GuideSection>
             )}
             <GuideSection
-              id="highlights"
-              title={
-                feature
-                  ? label("An experience to try", "एक ख़ास अनुभव")
-                  : t.highlights
-              }
+              id="experiences"
+              title={label("Local experiences", "स्थानीय अनुभव")}
             >
-              <p>{place.lookFor[lang]}</p>
+              <h3 id="highlights">{day.title[lang]}</h3>
+              <p>{day.local[lang]}</p>
+              <h3>{t.photo}</h3>
+              <p id="photo-spots">
+                {place.photoTip[lang]} {place.photoExtra[lang]}
+              </p>
             </GuideSection>
-            <GuideSection id="walking-route" title={t.route}>
+            <GuideSection
+              id="routes"
+              title={label("Suggested itineraries", "सुझाए गए यात्रा क्रम")}
+            >
+              <h3>{label("A shorter outing", "कम समय की सैर")}</h3>
+              <p>{day.short[lang]}</p>
+              <h3>{label("With a full day", "पूरा दिन हो तो")}</h3>
+              <p>{day.long[lang]}</p>
+            </GuideSection>
+            <GuideSection
+              id="walking-route"
+              title={label(
+                "Finding your way around " + place.name.en,
+                place.name.hi + " में कैसे घूमें?"
+              )}
+            >
               {place.route[lang].map((step, i) => (
                 <article key={step}>
                   <h3>
@@ -1076,6 +1159,48 @@ export default function Nearby({
                   </a>
                 </>
               )}
+            </GuideSection>
+            <GuideSection
+              id="nearby-stops"
+              title={label("More places to explore", "और कहाँ घूमें")}
+            >
+              {companions.map((spot, i) => (
+                <article key={spot.slug} className="choice day-stop">
+                  <h3>
+                    <a href={nearbyPath(lang, spot.slug)}>
+                      {i + 1}. {spot.name[lang]} ↗
+                    </a>
+                  </h3>
+                  <figure>
+                    <a href={nearbyPath(lang, spot.slug)}>
+                      <img
+                        src={spot.image}
+                        width={spot.width}
+                        height={spot.height}
+                        loading="lazy"
+                        alt={spot.name[lang]}
+                      />
+                    </a>
+                    <figcaption>
+                      <a href={spot.photoSource}>{t.photoSource} ↗</a>
+                    </figcaption>
+                  </figure>
+                  <p>{spot.about[lang]}</p>
+                  <p>{spot.lookFor[lang]}</p>
+                  <p>
+                    <strong>
+                      {spot.duration} {t.minutes} ·{" "}
+                    </strong>
+                    {spot.visitTip[lang]}
+                  </p>
+                  <a
+                    className="text-link"
+                    href={nearbyPath(lang, spot.slug) + "#travel"}
+                  >
+                    {t.travel} →
+                  </a>
+                </article>
+              ))}
             </GuideSection>
             <section className="section nearby-section" id="details">
               <div className="section-intro">
@@ -1135,15 +1260,12 @@ export default function Nearby({
 
             <GuideSection
               id="opening-hours"
-              title={
-                feature
-                  ? label(
-                      "Best time and opening hours",
-                      "आने का सही समय और खुलने के घंटे"
-                    )
-                  : t.hours
-              }
+              title={label(
+                "Best time to visit and opening hours",
+                "आने का सही समय और खुलने के घंटे"
+              )}
             >
+              <p>{day.season[lang]}</p>
               {feature && <p>{feature.when[lang]}</p>}
               {hours && <p>{hours}</p>}
               <a
@@ -1203,23 +1325,53 @@ export default function Nearby({
               <p>{place.visitTip[lang]}</p>
               <p id="etiquette">{groups[place.group].advice[lang]}</p>
             </GuideSection>
-            <GuideSection id="photo-spots" title={t.photo}>
-              <p>{place.photoTip[lang]}</p>
-              <p>{place.photoExtra[lang]}</p>
-            </GuideSection>
-            {feature && (
-              <>
-                <GuideSection
-                  id="worth"
-                  title={label(
-                    "Is it worth the trip?",
-                    "किसके लिए यह यात्रा फ़ायदेमंद है?"
+            <GuideSection
+              id="time-budget"
+              title={label("How much time do you need?", "कितना समय रखें?")}
+            >
+              <p>
+                <strong>{duration} · </strong>
+                {(feature?.budget ?? addition.short)[lang]}
+              </p>
+              <table className="guide-facts-table">
+                <caption>
+                  {label(
+                    "Time at each stop, excluding transfers and queues",
+                    "हर पड़ाव का समय, सफ़र और कतार के अतिरिक्त"
                   )}
-                >
-                  <p>{feature.worth[lang]}</p>
-                </GuideSection>
-              </>
-            )}
+                </caption>
+                <tbody>
+                  {[place, ...companions].map(x => (
+                    <tr key={x.slug}>
+                      <td>
+                        {x === place ? (
+                          x.name[lang]
+                        ) : (
+                          <a
+                            className="text-link"
+                            href={nearbyPath(lang, x.slug)}
+                          >
+                            {x.name[lang]}
+                          </a>
+                        )}
+                      </td>
+                      <td>
+                        {x.duration} {t.minutes}
+                      </td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </GuideSection>
+            <GuideSection
+              id="worth"
+              title={label(
+                "Is " + place.name.en + " worth visiting?",
+                place.name.hi + " की सैर किसके लिए अच्छी है?"
+              )}
+            >
+              <p>{(note.worth ?? feature.worth)[lang]}</p>
+            </GuideSection>
             <GuideSection id="stay" title={t.stay}>
               <p>{groups[place.group].stay[lang]}</p>
             </GuideSection>
@@ -1327,8 +1479,15 @@ export default function Nearby({
                 <details>
                   <summary>{t.timingQuestion}</summary>
                   <p>
-                    {duration}.{" "}
-                    {place.route[lang][place.route[lang].length - 1]}
+                    {duration}. {label("Adding ", "साथ में ")}
+                    {attractions.find(x => x.slug === walk.next)!.name[lang]}
+                    {label("? Allow another ", " भी देखें तो ")}
+                    {attractions.find(x => x.slug === walk.next)!.duration}{" "}
+                    {t.minutes}
+                    {label(
+                      " there, plus travel between stops.",
+                      " और दोनों के बीच सफ़र का समय अलग रखें।"
+                    )}
                   </p>
                 </details>
                 <details>

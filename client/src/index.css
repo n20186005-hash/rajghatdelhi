@@ -68,3 +68,16 @@ html[lang=hi] .place-identity{font-family:"Noto Sans Devanagari",sans-serif;line
 .guide-page .faq-list summary{line-height:1.55}
 .guide-page .faq-list details{background:transparent}
 @media(max-width:600px){.guide-page .section{padding:24px 0}.guide-page .guide-index{gap:10px 16px}.guide-page .text-link{white-space:normal;overflow-wrap:anywhere}}
+
+.guide-page .day-stop figure{margin:16px 0}
+.guide-page .day-stop figcaption{font-size:13px;text-align:end;margin-top:5px;text-decoration:underline}
+.guide-page .day-stop img[width]{max-height:440px;object-fit:contain;background:#ebe7db}
+.guide-page .guide-facts-table caption{text-align:start;font-weight:600;margin-bottom:6px}
+.guide-page .guide-facts-table td+td{width:30%;text-align:end}
+.guide-page .district-index{margin-block:22px 32px;columns:2;column-gap:32px}
+.guide-page .district-index h3{column-span:all}
+.guide-page .district-index p{break-inside:avoid;margin:0;padding:9px 0;line-height:1.4}
+.guide-page .district-index .text-link{white-space:normal;line-height:1.5}
+@media(max-width:680px){.guide-page .district-index{columns:1}}
+.guide-page .jump-stop{display:block;font-size:15px;font-weight:600;margin:20px 0 32px}
+.guide-page .jump-stop select{display:block;max-width:100%;width:100%;margin-top:7px;border:1px solid #917860;border-radius:4px;background:#faf6ed;color:inherit;font:inherit;font-size:16px;padding:12px}
