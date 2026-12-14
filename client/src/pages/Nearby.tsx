@@ -208,6 +208,7 @@ const groups: Record<
 const pinnedMaps: Record<string, string> = {
   "sunehri-masjid-chandni-chowk": "https://maps.app.goo.gl/QL7PJV6D9bsZWbtt9",
   "isa-khan-tomb": "https://maps.app.goo.gl/5LhsoHzRAb2jMrkVA",
+  "barah-khamba-nizamuddin": "https://maps.app.goo.gl/t1gVYPG353hjq6ZQ8",
 };
 
 export const mapsLink = (place: (typeof attractions)[number]) =>
