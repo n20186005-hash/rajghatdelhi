@@ -205,11 +205,15 @@ const groups: Record<
   },
 };
 
+const pinnedMaps: Record<string, string> = {
+  "sunehri-masjid-chandni-chowk": "https://maps.app.goo.gl/QL7PJV6D9bsZWbtt9",
+  "isa-khan-tomb": "https://maps.app.goo.gl/5LhsoHzRAb2jMrkVA",
+};
+
 export const mapsLink = (place: (typeof attractions)[number]) =>
-  place.slug === "sunehri-masjid-chandni-chowk"
-    ? "https://maps.app.goo.gl/QL7PJV6D9bsZWbtt9"
-    : "https://www.google.com/maps/search/?api=1&query=" +
-      encodeURIComponent(`${place.mapQuery}, Delhi, India`);
+  pinnedMaps[place.slug] ??
+  "https://www.google.com/maps/search/?api=1&query=" +
+    encodeURIComponent(`${place.mapQuery}, Delhi, India`);
 
 function GuideSection({
   id,
