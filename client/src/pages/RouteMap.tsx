@@ -215,6 +215,12 @@ export default function RouteMap({ lang }: { lang: Lang }) {
  .rg-map ol{padding-left:1.5rem}
  .rg-map details{padding:1em 0;border-bottom:1px solid #86765c55}
  .rg-map summary{font-weight:600;cursor:pointer}
+ .rg-map .tour-option{margin:2rem 0;padding:1.25rem;background:var(--paper-deep);border-left:4px solid #27634c}
+ .rg-map .tour-option h2{margin-top:0}
+ .rg-map a.tour-price{display:flex;align-items:center;justify-content:center;box-sizing:border-box;width:min(100%,320px);min-height:64px;padding:10px 14px;background:#164638;color:#fff;text-align:center;font-size:18px;font-weight:700;line-height:1.35;text-decoration:none}
+ .rg-map a.tour-price:hover{text-decoration:underline}
+ .rg-map a.tour-price:focus-visible{outline:4px solid #123f80;outline-offset:4px}
+ @media(max-width:640px){.rg-map a.tour-price{width:100%}}
  .rg-map :focus-visible{outline:3px solid #235e96;outline-offset:3px}
  @media(max-width:520px){.rg-map figure a{grid-template-columns:1fr;gap:0}.rg-map svg{max-width:175px}}
  `}</style>
@@ -280,6 +286,31 @@ export default function RouteMap({ lang }: { lang: Lang }) {
           "कुल समय में भोजन, थोड़ा इंतज़ार और अंतिम पड़ाव से राजघाट वापसी की टैक्सी (30–75 मिनट) शामिल हैं। निकलने से पहले यातायात देखें। भीड़ में ज़रूरत हो तो एक पड़ाव छोड़ दें।"
         )}
       </p>
+      <aside className="tour-option" aria-labelledby="tour-title">
+        <h2 id="tour-title">
+          {t("A private tour of Old and New Delhi", "पुरानी और नई दिल्ली की निजी सैर")}
+        </h2>
+        <p>
+          {t(
+            "Raj Ghat is free to visit on your own. If you prefer a guide and car for the wider city, Viator lists a 4–8 hour private tour with a 30-minute stop at Raj Ghat. Check your date and chosen option for stops and monument fees, especially on a half-day tour.",
+            "राजघाट आप खुद घूम सकते हैं और प्रवेश मुफ़्त है। शहर में गाइड और गाड़ी के साथ घूमना चाहें तो Viator पर 4–8 घंटे की निजी सैर के कार्यक्रम में राजघाट के लिए 30 मिनट दिए गए हैं। अपनी तारीख और चुने हुए विकल्प के पड़ाव व स्मारकों के प्रवेश शुल्क जाँचें, ख़ासकर आधे दिन की सैर के लिए।"
+          )}
+        </p>
+        <p id="tour-disclosure">
+          {t(
+            "This link identifies our guide to Viator. If you book there, we may earn a commission. Viator’s privacy and booking terms apply.",
+            "इस लिंक से Viator को पता चलता है कि आप हमारी गाइड से वहाँ पहुँचे हैं। वहाँ बुकिंग करने पर हमें कमीशन मिल सकता है। Viator की गोपनीयता नीति और बुकिंग की शर्तें लागू होती हैं।"
+          )}
+        </p>
+        <a
+          className="tour-price"
+          href={"https://www.viator.com/tours/New-Delhi/Delhi-Private-Old-and-New-Delhi-Guided-City-Tour-in-4-8-Hours/d804-427542P2?pid=P00339361&mcid=42383&medium=link&campaign=rajghatdelhi-com"}
+          rel="sponsored"
+          aria-describedby="tour-disclosure"
+        >
+          {t("Check tour prices on Viator", "Viator पर सैर की कीमत देखें")}
+        </a>
+      </aside>
       {routes.map((r, i) => (
         <section key={i} id={"line-" + (i + 1)}>
           <h2 style={{ color: r.color }}>
