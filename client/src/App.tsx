@@ -6,6 +6,8 @@ import Nearby, { attractions } from "./pages/Nearby";
 
 export default function App() {
   return <Switch>
+    <Route path="/delhi-route-map/"><Nearby lang="hi" routeMap /></Route>
+    <Route path="/en/delhi-route-map/"><Nearby lang="en" routeMap /></Route>
     <Route path="/"><Home initialLang="hi" /></Route>
     <Route path={/^\/en\/?$/}><Home initialLang="en" /></Route>
     <Route path={/^\/(en\/)?nearby(?:\/([^/]+))?\/?$/}>

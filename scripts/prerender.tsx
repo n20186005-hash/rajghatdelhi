@@ -1,3 +1,4 @@
+import {mapPaths, mapHeading} from "../client/src/pages/RouteMap";
 import fs from "node:fs/promises";
 import path from "node:path";
 import { renderToString } from "react-dom/server";
@@ -35,6 +36,13 @@ const pages = [
       mainEntity: { "@type": "ItemList", itemListElement: attractions.map((item, index) => ({
       "@type": "ListItem", position: index + 1, name: item.name[lang], url: base + nearbyPath(lang, item.slug),
     })) } },
+  })),
+  ...languages.map(lang => ({
+    lang, route: mapPaths[lang], urls: mapPaths, component: <Nearby lang={lang} routeMap />,
+    title: lang === "hi" ? "राजघाट से दिल्ली का नक्शा और पाँच यात्रा मार्ग" : "Raj Ghat Delhi route map | Five day trips and entry tips",
+    description: lang === "hi" ? "राजघाट से संग्रहालय, बाग़, झील, बच्चों की सैर या ग्रामीण शिल्प चुनें। पाँच मार्गों का समय, किराए की गाड़ी और प्रवेश की जानकारी देखें।" : "Choose one of five Delhi routes from Raj Ghat. Compare travel times, free entry, garden walks, water views, family stops and village crafts.",
+    image: "/assets/raj-ghat-garden.svg", imageAlt: lang === "hi" ? "राजघाट का सांकेतिक चित्र" : "Concept illustration of Raj Ghat",
+    schema: { "@type": "Article", inLanguage: lang, headline: mapHeading[lang] },
   })),
   ...attractions.flatMap(place => languages.map(lang => ({
     lang, route: nearbyPath(lang, place.slug), urls: { hi: nearbyPath("hi", place.slug), en: nearbyPath("en", place.slug) },

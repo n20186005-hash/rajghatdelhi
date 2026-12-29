@@ -1,3 +1,4 @@
+import RouteMap, {mapPaths} from "./RouteMap";
 import delhiDays from "./delhiDays.json";
 import additionalStops from "./additionalStops.json";
 import planningQuestions from "./planningQuestions.json";
@@ -808,8 +809,10 @@ function DelhiGuide({ lang }: { lang: Language }) {
 export default function Nearby({
   lang,
   slug,
+  routeMap,
 }: {
   lang: Language;
+  routeMap?: boolean;
   slug?: string;
 }) {
   const [menu, setMenu] = useState(false);
@@ -879,7 +882,7 @@ export default function Nearby({
         >
           <a href={homePath}>{t.home}</a>
           <a href={nearbyPath(lang)}>{t.nearby}</a>
-          <a className="language" href={nearbyPath(other, slug)} lang={other}>
+          <a className="language" href={routeMap ? mapPaths[other] : nearbyPath(other, slug)} lang={other}>
             {lang === "hi" ? "English" : "हिन्दी"}{" "}
             <span>
               <ArrowUpRight
@@ -902,6 +905,7 @@ export default function Nearby({
         </button>
       </header>
       <main className="guide-page">
+        {routeMap ? <RouteMap lang={lang} /> : <>
         <section className="hero">
           <div className="section-intro">
             <nav className="breadcrumb" aria-label={t.field}>
@@ -953,6 +957,7 @@ export default function Nearby({
                 <a className="button-primary" href="#best">
                   {lang === "hi" ? "31 पड़ाव" : "31 highlights"}
                 </a>
+                <a className="text-link" href={mapPaths[lang]}>{label("Five-route map", "पाँच मार्गों का नक्शा")}</a>
                 <a className="text-link" href="#nizamuddin-gardens">
                   {label("Nizamuddin walks", "निज़ामुद्दीन की सैर")}
                 </a>
@@ -1620,6 +1625,7 @@ export default function Nearby({
             ))}
           </>
         )}
+        </>}
       </main>
       <footer>
         <div className="footer-brand">
